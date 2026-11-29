@@ -10,7 +10,11 @@ Seslendirmede okunmayan bir bölüm (ör. kategori adı) için satır yerine nul
 3. Müzikle karıştırır (müzik, konuşma sırasında kısılır).
 
   python3 araclar/harita_video/seslendirme.py icerik/<slug>.json zaman   -> sadece süreleri yazar
-  python3 araclar/harita_video/seslendirme.py icerik/<slug>.json ses <sessiz.mp4> <cikis.mp4>
+  python3 araclar/harita_video/seslendirme.py icerik/<slug>.json ses <sessiz.mp4> <cikis.mp4> [efekt.wav|-] [outro.mp4]
+  harita.muzik = {"dosya": "muzik/x.mp3", "bas": 0, "seviye": 0.3} ile hazır parça kullanılır
+  (yoksa {"tarz": ..., "tohum": ...} ile araclar/muzik.py sentezler).
+  outro.mp4 (isteğe bağlı): sona yumuşak geçişle eklenir, müzik outro boyunca sürer.
+  efekt.wav (isteğe bağlı): efektler.py çıktısı; geçiş sesleri müziğin üstüne eklenir.
 """
 import json, subprocess, sys, tempfile, os
 from pathlib import Path
@@ -50,19 +54,43 @@ kaynak = KOK / "kaynak" / h["ses"]["dosya"]
 m = h.get("muzik", {})
 with tempfile.TemporaryDirectory() as td:
     muz = os.path.join(td, "m.wav")
-    subprocess.run([sys.executable, str(KOK / "araclar" / "muzik.py"), muz, str(int(t) + 2), m.get("tarz", "yaz"), str(m.get("tohum", 7))], check=True, capture_output=True)
+    efekt = sys.argv[5] if len(sys.argv) > 5 and sys.argv[5] != "-" else None
+    outro = sys.argv[6] if len(sys.argv) > 6 else None
+    XF = 0.5  # outro'ya yumuşak geçiş
+    od = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", outro],
+                              capture_output=True, text=True, check=True).stdout) if outro else 0.0
+    T = t + od - XF if outro else t   # toplam süre; müzik outro boyunca devam eder
+    if m.get("dosya"):
+        # hazır, telifsiz parça (ör. Pixabay Music): kaynak/<dosya>, "bas" sn'den itibaren
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", str(m.get("bas", 0)), "-i", str(KOK / "kaynak" / m["dosya"]),
+                        "-t", str(int(T) + 2), "-ar", "48000", "-ac", "2", muz], check=True)
+    else:
+        subprocess.run([sys.executable, str(KOK / "araclar" / "muzik.py"), muz, str(int(T) + 2), m.get("tarz", "yaz"), str(m.get("tohum", 7))], check=True, capture_output=True)
     girdiler, fc = ["-i", str(kaynak)], []
     dolu = [(ab, y) for ab, y in zip(satir, yerler) if ab]
     satir = [ab for ab, _ in dolu]
     for i, ((a, b), y) in enumerate(dolu):
-        fc.append(f"[0:a]atrim={a:.3f}:{b:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.02,afade=t=out:st={max(0, b - a - 0.04):.3f}:d=0.04,adelay={int(y * 1000)}:all=1[s{i}]")
+        fc.append(f"[1:a]atrim={a:.3f}:{b:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.02,afade=t=out:st={max(0, b - a - 0.04):.3f}:d=0.04,adelay={int(y * 1000)}:all=1[s{i}]")
     fc.append("".join(f"[s{i}]" for i in range(len(satir))) + f"amix=inputs={len(satir)}:normalize=0,aresample=48000,pan=stereo|c0=c0|c1=c0,"
               "highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=5:release=120,loudnorm=I=-16:TP=-1.5:LRA=7[ses]")
-    fc.append(f"[ses]apad,atrim=0:{t:.3f},asplit=2[ses1][ses2]")
-    fc.append(f"[2:a]aresample=48000,volume=0.32,afade=t=in:d=0.6,afade=t=out:st={t - 1.6:.2f}:d=1.5[muz]")
+    fc.append(f"[ses]apad,atrim=0:{T:.3f},asplit=2[ses1][ses2]")
+    fc.append(f"[2:a]aresample=48000,volume={m.get('seviye', 0.32)},afade=t=in:d=0.6,afade=t=out:st={T - 1.8:.2f}:d=1.7[muz]")
     fc.append("[muz][ses2]sidechaincompress=threshold=0.03:ratio=6:attack=40:release=450[muzk]")
-    fc.append(f"[ses1][muzk]amix=inputs=2:normalize=0:duration=longest,apad,atrim=0:{t:.3f}[a]")
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", sessiz, *girdiler, "-i", muz, "-filter_complex", ";".join(fc).replace("[0:a]", "[1:a]"),
-                    "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "slow", "-b:v", "11M", "-maxrate", "14M", "-bufsize", "22M",
-                    "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-t", f"{t:.3f}", "-movflags", "+faststart", cikis], check=True)
+    girisler = ["-i", sessiz, *girdiler, "-i", muz]
+    karisim = "[ses1][muzk]"
+    if efekt:
+        girisler += ["-i", efekt]; fc.append("[3:a]aresample=48000,volume=0.55[efk]"); karisim += "[efk]"
+    fc.append(f"{karisim}amix=inputs={karisim.count('[')}:normalize=0:duration=longest,apad,atrim=0:{T:.3f}[a]")
+    if outro:
+        oi = 4 if efekt else 3
+        girisler += ["-i", outro]
+        # outro'nun kendi sesi kullanılmaz: videonun müziği outro boyunca sürer (ton/ritim uyumu)
+        fc.append(f"[0:v]settb=AVTB,fps=30,setsar=1[v0];[{oi}:v]settb=AVTB,fps=30,setsar=1[v1];"
+                  f"[v0][v1]xfade=transition=fade:duration={XF}:offset={t - XF:.3f}[v]")
+        vmap = "[v]"
+    else:
+        vmap = "0:v"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", *girisler, "-filter_complex", ";".join(fc),
+                    "-map", vmap, "-map", "[a]", "-c:v", "libx264", "-preset", "slow", "-b:v", "11M", "-maxrate", "14M", "-bufsize", "22M",
+                    "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-t", f"{T:.3f}", "-movflags", "+faststart", cikis], check=True)
 print(cikis)

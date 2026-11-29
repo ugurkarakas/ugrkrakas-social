@@ -3,6 +3,7 @@
 //   node araclar/harita_video/uret.js icerik/amsterdam-harita.json            tam video
 //   node araclar/harita_video/uret.js icerik/amsterdam-harita.json --kare 2,6  önizleme kareleri (saniye)
 //   --bas 10 --bit 20  sadece bir aralığı üret (parça olarak)
+//   --pro  sinematik şablon   --olaylar x.json  geçiş anlarını (ses efektleri için) yazar
 const { chromium } = require('playwright');
 const { spawn } = require('child_process');
 const fs = require('fs'), path = require('path');
@@ -23,10 +24,14 @@ const STIL_URL = 'https://tiles.openfreemap.org/styles/positron';
   const p = await b.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
   p.on('pageerror', e => console.error('sayfa hatası:', e.message));
   await p.addInitScript(([v, s]) => { window.VERI = v; window.STIL = s; }, [veri, stil]);
-  await p.goto('file://' + path.join(__dirname, 'sablon.html'));
+  // --pro: sinematik şablon (3D, rota, kesme geçişleri, gren)
+  const SABLON = args.includes('--pro') ? 'sablon_pro.html' : 'sablon.html';
+  await p.goto('file://' + path.join(__dirname, SABLON));
   await p.evaluate(() => window.basla());
   const toplam = await p.evaluate(() => window.TOPLAM);
   console.log('süre', toplam.toFixed(2), 'sn');
+  const olaylar = await p.evaluate(() => window.OLAYLAR || null);
+  if (olaylar && opt('--olaylar')) fs.writeFileSync(opt('--olaylar'), JSON.stringify({toplam, olaylar}));
 
   const kareler = opt('--kare');
   if (kareler) {
