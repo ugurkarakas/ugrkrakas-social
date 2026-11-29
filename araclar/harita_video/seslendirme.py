@@ -11,6 +11,8 @@ Seslendirmede okunmayan bir bölüm (ör. kategori adı) için satır yerine nul
 
   python3 araclar/harita_video/seslendirme.py icerik/<slug>.json zaman   -> sadece süreleri yazar
   python3 araclar/harita_video/seslendirme.py icerik/<slug>.json ses <sessiz.mp4> <cikis.mp4> [efekt.wav]
+  harita.muzik = {"dosya": "muzik/x.mp3", "bas": 0, "seviye": 0.3} ile hazır parça kullanılır
+  (yoksa {"tarz": ..., "tohum": ...} ile araclar/muzik.py sentezler).
   efekt.wav (isteğe bağlı): efektler.py çıktısı; geçiş sesleri müziğin üstüne eklenir.
 """
 import json, subprocess, sys, tempfile, os
@@ -51,7 +53,12 @@ kaynak = KOK / "kaynak" / h["ses"]["dosya"]
 m = h.get("muzik", {})
 with tempfile.TemporaryDirectory() as td:
     muz = os.path.join(td, "m.wav")
-    subprocess.run([sys.executable, str(KOK / "araclar" / "muzik.py"), muz, str(int(t) + 2), m.get("tarz", "yaz"), str(m.get("tohum", 7))], check=True, capture_output=True)
+    if m.get("dosya"):
+        # hazır, telifsiz parça (ör. Pixabay Music): kaynak/<dosya>, "bas" sn'den itibaren
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", str(m.get("bas", 0)), "-i", str(KOK / "kaynak" / m["dosya"]),
+                        "-t", str(int(t) + 2), "-ar", "48000", "-ac", "2", muz], check=True)
+    else:
+        subprocess.run([sys.executable, str(KOK / "araclar" / "muzik.py"), muz, str(int(t) + 2), m.get("tarz", "yaz"), str(m.get("tohum", 7))], check=True, capture_output=True)
     girdiler, fc = ["-i", str(kaynak)], []
     dolu = [(ab, y) for ab, y in zip(satir, yerler) if ab]
     satir = [ab for ab, _ in dolu]
@@ -60,7 +67,7 @@ with tempfile.TemporaryDirectory() as td:
     fc.append("".join(f"[s{i}]" for i in range(len(satir))) + f"amix=inputs={len(satir)}:normalize=0,aresample=48000,pan=stereo|c0=c0|c1=c0,"
               "highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=5:release=120,loudnorm=I=-16:TP=-1.5:LRA=7[ses]")
     fc.append(f"[ses]apad,atrim=0:{t:.3f},asplit=2[ses1][ses2]")
-    fc.append(f"[2:a]aresample=48000,volume=0.32,afade=t=in:d=0.6,afade=t=out:st={t - 1.6:.2f}:d=1.5[muz]")
+    fc.append(f"[2:a]aresample=48000,volume={m.get('seviye', 0.32)},afade=t=in:d=0.6,afade=t=out:st={t - 1.6:.2f}:d=1.5[muz]")
     fc.append("[muz][ses2]sidechaincompress=threshold=0.03:ratio=6:attack=40:release=450[muzk]")
     efekt = sys.argv[5] if len(sys.argv) > 5 else None
     if efekt:
