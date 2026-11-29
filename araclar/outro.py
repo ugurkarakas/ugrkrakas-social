@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Reels sonu için sade 'Takip et / Kaydet' outrosu (1080x1920, 30 fps, 4 sn).
 
-Hesabın görsel diliyle aynı: açık gri zemin (#F5F5F7), Inter, geniş aralıklı küçük
+Hesabın görsel diliyle aynı: harita zeminiyle aynı sıcak açık zemin (#F2EEE6), Inter, geniş aralıklı küçük
 başlıklar, turuncu vurgu (#FF9F0A), yumuşak gölgeli beyaz kart. Zıplama, parıltı,
 sahte dokunma efekti yok; sadece sakin, kısa hareketler.
 
@@ -21,7 +21,7 @@ F = lambda ad, b: ImageFont.truetype(os.path.join(KOK, "fonts", ad), b)
 
 AD, KULLANICI = "Uğur Karakaş", "@ugrkrakas"
 UST = "SEYAHAT · ROTA · HARİTA"
-ZEMIN = (245, 245, 247)
+ZEMIN = (242, 238, 230)  # harita zemini (#F2EEE6) ile aynı: geçiş dikiş yapmaz
 SIYAH = (29, 29, 31)
 GRI = (110, 110, 115)
 TURUNCU = (255, 159, 10)
