@@ -13,7 +13,6 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 sys.path.insert(0, os.path.dirname(__file__))
-import sesefekt as sx
 
 W, H, FPS = 1080, 1920, 30
 SURE = 4.0
@@ -141,7 +140,7 @@ def hazirla(foto):
         ust=yazi(UST, sb(26), GRI + (255,), aralik=7),
         ad=yazi(AD, F("InterDisplay-SemiBold.otf", 84), SIYAH + (255,)),
         kul=yazi(KULLANICI, F("Inter-Medium.otf", 38), GRI + (255,)),
-        cta=yazi("YENİ ROTALAR HER HAFTA", sb(24), GRI + (255,), aralik=6),
+        cta=yazi("BİR SONRAKİ DURAKTA GÖRÜŞÜRÜZ", sb(24), GRI + (255,), aralik=6),
         takip=yazi("Takip et", sb(38), (255, 255, 255, 255)),
         takipte=yazi("Takiptesin", sb(38), SIYAH + (255,)),
         kaydet=yazi("Kaydet", sb(38), SIYAH + (255,)),
@@ -212,15 +211,43 @@ def kare(t, S):
 
 
 def ses(yol):
-    """Çok sade: girişte yumuşak hava, iki küçük UI tıkı."""
-    N = int(SURE * sx.SR); iz = np.zeros((N, 2))
-    sx.ekle(iz, sx.nefes(0.7, tohum=12), 0.0, 0.18)
-    sx.ekle(iz, sx.tik(tohum=21, ton=1800), T_TAKIP, 0.30)
-    sx.ekle(iz, sx.tik(tohum=22, ton=2200), T_KAYDET, 0.30)
-    iz = iz / (np.max(np.abs(iz)) or 1) * 0.35
-    fd = int(0.3 * sx.SR); iz[-fd:] *= np.linspace(1, 0, fd)[:, None]
+    """Kısa müzikal imza (sting): sıcak elektrik piyano akoru + yumuşak pad,
+    butonlarda iki ince marimba notası. Tamamı sentez, telif yok."""
+    import muzik as mz
+    SR = mz.SR; N = int(SURE * SR); t = np.arange(N) / SR
+    rng = np.random.default_rng(5)
+    L = np.zeros(N); R = np.zeros(N)
+
+    def ekle(iz, x, zaman, g=1.0):
+        b = int(zaman * SR); x = x[: N - b]; iz[b:b + len(x)] += x * g
+
+    def epiyano(nota, sure, guc):
+        n = int(sure * SR); tt = np.arange(n) / SR; f = mz.frek(nota)
+        x = np.sin(2 * np.pi * f * tt + 0.6 * np.sin(2 * np.pi * f * tt) * np.exp(-tt * 3)) * np.exp(-tt * 1.1)
+        x += 0.18 * np.sin(2 * np.pi * f * 7 * tt) * np.exp(-tt * 18)  # tine parıltısı
+        x[: int(0.004 * SR)] *= np.linspace(0, 1, int(0.004 * SR))
+        return mz.filtre(x, 3800) * guc
+
+    akor = [50, 57, 61, 64, 66]  # Dmaj9: D3 A3 C#4 E4 F#4
+    for i, nt in enumerate(akor):
+        x = epiyano(nt, SURE, 0.22); pan = (i - 2) * 0.18
+        ekle(L, x, 0.04 + i * 0.012, 1 - pan); ekle(R, x, 0.04 + i * 0.012, 1 + pan)
+    # alt bas ve pad
+    bas = np.sin(2 * np.pi * mz.frek(38) * t) * np.minimum(1, t / 0.05) * np.exp(-t * 0.9) * 0.28
+    L += bas; R += bas
+    pd = mz.pad([62, 66, 69, 73], N, 0.10) * np.minimum(1, t / 1.2)
+    L += pd; R += np.roll(pd, int(0.011 * SR))
+    # butonlarda notalar (A5, sonra D6: akoru çözer)
+    for zaman, nt, pan in [(T_TAKIP, 81, -0.3), (T_KAYDET + 0.05, 86, 0.3)]:
+        x = mz.marimba(nt, 0.9, 0.16)
+        ekle(L, x, zaman, 1 - pan); ekle(R, x, zaman, 1 + pan)
+    ir = mz.yanki_ir(2.2, rng)
+    L = mz.yanki(L, ir, 0.35); R = mz.yanki(R, np.roll(ir, 97), 0.35)
+    iz = np.stack([L, R], 1)
+    iz = iz / (np.max(np.abs(iz)) or 1) * 0.84
+    fd = int(0.6 * SR); iz[-fd:] *= np.linspace(1, 0, fd)[:, None] ** 1.5
     from scipy.io import wavfile
-    wavfile.write(yol, sx.SR, (iz * 32767).astype(np.int16))
+    wavfile.write(yol, SR, (iz * 32767).astype(np.int16))
 
 
 def main():
