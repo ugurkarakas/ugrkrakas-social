@@ -1,47 +1,55 @@
 #!/usr/bin/env python3
-"""Reels sonu için 'Takip et / Kaydet' outrosu (1080x1920, 30 fps, ~4.6 sn).
+"""Reels sonu için sade 'Takip et / Kaydet' outrosu (1080x1920, 30 fps, 4 sn).
 
-Kullanım:  python3 araclar/outro.py kaynak/profil.jpg reels/outro.mp4 [--kare 1.9]
+Hesabın görsel diliyle aynı: açık gri zemin (#F5F5F7), Inter, geniş aralıklı küçük
+başlıklar, turuncu vurgu (#FF9F0A), yumuşak gölgeli beyaz kart. Zıplama, parıltı,
+sahte dokunma efekti yok; sadece sakin, kısa hareketler.
+
+Kullanım:  python3 araclar/outro.py kaynak/profil.jpg reels/outro.mp4 [--kare 2.5]
 --kare N : video yerine N. saniyedeki kareyi PNG olarak yazar (kontrol için).
 """
-import argparse, math, subprocess, sys, os
+import argparse, os, subprocess, sys
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageChops
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 sys.path.insert(0, os.path.dirname(__file__))
 import sesefekt as sx
 
 W, H, FPS = 1080, 1920, 30
-SURE = 4.6
+SURE = 4.0
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 F = lambda ad, b: ImageFont.truetype(os.path.join(KOK, "fonts", ad), b)
 
 AD, KULLANICI = "Uğur Karakaş", "@ugrkrakas"
-MAVI = (0, 149, 246)
-IG = [(254, 218, 117), (250, 126, 30), (214, 41, 118), (150, 47, 191), (79, 91, 213)]
+UST = "SEYAHAT · ROTA · HARİTA"
+ZEMIN = (245, 245, 247)
+SIYAH = (29, 29, 31)
+GRI = (110, 110, 115)
+TURUNCU = (255, 159, 10)
 
 # zamanlama (sn)
-T_AVATAR, T_YAZI, T_BUTON = 0.10, 0.55, 1.05
-T_TAP1, T_TAP2, T_SON = 1.85, 2.75, 3.45
+T_FOTO, T_YAZI, T_KART = 0.00, 0.35, 0.95
+T_TAKIP, T_KAYDET = 1.90, 2.55
 
 
-# ---------- yardımcılar ----------
 def sat(x):
     return max(0.0, min(1.0, x))
 
 
-def ease_out(x):
-    x = sat(x); return 1 - (1 - x) ** 3
+def eo(x):  # ease-out quint: hızlı başlar, çok yumuşak oturur
+    x = sat(x); return 1 - (1 - x) ** 5
 
 
-def spring(x):
-    """0→1, hafif taşmalı (overshoot) yay."""
-    x = sat(x)
-    return 1 - math.exp(-6 * x) * math.cos(9 * x) if x < 1 else 1.0
+def eio(x):
+    x = sat(x); return x * x * (3 - 2 * x)
 
 
 def lerp(a, b, t):
     return a + (b - a) * t
+
+
+def mix(c1, c2, t):
+    return tuple(int(round(lerp(a, b, t))) for a, b in zip(c1, c2))
 
 
 def daire_maske(d, ss=4):
@@ -50,249 +58,167 @@ def daire_maske(d, ss=4):
     return m.resize((d, d), Image.LANCZOS)
 
 
-def yuvarlak_dikdortgen(w, h, r, renk, ss=3):
-    im = Image.new("RGBA", (w * ss, h * ss), (0, 0, 0, 0))
-    ImageDraw.Draw(im).rounded_rectangle((0, 0, w * ss - 1, h * ss - 1), r * ss, fill=renk)
-    return im.resize((w, h), Image.LANCZOS)
+def solgun(k, alfa):
+    if alfa >= 0.999:
+        return k
+    k = k.copy(); k.putalpha(k.getchannel("A").point(lambda v: int(v * alfa)))
+    return k
 
 
-def konik_gradyan(d):
-    y, x = np.mgrid[0:d, 0:d] - d / 2
-    a = (np.arctan2(y, x) + math.pi * 0.75) % (2 * math.pi) / (2 * math.pi)  # sol-alttan başla
-    stops = np.linspace(0, 1, len(IG))
-    out = np.zeros((d, d, 3))
-    for c in range(3):
-        out[..., c] = np.interp(a, stops, [k[c] for k in IG])
-    return Image.fromarray(out.astype(np.uint8), "RGB")
-
-
-def yer(img, katman, cx, cy, olcek=1.0, alfa=1.0):
-    """katman (RGBA) ortası (cx,cy) olacak şekilde, ölçek ve opaklıkla yapıştır."""
-    if alfa <= 0.003 or olcek <= 0.01:
+def yer(img, k, cx, cy, alfa=1.0):
+    if alfa <= 0.003:
         return
-    k = katman
-    if abs(olcek - 1) > 1e-3:
-        k = k.resize((max(1, int(k.width * olcek)), max(1, int(k.height * olcek))), Image.LANCZOS)
-    if alfa < 0.999:
-        a = k.getchannel("A").point(lambda v: int(v * alfa))
-        k = k.copy(); k.putalpha(a)
+    k = solgun(k, alfa)
     img.alpha_composite(k, (int(round(cx - k.width / 2)), int(round(cy - k.height / 2))))
 
 
-def yazi_katmani(metin, font, renk, golge=True):
-    bb = font.getbbox(metin)
-    w, h = bb[2] - bb[0] + 40, bb[3] - bb[1] + 40
-    im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    if golge:
-        g = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-        ImageDraw.Draw(g).text((20 - bb[0], 22 - bb[1]), metin, font=font, fill=(0, 0, 0, 110))
-        im.alpha_composite(g.filter(ImageFilter.GaussianBlur(8)))
-    ImageDraw.Draw(im).text((20 - bb[0], 20 - bb[1]), metin, font=font, fill=renk)
+def yazi(metin, font, renk, aralik=0):
+    """aralik: harf aralığı (px) — küçük başlıklar için."""
+    gen = sum(font.getlength(c) for c in metin) + aralik * (len(metin) - 1) if aralik else font.getlength(metin)
+    asc, desc = font.getmetrics()
+    im = Image.new("RGBA", (int(gen) + 8, asc + desc + 8), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    if aralik:
+        x = 4
+        for c in metin:
+            d.text((x, 4), c, font=font, fill=renk); x += font.getlength(c) + aralik
+    else:
+        d.text((4, 4), metin, font=font, fill=renk)
     return im
 
 
-# ---------- ikonlar ----------
-def kisi_arti(boy, renk):
+def golge(w, h, r, bulanik=40, opak=34, dy=20):
+    p = 120
+    g = Image.new("RGBA", (w + p * 2, h + p * 2), (0, 0, 0, 0))
+    ImageDraw.Draw(g).rounded_rectangle((p, p + dy, p + w, p + h + dy), r, fill=(0, 0, 0, opak))
+    return g.filter(ImageFilter.GaussianBlur(bulanik))
+
+
+def kutu(w, h, r, dolgu, kenar=None, ss=3):
+    im = Image.new("RGBA", (w * ss, h * ss), (0, 0, 0, 0))
+    ImageDraw.Draw(im).rounded_rectangle((0, 0, w * ss - 1, h * ss - 1), r * ss, fill=dolgu,
+                                         outline=kenar, width=(2 * ss if kenar else 0))
+    return im.resize((w, h), Image.LANCZOS)
+
+
+def arti_ikon(boy, renk):
     ss = 4; s = boy * ss
-    im = Image.new("RGBA", (s, s), (0, 0, 0, 0)); d = ImageDraw.Draw(im); lw = int(s * 0.09)
-    d.ellipse((s * .12, s * .10, s * .50, s * .48), outline=renk, width=lw)
-    d.arc((s * .0, s * .55, s * .62, s * 1.15), 200, 340, fill=renk, width=lw)
-    d.line((s * .78, s * .30, s * .78, s * .66), fill=renk, width=lw)
-    d.line((s * .60, s * .48, s * .96, s * .48), fill=renk, width=lw)
+    im = Image.new("RGBA", (s, s), (0, 0, 0, 0)); d = ImageDraw.Draw(im); lw = int(s * .11)
+    d.line((s / 2, s * .14, s / 2, s * .86), fill=renk, width=lw)
+    d.line((s * .14, s / 2, s * .86, s / 2), fill=renk, width=lw)
     return im.resize((boy, boy), Image.LANCZOS)
 
 
-def tik_ikon(boy, renk, ilerleme=1.0):
+def tik_ikon(boy, renk):
     ss = 4; s = boy * ss
-    im = Image.new("RGBA", (s, s), (0, 0, 0, 0)); d = ImageDraw.Draw(im); lw = int(s * 0.12)
-    p = [(s * .12, s * .52), (s * .40, s * .80), (s * .90, s * .22)]
-    l1 = math.dist(p[0], p[1]); l2 = math.dist(p[1], p[2]); L = (l1 + l2) * ilerleme
-    if L > 0:
-        t = min(1, L / l1)
-        d.line([p[0], (lerp(p[0][0], p[1][0], t), lerp(p[0][1], p[1][1], t))], fill=renk, width=lw, joint="curve")
-        if L > l1:
-            t = (L - l1) / l2
-            d.line([p[1], (lerp(p[1][0], p[2][0], t), lerp(p[1][1], p[2][1], t))], fill=renk, width=lw, joint="curve")
-        for q in [p[0]] + ([p[1]] if L > l1 else []):
-            d.ellipse((q[0] - lw / 2, q[1] - lw / 2, q[0] + lw / 2, q[1] + lw / 2), fill=renk)
+    im = Image.new("RGBA", (s, s), (0, 0, 0, 0)); d = ImageDraw.Draw(im); lw = int(s * .12)
+    d.line([(s * .12, s * .52), (s * .40, s * .80), (s * .90, s * .22)], fill=renk, width=lw, joint="curve")
     return im.resize((boy, boy), Image.LANCZOS)
 
 
-def yer_imi(boy, renk, dolu):
+def yer_imi(boy, renk, dolgu=0.0):
+    """dolgu 0..1: alttan yukarı dolar."""
     ss = 4; s = boy * ss
-    im = Image.new("RGBA", (s, s), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    pts = [(s * .22, s * .08), (s * .78, s * .08), (s * .78, s * .92), (s * .50, s * .68), (s * .22, s * .92)]
-    if dolu:
-        d.polygon(pts, fill=renk)
-    d.line(pts + [pts[0]], fill=renk, width=int(s * .09), joint="curve")
+    pts = [(s * .24, s * .10), (s * .76, s * .10), (s * .76, s * .90), (s * .50, s * .68), (s * .24, s * .90)]
+    im = Image.new("RGBA", (s, s), (0, 0, 0, 0))
+    if dolgu > 0:
+        dl = Image.new("L", (s, s), 0); ImageDraw.Draw(dl).polygon(pts, fill=255)
+        m = Image.new("L", (s, s), 0); ImageDraw.Draw(m).rectangle((0, s * (1 - dolgu), s, s), fill=255)
+        im.paste(renk, (0, 0), Image.fromarray(np.minimum(np.array(dl), np.array(m))))
+    ImageDraw.Draw(im).line(pts + [pts[0], pts[1]], fill=renk, width=int(s * .085), joint="curve")
     return im.resize((boy, boy), Image.LANCZOS)
 
 
-def kalp(boy, renk):
-    ss = 4; s = boy * ss
-    im = Image.new("RGBA", (s, s), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    d.ellipse((0, s * .05, s * .55, s * .58), fill=renk)
-    d.ellipse((s * .45, s * .05, s, s * .58), fill=renk)
-    d.polygon([(s * .04, s * .42), (s * .96, s * .42), (s * .5, s * .95)], fill=renk)
-    return im.resize((boy, boy), Image.LANCZOS)
-
-
-# ---------- sahne hazırlığı ----------
 def hazirla(foto):
     src = Image.open(foto).convert("RGB")
-    # arka plan: kapla, bulanıklaştır, karart
-    oran = max(W * 1.15 / src.width, H * 1.15 / src.height)
-    bg = src.resize((int(src.width * oran), int(src.height * oran)), Image.LANCZOS)
-    bg = bg.filter(ImageFilter.GaussianBlur(38))
-    bg = Image.blend(bg, Image.new("RGB", bg.size, (12, 10, 9)), 0.52)
-    # alttan/üstten hafif vinyet
-    v = Image.new("L", (1, 256))
-    for i in range(256):
-        v.putpixel((0, i), int(70 * abs(i - 128) / 128))
-    bg.paste((0, 0, 0), (0, 0), v.resize(bg.size))
-
-    # avatar: yüze odaklı kare kırpım
     s = min(src.width, src.height)
-    k = int(s * 0.63); cx, cy = src.width * 0.515, src.height * 0.55
-    av = src.crop((int(cx - k / 2), int(cy - k / 2), int(cx + k / 2), int(cy + k / 2)))
-    AV = 460
-    av = av.resize((AV, AV), Image.LANCZOS).convert("RGBA")
-    av.putalpha(daire_maske(AV))
-    RING = AV + 64
-    return dict(bg=bg, av=av, RING=RING, grad=konik_gradyan(RING * 2))
+    k = int(s * 0.66); cx, cy = src.width * 0.52, src.height * 0.56
+    kir = src.crop((int(cx - k / 2), int(cy - k / 2), int(cx + k / 2), int(cy + k / 2)))
+    AV = 400
+    buyuk = kir.resize((int(AV * 1.08), int(AV * 1.08)), Image.LANCZOS)  # içten yavaş zoom için pay
+    sb = lambda b: F("Inter-SemiBold.otf", b)
+    f = dict(
+        ust=yazi(UST, sb(26), GRI + (255,), aralik=7),
+        ad=yazi(AD, F("InterDisplay-SemiBold.otf", 84), SIYAH + (255,)),
+        kul=yazi(KULLANICI, F("Inter-Medium.otf", 38), GRI + (255,)),
+        cta=yazi("YENİ ROTALAR HER HAFTA", sb(24), GRI + (255,), aralik=6),
+        takip=yazi("Takip et", sb(38), (255, 255, 255, 255)),
+        takipte=yazi("Takiptesin", sb(38), SIYAH + (255,)),
+        kaydet=yazi("Kaydet", sb(38), SIYAH + (255,)),
+    )
+    return dict(AV=AV, foto=buyuk, maske=daire_maske(AV), cer=daire_maske(AV + 20), f=f)
 
 
-def halka(R, grad, ilerleme, donus):
-    """Instagram hikaye halkası; ilerleme 0..1 çizim, donus derece."""
-    ss = 2; D = R * ss
-    g = grad.rotate(-donus, resample=Image.BICUBIC) if donus else grad
-    m = Image.new("L", (D, D), 0); d = ImageDraw.Draw(m)
-    d.pieslice((0, 0, D - 1, D - 1), 135, 135 + 360 * ilerleme, fill=255)
-    ic = Image.new("L", (D, D), 0)
-    t = int(14 * ss)
-    ImageDraw.Draw(ic).ellipse((t, t, D - 1 - t, D - 1 - t), fill=255)
-    m = ImageChops.subtract(m, ic)
-    im = g.convert("RGBA"); im.putalpha(m)
-    return im.resize((R, R), Image.LANCZOS)
+def ikon_yazi(kart, ik, k, bx, by, bw, bh, al=1.0, bosluk=14):
+    if al <= 0.01:
+        return
+    gw = ik.width + bosluk + k.width - 8
+    x0 = bx + (bw - gw) // 2
+    kart.alpha_composite(solgun(ik, al), (int(x0), by + (bh - ik.height) // 2))
+    kart.alpha_composite(solgun(k, al), (int(x0 + ik.width + bosluk - 4), by + (bh - k.height) // 2))
 
 
-# ---------- kare çizimi ----------
-def kare(t, S, fonts):
-    # arka plan yavaş zoom
-    z = 1 + 0.05 * (t / SURE)
-    bw, bh = S["bg"].size
-    cw, ch = W * 1.1 / z, H * 1.1 / z
-    x0, y0 = (bw - cw) / 2, (bh - ch) / 2
-    img = S["bg"].crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch))).resize((W, H), Image.BILINEAR).convert("RGBA")
+def kare(t, S):
+    img = Image.new("RGBA", (W, H), ZEMIN + (255,))
+    f = S["f"]; CX = W // 2
 
-    CX, AY = W // 2, 690
-    # avatar + halka
-    a = spring((t - T_AVATAR) / 0.9)
-    if a > 0:
-        R = S["RING"]
-        hl = halka(R, S["grad"], ease_out((t - T_AVATAR - 0.05) / 0.85), donus=t * 40)
-        # arka beyaz boşluk (IG'deki gibi)
-        bos = Image.new("RGBA", (R - 20, R - 20), (0, 0, 0, 0))
-        ImageDraw.Draw(bos).ellipse((0, 0, R - 21, R - 21), fill=(18, 16, 15, 255))
-        bos = bos.resize(bos.size)
-        bos.putalpha(daire_maske(R - 20))
-        # gölge
-        gl = Image.new("RGBA", (R + 120, R + 120), (0, 0, 0, 0))
-        ImageDraw.Draw(gl).ellipse((60, 80, R + 60, R + 100), fill=(0, 0, 0, 120))
-        gl = gl.filter(ImageFilter.GaussianBlur(30))
-        yer(img, gl, CX, AY, a, sat(a))
-        yer(img, hl, CX, AY, a)
-        yer(img, bos, CX, AY, a)
-        yer(img, S["av"], CX, AY, a * (1 + 0.015 * math.sin(max(0, t - 1.2) * 2.2)))
+    # fotoğraf: hafif yükselerek gelir, içte çok yavaş zoom
+    AV = S["AV"]; FY = 640
+    p = eo((t - T_FOTO) / 1.0)
+    z = lerp(1.08, 1.0, eio(t / SURE))
+    fw = int(AV * z)
+    fot = S["foto"].resize((fw, fw), Image.BILINEAR)
+    o = (fw - AV) // 2
+    fot = fot.crop((o, o, o + AV, o + AV)).convert("RGBA"); fot.putalpha(S["maske"])
+    cy = FY + 50 * (1 - p)
+    g = Image.new("RGBA", (AV + 240, AV + 240), (0, 0, 0, 0))
+    ImageDraw.Draw(g).ellipse((120, 146, AV + 120, AV + 146), fill=(0, 0, 0, 44))
+    yer(img, g.filter(ImageFilter.GaussianBlur(34)), CX, cy, p)
+    cer = Image.new("RGBA", (AV + 20, AV + 20), (255, 255, 255, 255)); cer.putalpha(S["cer"])
+    yer(img, cer, CX, cy, p)
+    yer(img, fot, CX, cy, p)
 
-    # isim + kullanıcı adı
-    for i, (kat, yy) in enumerate([(fonts["ad"], 1060), (fonts["kul"], 1135)]):
-        p = ease_out((t - T_YAZI - i * 0.12) / 0.55)
-        yer(img, kat, CX, yy + 40 * (1 - p), 1, p)
-    p = ease_out((t - T_YAZI - 0.3) / 0.6)
-    yer(img, fonts["alt"], CX, 1205 + 30 * (1 - p), 1, p * 0.85)
+    # yazılar
+    for i, (k, y) in enumerate([(f["ust"], 950), (f["ad"], 1040), (f["kul"], 1115)]):
+        q = eo((t - T_YAZI - i * 0.09) / 0.9)
+        yer(img, k, CX, y + 28 * (1 - q), q)
 
-    # butonlar
-    BW, BH, BY = 600, 124, 1360
-    takip = t >= T_TAP1 + 0.12
-    for i, by in enumerate([BY, BY + BH + 30]):
-        p = spring((t - T_BUTON - i * 0.15) / 0.8)
-        if p <= 0:
-            continue
-        basma = 0
-        tt = T_TAP1 if i == 0 else T_TAP2
-        if tt - 0.05 < t < tt + 0.25:
-            basma = math.sin(math.pi * sat((t - tt + 0.05) / 0.3))
-        sc = p * (1 - 0.06 * basma)
-        if i == 0:
-            if not takip:
-                bt = yuvarlak_dikdortgen(BW, BH, 30, MAVI + (255,))
-                ik = kisi_arti(54, (255, 255, 255, 255)); yz = fonts["takip"]
-            else:
-                q = ease_out((t - T_TAP1 - 0.12) / 0.3)
-                c = tuple(int(lerp(MAVI[j], 255, q)) for j in range(3))
-                bt = yuvarlak_dikdortgen(BW, BH, 30, c + (int(lerp(255, 46, q)),))
-                bt2 = yuvarlak_dikdortgen(BW, BH, 30, (255, 255, 255, 0))
-                ImageDraw.Draw(bt2).rounded_rectangle((1, 1, BW - 2, BH - 2), 30, outline=(255, 255, 255, int(110 * q)), width=3)
-                bt.alpha_composite(bt2)
-                ik = tik_ikon(50, (255, 255, 255, 255), ease_out((t - T_TAP1 - 0.15) / 0.35)); yz = fonts["takipte"]
-        else:
-            dolu = t >= T_TAP2 + 0.12
-            bt = yuvarlak_dikdortgen(BW, BH, 30, (255, 255, 255, 46))
-            ImageDraw.Draw(bt).rounded_rectangle((1, 1, BW - 2, BH - 2), 30, outline=(255, 255, 255, 110), width=3)
-            ik = yer_imi(52, (255, 255, 255, 255), dolu)
-            if dolu:
-                pop = 1 + 0.35 * math.sin(math.pi * sat((t - T_TAP2 - 0.12) / 0.3))
-                ik = ik.resize((int(52 * pop), int(52 * pop)), Image.LANCZOS)
-            yz = fonts["kaydedildi"] if dolu else fonts["kaydet"]
-        tw = yz.width - 40
-        gw = ik.width + 22 + tw
-        sx0 = (BW - gw) / 2
-        bt.alpha_composite(ik, (int(sx0 + (52 - ik.width) / 2), int(BH / 2 - ik.height / 2)))
-        bt.alpha_composite(yz, (int(sx0 + 52 + 22 - 20), int(BH / 2 - yz.height / 2)))
-        yer(img, bt, CX, by + BH / 2, sc, sat(p * 1.5))
+    # kart
+    q = eo((t - T_KART) / 0.9)
+    if q > 0:
+        KW, KH, KY, P = 820, 290, 1390, 120
+        kart = golge(KW, KH, 44)
+        kart.alpha_composite(kutu(KW, KH, 44, (255, 255, 255, 255)), (P, P))
+        c = f["cta"]; kart.alpha_composite(c, (P + (KW - c.width) // 2, P + 50))
+        BW, BH, BY = 350, 100, P + 130
+        # Takip et: siyah dolgu → açık kenarlı "Takiptesin"
+        s1 = eio((t - T_TAKIP) / 0.35)
+        b1x = P + KW // 2 - BW - 12
+        kart.alpha_composite(kutu(BW, BH, 50, mix(SIYAH, (255, 255, 255), s1) + (255,),
+                                  mix(SIYAH, (214, 214, 218), s1) + (255,)), (b1x, BY))
+        ikon_yazi(kart, arti_ikon(28, (255, 255, 255, 255)), f["takip"], b1x, BY, BW, BH, 1 - s1)
+        ikon_yazi(kart, tik_ikon(30, TURUNCU + (255,)), f["takipte"], b1x, BY, BW, BH, s1)
+        # Kaydet: yer imi turuncu dolar
+        s2 = eio((t - T_KAYDET) / 0.45)
+        b2x = P + KW // 2 + 12
+        kart.alpha_composite(kutu(BW, BH, 50, (255, 255, 255, 255), (214, 214, 218, 255)), (b2x, BY))
+        ikon_yazi(kart, yer_imi(36, mix(SIYAH, TURUNCU, s2) + (255,), s2), f["kaydet"], b2x, BY, BW, BH, 1, 10)
+        yer(img, kart, CX, KY + KH / 2 + 40 * (1 - q), q)
 
-        # dokunma halkası
-        if tt - 0.05 < t < tt + 0.5:
-            q = sat((t - tt + 0.05) / 0.55)
-            r = int(60 + 140 * ease_out(q))
-            hd = Image.new("RGBA", (r * 2 + 8, r * 2 + 8), (0, 0, 0, 0))
-            ImageDraw.Draw(hd).ellipse((4, 4, r * 2 + 4, r * 2 + 4), outline=(255, 255, 255, int(200 * (1 - q))), width=6)
-            ImageDraw.Draw(hd).ellipse((r - 40 + 4, r - 40 + 4, r + 44, r + 44), fill=(255, 255, 255, int(120 * (1 - q))))
-            yer(img, hd, CX + 150, by + BH / 2)
-
-    # kayıt sonrası küçük kalpler
-    if t > T_TAP2 + 0.1:
-        rng = np.random.default_rng(3)
-        for k in range(9):
-            q = (t - T_TAP2 - 0.1 - k * 0.05) / 1.3
-            if 0 < q < 1:
-                x = CX + 365 + rng.uniform(-35, 45) + 30 * math.sin(q * 6 + k)
-                y = BY + BH + 30 + BH / 2 - 420 * ease_out(q) - rng.uniform(0, 60)
-                renk = IG[k % len(IG)]
-                yer(img, kalp(int(rng.uniform(34, 56)), renk + (255,)), x, y, 1 - 0.3 * q, 1 - q ** 2)
-
-    # kapanış: hafif kararma
-    if t > SURE - 0.35:
-        k = Image.new("RGBA", (W, H), (0, 0, 0, int(255 * ease_out((t - SURE + 0.35) / 0.35))))
-        img.alpha_composite(k)
+    # son 0.25 sn zemine yumuşak geçiş
+    if t > SURE - 0.25:
+        img.alpha_composite(Image.new("RGBA", (W, H), ZEMIN + (int(255 * eio((t - SURE + 0.25) / 0.25)),)))
     return img.convert("RGB")
 
 
 def ses(yol):
-    N = int(SURE * sx.SR)
-    iz = np.zeros((N, 2))
-    sx.ekle(iz, sx.whoosh(0.8, tohum=11, parlak=0.8), T_AVATAR - 0.15, 0.35)
-    sx.ekle(iz, sx.nefes(0.6, tohum=12), T_YAZI, 0.25)
-    for tt, ton in [(T_TAP1, 2600), (T_TAP2, 3400)]:
-        sx.ekle(iz, sx.tik(tohum=int(ton), ton=ton), tt, 0.7)
-    # kayıtta yumuşak "pop" (kısa sinüs çan)
-    n = int(0.35 * sx.SR); tt = np.arange(n) / sx.SR
-    pop = (np.sin(2 * np.pi * 880 * tt) + 0.5 * np.sin(2 * np.pi * 1320 * tt)) * np.exp(-tt * 14)
-    sx.ekle(iz, np.stack([pop, pop], 1) / 1.5, T_TAP2 + 0.1, 0.35)
-    m = np.max(np.abs(iz)) or 1
-    iz = iz / m * 0.6
-    fade = int(0.3 * sx.SR); iz[-fade:] *= np.linspace(1, 0, fade)[:, None]
+    """Çok sade: girişte yumuşak hava, iki küçük UI tıkı."""
+    N = int(SURE * sx.SR); iz = np.zeros((N, 2))
+    sx.ekle(iz, sx.nefes(0.7, tohum=12), 0.0, 0.18)
+    sx.ekle(iz, sx.tik(tohum=21, ton=1800), T_TAKIP, 0.30)
+    sx.ekle(iz, sx.tik(tohum=22, ton=2200), T_KAYDET, 0.30)
+    iz = iz / (np.max(np.abs(iz)) or 1) * 0.35
+    fd = int(0.3 * sx.SR); iz[-fd:] *= np.linspace(1, 0, fd)[:, None]
     from scipy.io import wavfile
     wavfile.write(yol, sx.SR, (iz * 32767).astype(np.int16))
 
@@ -302,17 +228,8 @@ def main():
     ap.add_argument("foto"); ap.add_argument("cikti"); ap.add_argument("--kare", type=float)
     a = ap.parse_args()
     S = hazirla(a.foto)
-    fonts = dict(
-        ad=yazi_katmani(AD, F("InterDisplay-SemiBold.otf", 72), (255, 255, 255, 255)),
-        kul=yazi_katmani(KULLANICI, F("Inter-Medium.otf", 44), (255, 255, 255, 215)),
-        alt=yazi_katmani("Yeni rotalar için", F("CormorantGaramond-Italic.ttf", 54), (255, 255, 255, 235)),
-        takip=yazi_katmani("Takip et", F("Inter-SemiBold.otf", 46), (255, 255, 255, 255), False),
-        takipte=yazi_katmani("Takip ediliyor", F("Inter-SemiBold.otf", 46), (255, 255, 255, 255), False),
-        kaydet=yazi_katmani("Kaydet", F("Inter-SemiBold.otf", 46), (255, 255, 255, 255), False),
-        kaydedildi=yazi_katmani("Kaydedildi", F("Inter-SemiBold.otf", 46), (255, 255, 255, 255), False),
-    )
     if a.kare is not None:
-        kare(a.kare, S, fonts).save(a.cikti); return
+        kare(a.kare, S).save(a.cikti); return
     wav = a.cikti + ".wav"; ses(wav)
     gecici = a.cikti[:-4] + ".tmp.mp4"
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
@@ -321,7 +238,7 @@ def main():
                           "-pix_fmt", "yuv420p", "-c:a", "aac", "-ar", "48000", "-ac", "2", "-b:a", "192k",
                           "-shortest", "-movflags", "+faststart", gecici], stdin=subprocess.PIPE)
     for i in range(int(SURE * FPS)):
-        p.stdin.write(kare(i / FPS, S, fonts).tobytes())
+        p.stdin.write(kare(i / FPS, S).tobytes())
     p.stdin.close()
     if p.wait() == 0:
         os.replace(gecici, a.cikti)
