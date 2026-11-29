@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<!-- Sinematik harita rehberi şablonu (pro).
+     sablon.html ile aynı JSON'u okur; farkı: 3D binalar ve eğik kamera, duraklar arası çizilen rota,
+     maskeli yazı açılışları, kesme + itme (push) geçişleri, renk düzeltme, vinyet ve film greni. -->
+<style>
+@font-face{font-family:Inter;src:url(../../fonts/Inter-Regular.otf);font-weight:400}
+@font-face{font-family:Inter;src:url(../../fonts/Inter-Medium.otf);font-weight:500}
+@font-face{font-family:Inter;src:url(../../fonts/Inter-SemiBold.otf);font-weight:600}
+@font-face{font-family:InterDisplay;src:url(../../fonts/InterDisplay-SemiBold.otf);font-weight:600}
+@font-face{font-family:InterDisplay;src:url(../../fonts/InterDisplay-Medium.otf);font-weight:500}
+:root{--ink:#1D1D1F;--ink2:#6E6E73;--zemin:#F2EEE6;--glass:rgba(255,255,255,.9)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--zemin);font-family:Inter;color:var(--ink);-webkit-font-smoothing:antialiased}
+#m{position:absolute;inset:0}
+#ui{position:absolute;inset:0;pointer-events:none}
+/* ufuk pusu: eğik kamerada uzak karoları yumuşakça siler */
+.pus{position:absolute;left:0;right:0;top:0;height:900px;background:linear-gradient(180deg,var(--zemin) 0%,var(--zemin) 18%,rgba(242,238,230,0) 100%)}
+.tam{position:absolute;inset:0;opacity:0;overflow:hidden;background:#000}
+.tam img{position:absolute;inset:-2%;width:104%;height:104%;object-fit:cover;filter:contrast(1.07) saturate(1.06) brightness(.98)}
+.tam .kar{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.1) 30%,rgba(0,0,0,.18) 55%,rgba(0,0,0,.7) 100%)}
+.ust{position:absolute;top:132px;left:64px;right:64px;display:flex;justify-content:space-between;align-items:center;font:600 26px Inter;letter-spacing:.24em;text-transform:uppercase}
+.ust .h{letter-spacing:0;text-transform:none;font-weight:500;font-size:28px}
+.ust.koyu{color:var(--ink)}
+.ust.acik{color:#fff}.ust.acik span{text-shadow:0 1px 14px rgba(0,0,0,.4)}
+.bar{position:absolute;top:186px;left:64px;right:64px;display:flex;gap:8px}
+.bar i{flex:1;height:5px;border-radius:3px;background:rgba(127,127,127,.26);overflow:hidden;position:relative}
+.bar i b{position:absolute;inset:0;transform-origin:left;transform:scaleX(0)}
+/* durak fotoğrafı */
+.ust-foto{position:absolute;left:0;top:0;width:1080px;height:1200px;opacity:0;overflow:hidden;
+  -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 74%,transparent 100%)}
+.ust-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:contrast(1.07) saturate(1.06) brightness(.98)}
+.ust-foto .kar{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,0) 28%)}
+.kart{position:absolute;left:60px;width:960px;top:950px;border-radius:40px;background:var(--glass);
+  backdrop-filter:blur(30px) saturate(1.5);box-shadow:0 40px 90px rgba(0,0,0,.18),0 2px 6px rgba(0,0,0,.05);opacity:0;padding:38px 48px 46px}
+.kart>*{will-change:transform}
+.satir{display:flex;align-items:center;gap:16px;margin-bottom:16px}
+.no{font:600 24px Inter;letter-spacing:.14em;color:var(--ink2)}
+.katad{font:600 24px Inter;letter-spacing:.18em;text-transform:uppercase}
+.cizgi{width:34px;height:3px;border-radius:2px}
+.etiket{margin-left:auto;font:600 24px Inter;padding:10px 20px;border-radius:22px;background:rgba(29,29,31,.06)}
+.ad{font:600 76px InterDisplay;letter-spacing:-.02em;line-height:1.04;margin-bottom:14px}
+.metin{font:400 36px Inter;line-height:1.36;color:var(--ink2)}
+.mask{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}
+.mask>span{display:inline-block;will-change:transform}
+/* tam ekran başlıklar */
+.baslik{position:absolute;left:80px;right:80px;color:#fff;text-shadow:0 2px 30px rgba(0,0,0,.3)}
+.baslik .k{font:600 26px Inter;letter-spacing:.3em;text-transform:uppercase;margin-bottom:26px}
+.baslik .b{font:600 158px InterDisplay;letter-spacing:-.035em;line-height:.96}
+.baslik .a{font:500 40px Inter;margin-top:32px;line-height:1.3}
+.baslik .d{width:20px;height:20px;border-radius:10px;margin-bottom:26px}
+.son{position:absolute;left:60px;width:960px;top:262px;border-radius:40px;background:var(--glass);backdrop-filter:blur(30px) saturate(1.5);
+  box-shadow:0 40px 90px rgba(0,0,0,.16);opacity:0;padding:52px 56px 54px;text-align:center}
+.son .k{font:600 24px Inter;letter-spacing:.26em;text-transform:uppercase;color:var(--ink2);margin-bottom:20px}
+.son .ad{font:600 92px InterDisplay;letter-spacing:-.02em;line-height:1.04;margin-bottom:0}
+/* pin: sade numaralı daire + aktif durakta isim etiketi */
+.pin{position:absolute;left:0;top:0;width:0;height:0}
+.pin .h{position:absolute;left:-60px;top:-60px;width:120px;height:120px;border-radius:60px;opacity:0}
+.pin .d{position:absolute;left:-34px;top:-34px;width:68px;height:68px;border-radius:34px;border:5px solid #fff;
+  box-shadow:0 10px 24px rgba(0,0,0,.28);display:flex;align-items:center;justify-content:center;color:#fff;font:600 30px Inter}
+.pin .lbl{position:absolute;left:46px;top:-30px;white-space:nowrap;background:#fff;color:var(--ink);font:600 30px Inter;padding:12px 22px;border-radius:30px;
+  box-shadow:0 10px 26px rgba(0,0,0,.16);opacity:0;transform-origin:0 50%}
+/* son katmanlar */
+.vin{position:absolute;inset:0;background:radial-gradient(ellipse 85% 70% at 50% 48%,rgba(0,0,0,0) 60%,rgba(0,0,0,.22) 100%)}
+#gren{position:absolute;inset:0;width:1080px;height:1920px;opacity:.07;mix-blend-mode:overlay;image-rendering:pixelated}
+#flas{position:absolute;inset:0;background:#fff;opacity:0}
+</style></head>
+<body><div id="m"></div><div id="ui"></div>
+<script src="node_modules/maplibre-gl/dist/maplibre-gl.js"></script>
+<script>
+const V = window.VERI, H = V.harita, K = H.kategoriler, D = H.duraklar;
+const ease = u => u<.5 ? 4*u*u*u : 1-Math.pow(-2*u+2,3)/2;
+const eOut = u => 1-Math.pow(1-u,3);
+const eOut5 = u => 1-Math.pow(1-u,5);
+const eIn = u => u*u*u;
+const cl = (x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const lerp=(a,b,u)=>a+(b-a)*u;
+const pencere=(u,a,b,gir=.4,cik=.35)=>Math.min(eOut(cl((u-a)/gir)),1-cl((u-(b-cik))/cik));
+
+// ---------- zaman çizelgesi (sablon.html ile aynı; seslendirme.py buna göre süre yazar) ----------
+const SEG=[]; let t0=0;
+const SURE=H.sureler||null; let si=0;
+const add=(o)=>{if(SURE) o.d=SURE[si++]; o.t=t0;SEG.push(o);t0+=o.d;return o};
+const G=add({tip:'giris',d:4.4});
+const katSira=[]; for(const s of D) if(!katSira.includes(s.kat)) katSira.push(s.kat);
+D.forEach((s,i)=>{s.i=i});
+const KAT_EKRAN = H.kategori_ekrani ?? (katSira.length>1);
+for(const k of katSira){ if(KAT_EKRAN) add({tip:'kat',kat:k,d:1.7});
+  for(const s of D.filter(s=>s.kat===k)) add({tip:'durak',s,d:3.6}); }
+const SON=add({tip:'son',d:4.2});
+const TOPLAM=t0;
+const FB=KAT_EKRAN?.35:1.6;   // durakta fotoğrafın girdiği an (önce harita uçuşu)
+// ses efektleri için geçiş anları
+window.SEG_OZET=SEG.map(g=>({tip:g.tip,t:g.t,d:g.d,ad:g.s?g.s.ad:(g.kat||'')}));
+window.OLAYLAR=[{tip:'baslik',t:.25},{tip:'gecis',t:G.d-1.75}];
+SEG.forEach(g=>{ if(g.tip==='durak'){ window.OLAYLAR.push({tip:'pin',t:g.t+.95},{tip:'gecis',t:g.t+FB-.12});
+  const n=Array.isArray(g.s.foto)?g.s.foto.length:1; for(let j=1;j<n;j++) window.OLAYLAR.push({tip:'kesme',t:g.t+FB+j*(g.d-FB)/n}); }
+  if(g.tip==='son') window.OLAYLAR.push({tip:'gecis',t:g.t},{tip:'son',t:g.t+1.3}); });
+
+// ---------- kamera: eğik (pitch), duraklarda yavaş yörünge (bearing) ----------
+const PAD_DURAK=1240, PITCH_DURAK=58;
+const YON=[-28,22,-14,30,-22,12,-30,18];
+let KEYS=[];
+function kameraKur(map){
+  const city={c:H.sehir_kamera.merkez,z:H.sehir_kamera.zoom,p:0,b:-8,pt:42};
+  const ilk={c:H.sehir_kamera.merkez,z:H.sehir_kamera.zoom-1.1,p:0,b:-24,pt:0};
+  KEYS=[{t:0,...ilk},{t:G.d-1.9,...{...ilk,z:ilk.z+.35,b:-18}},{t:G.d,...city}];
+  let son=city;
+  for(const g of SEG){
+    if(g.tip==='durak'){
+      const b=YON[g.s.i%YON.length], z=(H.durak_zoom||15)+.55;
+      const c={c:g.s.konum,z,p:PAD_DURAK,b,pt:PITCH_DURAK};
+      KEYS.push({t:g.t,...son}); KEYS.push({t:g.t+1.05,...c,yuk:true});
+      const c2={...c,b:b+9,z:z+.18}; KEYS.push({t:g.t+g.d,...c2,lin:true}); son=c2;}
+    if(g.tip==='son'){
+      const bb=new maplibregl.LngLatBounds(); D.forEach(s=>bb.extend(s.konum));
+      const cam=map.cameraForBounds(bb,{padding:{top:900,bottom:330,left:170,right:170}});
+      const c={c:[cam.center.lng,cam.center.lat],z:cam.zoom-.15,p:0,b:-6,pt:38};
+      KEYS.push({t:g.t,...son}); KEYS.push({t:g.t+1.5,...c}); son={...c,b:6,z:c.z+.12};
+      KEYS.push({t:TOPLAM,...son,lin:true});}
+  }
+  KEYS.push({t:TOPLAM+1,...son});
+}
+function kamera(t){
+  let i=0; while(i<KEYS.length-2 && KEYS[i+1].t<=t) i++;
+  const a=KEYS[i], b=KEYS[i+1]; const r=cl((t-a.t)/Math.max(1e-6,b.t-a.t));
+  const u=b.lin? (r<.5?2*r*r:1-Math.pow(-2*r+2,2)/2)*.35+r*.65 : ease(r);
+  let z=lerp(a.z,b.z,u);
+  const km=Math.hypot((b.c[0]-a.c[0])*68,(b.c[1]-a.c[1])*111);
+  if(a.z>13 && b.z>13 && !b.lin) z-=Math.min(1.3,km*.36)*Math.sin(Math.PI*u);
+  // açı farkını kısa yoldan al
+  let db=((b.b-a.b+540)%360)-180;
+  return {center:[lerp(a.c[0],b.c[0],u),lerp(a.c[1],b.c[1],u)],zoom:z,bearing:a.b+db*u,pitch:lerp(a.pt,b.pt,u),
+          padding:{top:lerp(a.p,b.p,u),bottom:0,left:0,right:0}};
+}
+
+// ---------- arayüz ----------
+const ui=document.getElementById('ui');
+const el=(h)=>{const d=document.createElement('div');d.innerHTML=h.trim();return d.firstChild};
+const ekle=(h)=>{const e=el(h);ui.appendChild(e);return e};
+const maskele=(metin)=>metin.split('\n').map(l=>`<span class="mask"><span>${l}</span></span>`).join('');
+ekle(`<div class="pus"></div>`);
+const pinler=D.map(s=>ekle(`<div class="pin"><div class="h" style="background:${K[s.kat].renk}"></div>
+  <div class="d" style="background:${K[s.kat].renk}">${s.i+1}</div><div class="lbl">${s.ad}</div></div>`));
+const fotoList=s=>Array.isArray(s.foto)?s.foto:[s.foto];
+const ustFotolar=D.map(s=>ekle(`<div class="ust-foto">${fotoList(s).map(f=>`<img src="../../kaynak/${f}" style="object-position:${s.odak||'50% 50%'}">`).join('')}<div class="kar"></div></div>`));
+const kartlar=D.map(s=>ekle(`<div class="kart">
+ <div class="satir"><div class="cizgi" style="background:${K[s.kat].renk}"></div><div class="katad" style="color:${K[s.kat].renk}">${K[s.kat].ad}</div><div class="no">${String(s.i+1).padStart(2,'0')} / ${String(D.length).padStart(2,'0')}</div>${s.etiket?`<div class="etiket">${s.etiket}</div>`:''}</div>
+ <div class="ad">${maskele(s.ad)}</div><div class="metin">${s.metin}</div></div>`));
+const girisFoto=ekle(`<div class="tam"><img src="../../kaynak/${H.giris_foto}"><div class="kar"></div></div>`);
+const girisYazi=ekle(`<div class="baslik" style="${H.giris_yazi==='ust'?'top:260px':'bottom:470px'}"><div class="k">${maskele(H.giris_ust)}</div><div class="b">${maskele(H.giris_baslik)}</div><div class="a">${maskele(H.giris_alt)}</div></div>`);
+const bolumler={}; for(const k of katSira){const n=D.filter(s=>s.kat===k).length;
+  bolumler[k]={f:ekle(`<div class="tam"><img src="../../kaynak/${K[k].foto}"><div class="kar"></div></div>`),
+   y:ekle(`<div class="baslik" style="bottom:520px"><div class="d" style="background:${K[k].renk}"></div><div class="b">${maskele(K[k].ad)}</div><div class="a">${maskele(n+' yer')}</div></div>`)};}
+const son=ekle(`<div class="son"><div class="k">${maskele(D.length+' yer · tek harita')}</div><div class="ad">${maskele(H.kapanis)}</div></div>`);
+const ustK=ekle(`<div class="ust koyu"><span>${H.sehir}</span><span class="h">@ugrkrakas</span></div>`);
+const ustA=ekle(`<div class="ust acik"><span>${H.sehir}</span><span class="h">@ugrkrakas</span></div>`);
+const bar=ekle(`<div class="bar">${D.map(s=>`<i><b style="background:${K[s.kat].renk}"></b></i>`).join('')}</div>`);
+ekle(`<div class="vin"></div>`);
+const gren=ekle(`<canvas id="gren" width="540" height="960"></canvas>`);
+const flas=ekle(`<div id="flas"></div>`);
+
+function seg(t){for(let i=SEG.length-1;i>=0;i--) if(t>=SEG[i].t) return SEG[i]; return SEG[0]}
+function gorun(e,o,ty=0,sc=1){e.style.opacity=o;e.style.transform=`translateY(${ty}px) scale(${sc})`}
+// maskeli satırlar: alttan kayarak açılır, sırayla
+function satirlar(kok,u,gecik=0,ara=.07,sure=.6){
+  kok.querySelectorAll('.mask>span').forEach((s,j)=>{const a=eOut5(cl((u-gecik-j*ara)/sure));
+    s.style.transform=`translateY(${(1-a)*110}%)`;});
+}
+// Ken Burns: her fotoğrafa farklı yön
+function kb(img,u,j){
+  const yon=[[1,0],[-1,0],[0,1],[0,-1]][j%4];
+  const s=lerp(1.14,1.04,u), dx=yon[0]*lerp(-22,22,u), dy=yon[1]*lerp(-18,18,u);
+  img.style.transform=`translate(${dx}px,${dy}px) scale(${s})`;
+}
+// itme geçişi: hızlı büyüyüp oturur, ilk anlarda hafif bulanık
+function itme(img,u){const a=eOut5(cl(u/.55)); return {s:lerp(1.22,1,a),bl:lerp(8,0,cl(u/.25))};}
+
+function arayuz(t,map){
+  const g=seg(t), u=t-g.t;
+  let foto=0, fl=0;
+  // giriş
+  { const cikis=cl((t-(G.d-1.8))/.55); const o=1-eIn(cikis);
+    girisFoto.style.opacity=o; foto=Math.max(foto,o);
+    const im=girisFoto.querySelector('img');
+    im.style.transform=`scale(${lerp(1.16,1.04,eOut(cl(t/(G.d-1.6))))+cikis*.35})`;
+    im.style.filter=`contrast(1.07) saturate(1.06) blur(${cikis*14}px)`;
+    satirlar(girisYazi,t,.25,.09,.75);
+    const b=1-cl((t-(G.d-2.0))/.35); gorun(girisYazi,b,-(1-b)*40,1+(1-b)*.04); }
+  // bölümler
+  for(const k of katSira){const B=bolumler[k];
+    if(g.tip==='kat'&&g.kat===k){const o=pencere(u,0,g.d,.25,.35); B.f.style.opacity=o; foto=Math.max(foto,o);
+      kb(B.f.querySelector('img'),cl(u/g.d),0);
+      satirlar(B.y,u,.1); B.y.style.opacity=1-cl((u-(g.d-.35))/.3);}
+    else {B.f.style.opacity=0;B.y.style.opacity=0;}}
+  // duraklar
+  D.forEach((s,i)=>{const f=ustFotolar[i], k=kartlar[i];
+    if(g.tip==='durak'&&g.s===s){
+      const gir=cl((u-FB)/.5), cik=cl((u-(g.d-.32))/.32);
+      // fotoğraf yukarıdan perde gibi iner (clip), çıkışta hızla söner
+      f.style.opacity=u<FB?0:1-eIn(cik); foto=Math.max(foto,u<FB?0:1-cik);
+      f.style.clipPath=`inset(0 0 ${(1-eOut5(gir))*100}% 0)`;
+      const imgs=[...f.querySelectorAll('img')], n=imgs.length, aralik=(g.d-FB)/n;
+      imgs.forEach((im,j)=>{const bas=FB+j*aralik, v=u-bas;
+        im.style.opacity=(j===0||v>=0)?1:0;   // ikinci fotoğrafa sert kesme
+        const it=itme(im,v), kbU=cl(v/(aralik+.4));
+        const yon=[[1,0],[-1,0],[0,1],[0,-1]][(i+j)%4];
+        im.style.transform=`translate(${yon[0]*lerp(-20,20,kbU)}px,${yon[1]*lerp(-16,16,kbU)}px) scale(${it.s*lerp(1.12,1.04,kbU)})`;
+        im.style.filter=`contrast(1.07) saturate(1.06) blur(${it.bl}px)`;});
+      for(let j=1;j<n;j++){const v=u-(FB+j*aralik); if(v>=0&&v<.12) fl=Math.max(fl,(1-v/.12)*.18);}
+      // kart: kayar, içerik satır satır açılır
+      const kb0=FB+.2, a=eOut5(cl((u-kb0)/.55)), b=cl((u-(g.d-.3))/.3);
+      gorun(k,a*(1-b),lerp(70,0,a)-b*30,lerp(.96,1,a));
+      const parca=[k.querySelector('.satir'),k.querySelector('.metin')];
+      parca.forEach((p,j)=>{const q=eOut5(cl((u-kb0-.08-j*.16)/.55)); p.style.opacity=q; p.style.transform=`translateY(${(1-q)*24}px)`;});
+      satirlar(k.querySelector('.ad'),u,kb0+.1,.07,.6);}
+    else {f.style.opacity=0;k.style.opacity=0;}});
+  ustA.style.opacity=foto; ustK.style.opacity=1-foto;
+  // ilerleme
+  bar.style.opacity=cl((t-(G.d-.6))/.6);
+  bar.querySelectorAll('b').forEach((b,i)=>{const s=SEG.find(x=>x.tip==='durak'&&x.s.i===i);
+    b.style.transform=`scaleX(${cl((t-s.t-.9)/(s.d-.9))})`;});
+  // pinler
+  D.forEach((s,i)=>{const p=pinler[i], gs=SEG.find(x=>x.tip==='durak'&&x.s.i===i);
+    const q=map.project(s.konum); p.style.transform=`translate(${q.x}px,${q.y}px)`;
+    const td=t-(gs.t+.85), aktif=(g===gs);
+    if(td<0){p.style.opacity=0;return}
+    p.style.opacity=1;
+    let olcek=aktif?1:0.72; if(g.tip==='son') olcek=lerp(.72,1,eOut(cl((t-g.t-1.1)/.6)));
+    const giris=eOut5(cl(td/.45));
+    p.querySelector('.d').style.transform=`scale(${olcek*lerp(.2,1,giris)})`;
+    const lb=p.querySelector('.lbl');
+    const lo=aktif? eOut5(cl((td-.1)/.4))*(1-cl((u-FB+.05)/.2)) : 0;
+    lb.style.opacity=lo; lb.style.transform=`translateX(${(1-lo)*-14}px) scale(${lerp(.9,1,lo)})`;
+    const h=p.querySelector('.h'); if(aktif&&td>.2){const w=((td-.2)%1.4)/1.4; h.style.opacity=(1-w)*.4; h.style.transform=`scale(${.4+w*.9})`;} else h.style.opacity=0;});
+  // kapanış
+  if(g.tip==='son'){const a=eOut5(cl((u-1.25)/.55)); gorun(son,a,lerp(50,0,a),lerp(.96,1,a)); satirlar(son,u,1.3,.1,.6);} else son.style.opacity=0;
+  flas.style.opacity=fl;
+  grenCiz(t);
+}
+
+// ---------- film greni (her karede farklı, tohumlu) ----------
+const gctx=gren.getContext('2d'), gimg=gctx.createImageData(540,960);
+function grenCiz(t){
+  let x=(Math.floor(t*30)*2654435761)>>>0;
+  const d=gimg.data;
+  for(let i=0;i<d.length;i+=4){ x^=x<<13; x>>>=0; x^=x>>>17; x^=x<<5; x>>>=0; const v=x&255; d[i]=d[i+1]=d[i+2]=v; d[i+3]=255; }
+  gctx.putImageData(gimg,0,0);
+}
+
+// ---------- rota çizgisi ----------
+function rota(t){
+  const pts=[];
+  for(const g of SEG){ if(g.tip!=='durak') continue;
+    if(t<g.t+.05) break;
+    const i=g.s.i; if(i===0){pts.push(g.s.konum); continue;}
+    const a=D[i-1].konum, b=g.s.konum, u=ease(cl((t-g.t-.05)/1.0));
+    pts.push([lerp(a[0],b[0],u),lerp(a[1],b[1],u)]); }
+  return {type:'Feature',geometry:{type:'LineString',coordinates:pts.length>1?pts:[]}};
+}
+
+// ---------- harita ----------
+function stil(s){
+  const R={background:'#F2EEE6',park:'#DCE8CF',water:'#A8CBE6',landuse_residential:'#ECE7DE',landcover_wood:'#DCE8CF'};
+  s.layers=s.layers.filter(l=>l.type!=='symbol' && !/^boundary|aeroway|railway|tunnel/.test(l.id) && !/ice|glacier/.test(l.id) && l.id!=='building');
+  for(const l of s.layers){
+    if(l.type==='background') l.paint={'background-color':R.background};
+    else if(R[l.id]&&l.type==='fill') l.paint={'fill-color':R[l.id],'fill-antialias':true};
+    else if(l.id==='waterway') l.paint={'line-color':R.water,'line-width':['interpolate',['linear'],['zoom'],10,1,16,6]};
+    else if(l.type==='line'){
+      const cas=/casing/.test(l.id), mot=/motorway/.test(l.id), maj=/major/.test(l.id), path=/path|pier/.test(l.id);
+      const w = path?[13,0,16,1.5]: mot?[6,.6,16,14]: maj?[9,.6,16,12]:[11,.2,16,6];
+      l.paint={'line-color':cas?'#E2DBCF':(mot?'#FCF5E6':'#FFFFFF'),'line-width':['interpolate',['exponential',1.5],['zoom'],w[0],w[1]*(cas?1.4:1),w[2],w[3]*(cas?1.25:1)],'line-opacity':path?.7:1};
+    }}
+  // 3D binalar: yükseklikle hafifçe açılan sıcak tonlar
+  s.layers.push({id:'bina3d',type:'fill-extrusion',source:'openmaptiles','source-layer':'building',minzoom:13,
+    paint:{'fill-extrusion-color':['interpolate',['linear'],['coalesce',['get','render_height'],8],0,'#E4DDD1',30,'#EEE9E0',80,'#F6F3EE'],
+      'fill-extrusion-height':['interpolate',['linear'],['zoom'],13,0,14.2,['coalesce',['get','render_height'],8]],
+      'fill-extrusion-base':['coalesce',['get','render_min_height'],0],'fill-extrusion-opacity':.92,'fill-extrusion-vertical-gradient':true}});
+  s.sources.rota={type:'geojson',data:{type:'Feature',geometry:{type:'LineString',coordinates:[]}}};
+  s.layers.push({id:'rota-alt',type:'line',source:'rota',layout:{'line-cap':'round','line-join':'round'},paint:{'line-color':'#FFFFFF','line-width':11,'line-opacity':.9}});
+  s.layers.push({id:'rota',type:'line',source:'rota',layout:{'line-cap':'round','line-join':'round'},paint:{'line-color':'#1D1D1F','line-width':5,'line-dasharray':[1.6,1.4],'line-opacity':.8}});
+  s.light={anchor:'map',position:[1.4,210,40],intensity:.35,color:'#fff'};
+  return s;
+}
+window.basla=async()=>{
+  const map=new maplibregl.Map({container:'m',style:stil(window.STIL),center:H.sehir_kamera.merkez,zoom:H.sehir_kamera.zoom,maxPitch:70,attributionControl:false,interactive:false,fadeDuration:0,pixelRatio:1,canvasContextAttributes:{preserveDrawingBuffer:true,antialias:true}});
+  window.map=map;
+  await new Promise(r=>map.once('load',r));
+  await document.fonts.ready;
+  await Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>{i.onload=i.onerror=r})));
+  kameraKur(map); window.TOPLAM=TOPLAM;
+};
+window.kare=async(t)=>{
+  const map=window.map; map.jumpTo(kamera(t)); map.getSource('rota').setData(rota(t)); arayuz(t,map);
+  for(let i=0;i<600;i++){ await new Promise(r=>requestAnimationFrame(r)); if(map.loaded()&&map.areTilesLoaded()&&!map.isMoving()) break; }
+  await new Promise(r=>requestAnimationFrame(r));
+};
+</script></body></html>

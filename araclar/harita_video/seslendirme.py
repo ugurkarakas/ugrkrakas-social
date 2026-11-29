@@ -10,7 +10,8 @@ Seslendirmede okunmayan bir bölüm (ör. kategori adı) için satır yerine nul
 3. Müzikle karıştırır (müzik, konuşma sırasında kısılır).
 
   python3 araclar/harita_video/seslendirme.py icerik/<slug>.json zaman   -> sadece süreleri yazar
-  python3 araclar/harita_video/seslendirme.py icerik/<slug>.json ses <sessiz.mp4> <cikis.mp4>
+  python3 araclar/harita_video/seslendirme.py icerik/<slug>.json ses <sessiz.mp4> <cikis.mp4> [efekt.wav]
+  efekt.wav (isteğe bağlı): efektler.py çıktısı; geçiş sesleri müziğin üstüne eklenir.
 """
 import json, subprocess, sys, tempfile, os
 from pathlib import Path
@@ -61,8 +62,13 @@ with tempfile.TemporaryDirectory() as td:
     fc.append(f"[ses]apad,atrim=0:{t:.3f},asplit=2[ses1][ses2]")
     fc.append(f"[2:a]aresample=48000,volume=0.32,afade=t=in:d=0.6,afade=t=out:st={t - 1.6:.2f}:d=1.5[muz]")
     fc.append("[muz][ses2]sidechaincompress=threshold=0.03:ratio=6:attack=40:release=450[muzk]")
-    fc.append(f"[ses1][muzk]amix=inputs=2:normalize=0:duration=longest,apad,atrim=0:{t:.3f}[a]")
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", sessiz, *girdiler, "-i", muz, "-filter_complex", ";".join(fc).replace("[0:a]", "[1:a]"),
+    efekt = sys.argv[5] if len(sys.argv) > 5 else None
+    if efekt:
+        fc.append("[3:a]aresample=48000,volume=0.55[efk]")
+        fc.append(f"[ses1][muzk][efk]amix=inputs=3:normalize=0:duration=longest,apad,atrim=0:{t:.3f}[a]")
+    else:
+        fc.append(f"[ses1][muzk]amix=inputs=2:normalize=0:duration=longest,apad,atrim=0:{t:.3f}[a]")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", sessiz, *girdiler, "-i", muz, *(["-i", efekt] if efekt else []), "-filter_complex", ";".join(fc).replace("[0:a]", "[1:a]"),
                     "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "slow", "-b:v", "11M", "-maxrate", "14M", "-bufsize", "22M",
                     "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-t", f"{t:.3f}", "-movflags", "+faststart", cikis], check=True)
 print(cikis)
