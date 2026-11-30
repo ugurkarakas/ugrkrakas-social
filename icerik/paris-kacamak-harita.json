@@ -103,7 +103,14 @@
           49.7068
         ],
         "foto": [
-          "_bekleniyor.jpg"
+          {
+            "dosya": "video/paris-kacamak/etretat-kemer.mp4",
+            "bas": 0
+          },
+          {
+            "dosya": "video/paris-kacamak/etretat-igne.mp4",
+            "bas": 3
+          }
         ],
         "metin": "Denize uzanan beyaz kayalık kemerler.",
         "etiket": "Tren + otobüs ~3 sa"
