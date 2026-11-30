@@ -10,7 +10,7 @@
   "caption": "Paris'e gidiyorsan bunu kaydet: şehirden kaçabileceğin 5 masal yeri.\n\n1. Provins: Ortaçağ surlarıyla bir kasaba. Paris Est'ten trenle yaklaşık 1 sa 20 dk.\n2. Chenonceau: Cher nehri üstüne kurulmuş şato, yılın her günü açık. Montparnasse'tan TGV ile Tours (Saint-Pierre-des-Corps), oradan 25 dk TER.\n3. Colmar: Renkli Alsas evleri ve kanallar. Paris Est'ten direkt TGV ile 2 sa 20 dk. Aralıkta Noel pazarı var.\n4. Étretat: Denize uzanan beyaz kayalık kemerler. Saint-Lazare'dan Le Havre'a ~2 sa, oradan otobüsle ~1 sa.\n5. Mont-Saint-Michel: Denizin ortasındaki manastır adası. Montparnasse'tan tren + otobüsle 3,5–4,5 sa. Bir gece kalmaya değer.\n\nSaatler değişebilir, gitmeden SNCF'den kontrol et.",
   "soru": "Hangisi listende ilk sırada?",
   "ilk_yorum": "#paris #fransa #montsaintmichel #colmar #etretat #loire #avrupaseyahati #seyahat #gezi",
-  "fotograf_kredisi": "Videolar: Pexels · Ses: Hasan Yasin (ElevenLabs) · Harita: © OpenStreetMap katkıcıları, OpenFreeMap",
+  "fotograf_kredisi": "Videolar: Pexels · Ses: Hasan Yasin (ElevenLabs) · Müzik: Jakob Welik (Pixabay) · Harita: © OpenStreetMap katkıcıları, OpenFreeMap",
   "story_ust": "Yeni gönderi",
   "story_baslik": "Paris'ten kaçamak:\n5 masal yeri",
   "harita": {
@@ -159,8 +159,10 @@
       "durak": 1.0
     },
     "muzik": {
-      "tarz": "paris",
-      "tohum": 5
+      "dosya": "muzik/jakob_welik-mon-petit-coin-de-france.mp3",
+      "bas": 0,
+      "seviye": 0.38,
+      "kredi": "Jakob Welik, Pixabay"
     },
     "ses": {
       "dosya": "ses/paris-kacamak-harita-ses.mp3",
