@@ -82,5 +82,105 @@
     "bolge": "Viyana, Avusturya",
     "metin": "Sarayın önündeki avluda kurulan, Viyana'nın en zarif Noel pazarlarından biri.",
     "foto": "viyana-agac.jpg"
+  },
+  "harita": {
+    "sehir": "Viyana",
+    "ulke_bayrak": "AT",
+    "giris_ust": "Gitmeden önce kaydet",
+    "giris_baslik": "Viyana'da\n4 Noel pazarı",
+    "giris_alt": "Hangisine ne zaman gidilir. Tek haritada.",
+    "giris_foto": "viyana-pazar-kemer.jpg",
+    "baslangic": {
+      "merkez": [
+        16.35,
+        48.0
+      ],
+      "zoom": 6.4
+    },
+    "sehir_kamera": {
+      "merkez": [
+        16.345,
+        48.2
+      ],
+      "zoom": 12.6
+    },
+    "durak_zoom": 15.0,
+    "kategoriler": {
+      "pazar": {
+        "ad": "Noel pazarı",
+        "renk": "#FF453A",
+        "foto": "viyana-agac.jpg"
+      }
+    },
+    "duraklar": [
+      {
+        "kat": "pazar",
+        "ad": "Rathausplatz",
+        "konum": [
+          16.358,
+          48.2106
+        ],
+        "foto": [
+          "viyana-rathaus.jpg",
+          "viyana-pazar-kemer.jpg"
+        ],
+        "metin": "En büyük pazar, yanında buz pateni pisti.",
+        "etiket": "26 Aralık'a kadar"
+      },
+      {
+        "kat": "pazar",
+        "ad": "Schönbrunn Sarayı",
+        "konum": [
+          16.3123,
+          48.1857
+        ],
+        "foto": [
+          "viyana-agac.jpg"
+        ],
+        "metin": "Yılbaşından sonra da açık.",
+        "etiket": "6 Ocak'a kadar"
+      },
+      {
+        "kat": "pazar",
+        "ad": "Karlsplatz",
+        "konum": [
+          16.3717,
+          48.1984
+        ],
+        "foto": [
+          "viyana-karlsplatz.jpg",
+          "viyana-gluhwein.jpg"
+        ],
+        "metin": "Kilise önünde sanat pazarı ve sıcak glühwein.",
+        "etiket": "El yapımı hediyeler"
+      },
+      {
+        "kat": "pazar",
+        "ad": "Freyung",
+        "konum": [
+          16.3654,
+          48.2118
+        ],
+        "foto": [
+          "viyana-pazar-kemer.jpg"
+        ],
+        "metin": "Eski Viyana pazarı: sakin ve geleneksel.",
+        "etiket": "23 Aralık'a kadar"
+      }
+    ],
+    "kapanis": "Kaydet, aralık planına ekle.",
+    "muzik": {
+      "tarz": "viyana",
+      "tohum": 7
+    },
+    "sureler": [
+      4.6,
+      6.5,
+      6.0,
+      6.0,
+      5.5,
+      4.2
+    ],
+    "giris_yazi": "ust"
   }
 }
