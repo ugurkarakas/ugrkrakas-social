@@ -1,0 +1,131 @@
+{
+  "slug": "paris-kacamak-harita",
+  "tur": "reels",
+  "seri": "Harita rehberi",
+  "_not": "Süreler: seat61 (MSM), european-traveler (Étretat, 2025), rome2rio (Provins), chenonceau.com (2026 saatleri), SNCF Connect (Colmar 2s20). Colmar 2026 Noel pazarı tarihleri doğrulanmadı.",
+  "baslik": "Paris'ten kaçamak:\n5 masal yeri",
+  "alt_baslik": "Trenle nasıl gidilir, kaç saat. Tek haritada.",
+  "konum": "Fransa",
+  "foto": "paris-kacamak-msm.jpg",
+  "caption": "Paris'e gidiyorsan bunu kaydet: şehirden kaçabileceğin 5 masal yeri.\n\n1. Provins: Ortaçağ surlarıyla bir kasaba. Paris Est'ten trenle yaklaşık 1 sa 20 dk.\n2. Chenonceau: Cher nehri üstüne kurulmuş şato, yılın her günü açık. Montparnasse'tan TGV ile Tours (Saint-Pierre-des-Corps), oradan 25 dk TER.\n3. Colmar: Renkli Alsas evleri ve kanallar. Paris Est'ten direkt TGV ile 2 sa 20 dk. Aralıkta Noel pazarı var.\n4. Étretat: Denize uzanan beyaz kayalık kemerler. Saint-Lazare'dan Le Havre'a ~2 sa, oradan otobüsle ~1 sa.\n5. Mont-Saint-Michel: Denizin ortasındaki manastır adası. Montparnasse'tan tren + otobüsle 3,5–4,5 sa. Bir gece kalmaya değer.\n\nSaatler değişebilir, gitmeden SNCF'den kontrol et.",
+  "soru": "Hangisi listende ilk sırada?",
+  "ilk_yorum": "#paris #fransa #montsaintmichel #colmar #etretat #loire #avrupaseyahati #seyahat #gezi",
+  "fotograf_kredisi": "",
+  "story_ust": "Yeni gönderi",
+  "story_baslik": "Paris'ten kaçamak:\n5 masal yeri",
+  "harita": {
+    "sehir": "Fransa",
+    "ulke_bayrak": "FR",
+    "giris_ust": "Gitmeden önce kaydet",
+    "giris_baslik": "Paris'ten kaçamak:\n5 masal yeri",
+    "giris_alt": "Kaç saat, nasıl gidilir. Tek haritada.",
+    "giris_foto": "paris-kacamak-msm.jpg",
+    "baslangic": {
+      "merkez": [
+        2.35,
+        47.5
+      ],
+      "zoom": 4.6
+    },
+    "sehir_kamera": {
+      "merkez": [
+        2.9,
+        48.45
+      ],
+      "zoom": 5.7
+    },
+    "durak_zoom": 13.5,
+    "kategoriler": {
+      "kacamak": {
+        "ad": "Kaçamak",
+        "renk": "#0A84FF",
+        "foto": "paris-kacamak-msm.jpg"
+      }
+    },
+    "duraklar": [
+      {
+        "kat": "kacamak",
+        "ad": "Provins",
+        "konum": [
+          3.2995,
+          48.5597
+        ],
+        "foto": [
+          "paris-kacamak-provins-1.jpg",
+          "paris-kacamak-provins-2.jpg"
+        ],
+        "metin": "Surlarıyla ortaçağdan kalma kasaba.",
+        "etiket": "Trenle 1 sa 20 dk"
+      },
+      {
+        "kat": "kacamak",
+        "ad": "Chenonceau",
+        "konum": [
+          1.0703,
+          47.3249
+        ],
+        "foto": [
+          "paris-kacamak-chenonceau-1.jpg",
+          "paris-kacamak-chenonceau-2.jpg"
+        ],
+        "metin": "Nehrin üstüne kurulmuş şato, her gün açık.",
+        "etiket": "Trenle ~2 sa"
+      },
+      {
+        "kat": "kacamak",
+        "ad": "Colmar",
+        "konum": [
+          7.3585,
+          48.0794
+        ],
+        "foto": [
+          "paris-kacamak-colmar-1.jpg",
+          "paris-kacamak-colmar-2.jpg"
+        ],
+        "metin": "Renkli Alsas evleri, aralıkta Noel pazarı.",
+        "etiket": "TGV ile 2 sa 20 dk"
+      },
+      {
+        "kat": "kacamak",
+        "ad": "Étretat",
+        "konum": [
+          0.2029,
+          49.7068
+        ],
+        "foto": [
+          "paris-kacamak-etretat-1.jpg",
+          "paris-kacamak-etretat-2.jpg"
+        ],
+        "metin": "Denize uzanan beyaz kayalık kemerler.",
+        "etiket": "Tren + otobüs ~3 sa"
+      },
+      {
+        "kat": "kacamak",
+        "ad": "Mont-Saint-Michel",
+        "konum": [
+          -1.5115,
+          48.6361
+        ],
+        "foto": [
+          "paris-kacamak-msm.jpg",
+          "paris-kacamak-msm-2.jpg"
+        ],
+        "metin": "Denizin ortasında manastır adası.",
+        "etiket": "Tren + otobüs ~4 sa"
+      }
+    ],
+    "kapanis": "Kaydet, Paris planına ekle.",
+    "kapanis_tek_satir": true,
+    "foto_an": 1.0,
+    "giris_yazi": "ust",
+    "sureler": [
+      4.8,
+      6.5,
+      6.5,
+      7,
+      7,
+      7,
+      4.3
+    ]
+  }
+}
