@@ -162,10 +162,12 @@
           48.2118
         ],
         "foto": [
-          "viyana-pazar-kemer.jpg"
+          "viyana-freyung-pazar.jpg",
+          "viyana-freyung-tezgah.jpg"
         ],
         "metin": "Eski Viyana pazarı: sakin ve geleneksel.",
-        "etiket": "23 Aralık'a kadar"
+        "etiket": "23 Aralık'a kadar",
+        "odak": "45% 50%"
       }
     ],
     "kapanis": "Kaydet, aralık planına ekle.",
@@ -182,5 +184,6 @@
       4.2
     ],
     "giris_yazi": "ust"
-  }
+  },
+  "_not": "Freyung fotoğrafı: Altwiener Christkindlmarkt (wien.info / Vienna Tourist Board basın görseli) — kredi ve kullanım izni kontrol edilmeli."
 }
