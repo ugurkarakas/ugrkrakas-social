@@ -2,8 +2,8 @@
   "slug": "viyana-noel-pazarlari",
   "tur": "reels",
   "seri": "Deneyim rehberi",
-  "baslik": "Bir sarayın önünde Noel pazarı",
-  "alt_baslik": "Viyana'da 4 pazar, hangisine ne zaman gidilir.",
+  "baslik": "Viyana'da\nNoel pazarları",
+  "alt_baslik": "4 pazar, tek harita. Gitmeden önce kaydet.",
   "konum": "Viyana, Avusturya",
   "foto": "viyana-pazar-kemer.jpg",
   "caption": "Aralıkta Viyana'ya gidiyorsan bunu kaydet: 4 Noel pazarı, tek harita.\n\n• Rathausplatz Christkindlmarkt: 13 Kasım – 26 Aralık, her gün 10:00–22:00. Hemen yanındaki Vienna Ice Dream buz pisti 6 Ocak'a kadar açık.\n• Schönbrunn Sarayı: 6 Kasım – 6 Ocak. Yılbaşından sonra da açık olan az sayıdaki pazardan biri.\n• Karlsplatz: Kilisenin önünde, sanat ağırlıklı Advent pazarı.\n• Freyung (Eski Viyana pazarı): 14 Kasım – 23 Aralık. Daha sakin ve geleneksel.\n\nAvusturya Schengen bölgesinde: Türk pasaportuyla Schengen vizesi gerekir.\nTarihler 2026 sezonu için, gitmeden resmi sitelerden kontrol et.",
@@ -221,5 +221,6 @@
     "foto_an": 1.0,
     "kapanis_tek_satir": true
   },
-  "_not": "Freyung fotoğrafı: Altwiener Christkindlmarkt (wien.info / Vienna Tourist Board basın görseli) — kredi ve kullanım izni kontrol edilmeli. Schönbrunn 2. kare: Pexels (jcmotive), genel bir Noel pazarı tezgahı, Schönbrunn'a özgü değil. Rathausplatz 2. kare: Pexels (molnartamasphotography); Karlsplatz 2. kare: Pexels (sataz), fiyat panoları kırpıldı. Hepsi genel tezgah, o pazara özgü değil."
+  "_not": "Freyung fotoğrafı: Altwiener Christkindlmarkt (wien.info / Vienna Tourist Board basın görseli) — kredi ve kullanım izni kontrol edilmeli. Schönbrunn 2. kare: Pexels (jcmotive), genel bir Noel pazarı tezgahı, Schönbrunn'a özgü değil. Rathausplatz 2. kare: Pexels (molnartamasphotography); Karlsplatz 2. kare: Pexels (sataz), fiyat panoları kırpıldı. Hepsi genel tezgah, o pazara özgü değil.",
+  "story_baslik": "Viyana'da\nNoel pazarları"
 }

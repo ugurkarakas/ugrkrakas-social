@@ -69,6 +69,8 @@ def karartma(img, ust=0.0, alt=0.0):
 
 
 def satirlar(metin, fnt, genislik):
+    if "\n" in metin:  # elle satır sonu: her parça ayrı sarılır
+        return [s for p in metin.split("\n") for s in satirlar(p, fnt, genislik)]
     olcer = ImageDraw.Draw(Image.new("RGB", (1, 1)))
     sonuc, satir = [], ""
     for k in metin.split():
