@@ -92,6 +92,8 @@ Sitenin buradan okuduğu dosyalar:
 - `takvim.csv`: bir içerik, takvimdeki paylaşım saati gelince (İstanbul, öğle 13:00 / akşam 20:00) en geç bir saat içinde sitede görünür. `taslak` olanlar görünmez.
 - `icerik/<slug>.json`: başlık, caption, `harita` bloğu (duraklar haritası ve "Haritada aç" bağlantıları).
 - İsteğe bağlı `site.yazi`: sitede caption yerine gösterilen uzun yazı (blog). Dizi: `"## Ara başlık"` ya da paragraf.
+- İsteğe bağlı `site.konu`: sitedeki kategoriler, ör. `["Yeme-İçme", "Gezi & Rota"]` (ilki ana kategori). Seçenekler: Gezi & Rota, Yeme-İçme, Eğlence & Deneyim, Kültür & Tarih, Doğa & Macera, Pratik Bilgi, Haber, Yazılım.
+- İsteğe bağlı `site.seo_baslik` (50-60 karakter) ve `site.seo_aciklama` (140-160 karakter): Google sonuçlarında görünen başlık ve açıklama.
 - `post/`, `carousel/`, `reels/`: kapak, slaytlar, video.
 - `site/ekstra.json`: takvimde olmayan eski içerikleri listeye ekler (slug dizisi).
 - `site/kucuk/`: liste sayfası için küçük kapaklar; `python3 araclar/site.py` üretir, yeni kapak eklenince çalıştırılır.
