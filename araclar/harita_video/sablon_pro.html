@@ -19,11 +19,11 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--zemin);fon
 .tam{position:absolute;inset:0;opacity:0;overflow:hidden;background:#000}
 .tam img{position:absolute;inset:-2%;width:104%;height:104%;object-fit:cover;filter:contrast(1.07) saturate(1.06) brightness(.98)}
 .tam .kar{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.1) 30%,rgba(0,0,0,.18) 55%,rgba(0,0,0,.7) 100%)}
-.ust{position:absolute;top:132px;left:64px;right:64px;display:flex;justify-content:space-between;align-items:center;font:600 26px Inter;letter-spacing:.24em;text-transform:uppercase}
+.ust{position:absolute;top:132px;left:78px;right:78px;display:flex;justify-content:space-between;align-items:center;font:600 26px Inter;letter-spacing:.24em;text-transform:uppercase}
 .ust .h{letter-spacing:0;text-transform:none;font-weight:500;font-size:28px}
 .ust.koyu{color:var(--ink)}
 .ust.acik{color:#fff}.ust.acik span{text-shadow:0 1px 14px rgba(0,0,0,.4)}
-.bar{position:absolute;top:186px;left:64px;right:64px;display:flex;gap:8px}
+.bar{position:absolute;top:186px;left:78px;right:78px;display:flex;gap:8px}
 .bar i{flex:1;height:5px;border-radius:3px;background:rgba(127,127,127,.26);overflow:hidden;position:relative}
 .bar i b{position:absolute;inset:0;transform-origin:left;transform:scaleX(0)}
 /* durak fotoğrafı */
@@ -89,7 +89,7 @@ for(const k of katSira){ if(KAT_EKRAN) add({tip:'kat',kat:k,d:1.7});
   for(const s of D.filter(s=>s.kat===k)) add({tip:'durak',s,d:3.6}); }
 const SON=add({tip:'son',d:4.2});
 const TOPLAM=t0;
-const FB=KAT_EKRAN?.35:1.6;   // durakta fotoğrafın girdiği an (önce harita uçuşu)
+const FB=KAT_EKRAN?.35:(H.foto_an??1.6);   // durakta fotoğrafın girdiği an (önce harita uçuşu); harita.foto_an ile ayarlanır
 // ses efektleri için geçiş anları
 window.SEG_OZET=SEG.map(g=>({tip:g.tip,t:g.t,d:g.d,ad:g.s?g.s.ad:(g.kat||'')}));
 window.OLAYLAR=[{tip:'baslik',t:.25},{tip:'gecis',t:G.d-1.75}];
@@ -152,7 +152,7 @@ const girisYazi=ekle(`<div class="baslik" style="${H.giris_yazi==='ust'?'top:260
 const bolumler={}; for(const k of katSira){const n=D.filter(s=>s.kat===k).length;
   bolumler[k]={f:ekle(`<div class="tam"><img src="../../kaynak/${K[k].foto}"><div class="kar"></div></div>`),
    y:ekle(`<div class="baslik" style="bottom:520px"><div class="d" style="background:${K[k].renk}"></div><div class="b">${maskele(K[k].ad)}</div><div class="a">${maskele(n+' yer')}</div></div>`)};}
-const son=ekle(`<div class="son"><div class="k">${maskele(D.length+' yer · tek harita')}</div><div class="ad">${maskele(H.kapanis)}</div></div>`);
+const son=ekle(`<div class="son"><div class="k">${maskele(D.length+' yer · tek harita')}</div>${H.kapanis?`<div class="ad">${maskele(H.kapanis)}</div>`:''}</div>`);
 const ustK=ekle(`<div class="ust koyu"><span>${H.sehir}</span><span class="h">@ugrkrakas</span></div>`);
 const ustA=ekle(`<div class="ust acik"><span>${H.sehir}</span><span class="h">@ugrkrakas</span></div>`);
 const bar=ekle(`<div class="bar">${D.map(s=>`<i><b style="background:${K[s.kat].renk}"></b></i>`).join('')}</div>`);
@@ -289,6 +289,11 @@ window.basla=async()=>{
   await new Promise(r=>map.once('load',r));
   await document.fonts.ready;
   await Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>{i.onload=i.onerror=r})));
+  // harita.kapanis_tek_satir: kapanış yazısını tek satıra sığdırır (font küçültülerek)
+  if(H.kapanis_tek_satir){ const ad=document.querySelector('.son .ad');
+    if(ad){ ad.style.whiteSpace='nowrap'; ad.querySelectorAll('span').forEach(x=>x.style.whiteSpace='nowrap');
+      const ic=ad.querySelector('.mask > span')||ad; let fs=92;
+      while(ic.offsetWidth>ad.clientWidth&&fs>36){fs-=2; ad.style.fontSize=fs+'px';} } }
   kameraKur(map); window.TOPLAM=TOPLAM;
 };
 window.kare=async(t)=>{
