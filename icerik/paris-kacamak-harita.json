@@ -2,7 +2,7 @@
   "slug": "paris-kacamak-harita",
   "tur": "reels",
   "seri": "Harita rehberi",
-  "_not": "Süreler: seat61 (MSM), european-traveler (Étretat, 2025), rome2rio (Provins), chenonceau.com (2026 saatleri), SNCF Connect (Colmar 2s20). Colmar 2026 Noel pazarı tarihleri doğrulanmadı.",
+  "_not": "Süreler: seat61 (MSM), european-traveler (Étretat, 2025), rome2rio (Provins), chenonceau.com (2026 saatleri), SNCF Connect (Colmar 2s20). Colmar 2026 Noel pazarı tarihleri doğrulanmadı. Colmar klibi (yarı ahşap evler + Noel pazarı) Alsas'a benziyor ama Colmar olduğu kesin değil.",
   "baslik": "Paris'ten kaçamak:\n5 masal yeri",
   "alt_baslik": "Trenle nasıl gidilir, kaç saat. Tek haritada.",
   "konum": "Fransa",
@@ -87,7 +87,10 @@
           48.0794
         ],
         "foto": [
-          "_bekleniyor.jpg"
+          {
+            "dosya": "video/paris-kacamak/colmar-pazar.mp4",
+            "bas": 0.2
+          }
         ],
         "metin": "Renkli Alsas evleri, aralıkta Noel pazarı.",
         "etiket": "TGV ile 2 sa 20 dk"
