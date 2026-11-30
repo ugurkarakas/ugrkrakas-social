@@ -27,6 +27,9 @@ for k, o in enumerate(veri["olaylar"]):
         sx.ekle(iz, sx.whoosh(0.8, tohum=10 + k, parlak=0.7), t - 0.42, 0.42)
     elif tip == "kesme":
         sx.ekle(iz, sx.whoosh(0.45, tohum=40 + k, parlak=0.9), t - 0.2, 0.22)
+    elif tip == "tren":
+        # rota çizilirken yumuşak, uzun bir geçiş sesi
+        sx.ekle(iz, sx.whoosh(1.3, tohum=80 + k, parlak=0.35), t, 0.3)
     elif tip == "pin":
         sx.ekle(iz, sx.tik(tohum=60 + k, ton=1500), t, 0.28)
     elif tip == "son":

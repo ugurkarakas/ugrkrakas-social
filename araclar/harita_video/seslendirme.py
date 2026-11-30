@@ -29,11 +29,12 @@ for s in h["duraklar"]:
 
 # bölüm listesi ve her bölümde konuşmanın başlayacağı an (bölüm içi)
 kat_ekrani = h.get("kategori_ekrani", len(kat_sira) > 1)  # sablon.html ile aynı kural
-plan = [("giris", 0.2)]
+OFS = {"giris": 0.2, "kat": 0.15, "durak": 0.75, **h.get("ses_ofs", {})}  # harita.ses_ofs ile değiştirilebilir
+plan = [("giris", OFS["giris"])]
 for k in kat_sira:
     if kat_ekrani:
-        plan.append(("kat", 0.15))
-    plan += [("durak", 0.75)] * sum(1 for s in h["duraklar"] if s["kat"] == k)
+        plan.append(("kat", OFS["kat"]))
+    plan += [("durak", OFS["durak"])] * sum(1 for s in h["duraklar"] if s["kat"] == k)
 plan.append(("son", 1.35))
 assert len(plan) == len(satir), f"{len(plan)} bölüm ama {len(satir)} satır"
 

@@ -10,7 +10,7 @@
   "caption": "Paris'e gidiyorsan bunu kaydet: şehirden kaçabileceğin 5 masal yeri.\n\n1. Provins: Ortaçağ surlarıyla bir kasaba. Paris Est'ten trenle yaklaşık 1 sa 20 dk.\n2. Chenonceau: Cher nehri üstüne kurulmuş şato, yılın her günü açık. Montparnasse'tan TGV ile Tours (Saint-Pierre-des-Corps), oradan 25 dk TER.\n3. Colmar: Renkli Alsas evleri ve kanallar. Paris Est'ten direkt TGV ile 2 sa 20 dk. Aralıkta Noel pazarı var.\n4. Étretat: Denize uzanan beyaz kayalık kemerler. Saint-Lazare'dan Le Havre'a ~2 sa, oradan otobüsle ~1 sa.\n5. Mont-Saint-Michel: Denizin ortasındaki manastır adası. Montparnasse'tan tren + otobüsle 3,5–4,5 sa. Bir gece kalmaya değer.\n\nSaatler değişebilir, gitmeden SNCF'den kontrol et.",
   "soru": "Hangisi listende ilk sırada?",
   "ilk_yorum": "#paris #fransa #montsaintmichel #colmar #etretat #loire #avrupaseyahati #seyahat #gezi",
-  "fotograf_kredisi": "",
+  "fotograf_kredisi": "Videolar: Pexels · Ses: Hasan Yasin (ElevenLabs) · Harita: © OpenStreetMap katkıcıları, OpenFreeMap",
   "story_ust": "Yeni gönderi",
   "story_baslik": "Paris'ten kaçamak:\n5 masal yeri",
   "harita": {
@@ -19,27 +19,30 @@
     "giris_ust": "Gitmeden önce kaydet",
     "giris_baslik": "Paris'ten kaçamak:\n5 masal yeri",
     "giris_alt": "Kaç saat, nasıl gidilir. Tek haritada.",
-    "giris_foto": "paris-kacamak-msm.jpg",
+    "giris_foto": {
+      "dosya": "video/paris-kacamak/msm-1.mp4",
+      "bas": 1.5
+    },
     "baslangic": {
       "merkez": [
         2.35,
         47.5
       ],
-      "zoom": 4.6
+      "zoom": 4.8
     },
     "sehir_kamera": {
       "merkez": [
-        2.9,
-        48.45
+        2.6,
+        48.4
       ],
-      "zoom": 5.7
+      "zoom": 5.9
     },
-    "durak_zoom": 13.5,
+    "durak_zoom": 13.6,
     "kategoriler": {
       "kacamak": {
         "ad": "Kaçamak",
         "renk": "#0A84FF",
-        "foto": "paris-kacamak-msm.jpg"
+        "foto": "_bekleniyor.jpg"
       }
     },
     "duraklar": [
@@ -51,8 +54,10 @@
           48.5597
         ],
         "foto": [
-          "paris-kacamak-provins-1.jpg",
-          "paris-kacamak-provins-2.jpg"
+          {
+            "dosya": "video/paris-kacamak/provins-sokak.mp4",
+            "bas": 0.3
+          }
         ],
         "metin": "Surlarıyla ortaçağdan kalma kasaba.",
         "etiket": "Trenle 1 sa 20 dk"
@@ -65,11 +70,14 @@
           47.3249
         ],
         "foto": [
-          "paris-kacamak-chenonceau-1.jpg",
-          "paris-kacamak-chenonceau-2.jpg"
+          {
+            "dosya": "video/paris-kacamak/chenonceau-nehir.mp4",
+            "bas": 1
+          }
         ],
         "metin": "Nehrin üstüne kurulmuş şato, her gün açık.",
-        "etiket": "Trenle ~2 sa"
+        "etiket": "Trenle ~2 sa",
+        "odak": "45% 50%"
       },
       {
         "kat": "kacamak",
@@ -79,8 +87,7 @@
           48.0794
         ],
         "foto": [
-          "paris-kacamak-colmar-1.jpg",
-          "paris-kacamak-colmar-2.jpg"
+          "_bekleniyor.jpg"
         ],
         "metin": "Renkli Alsas evleri, aralıkta Noel pazarı.",
         "etiket": "TGV ile 2 sa 20 dk"
@@ -93,8 +100,7 @@
           49.7068
         ],
         "foto": [
-          "paris-kacamak-etretat-1.jpg",
-          "paris-kacamak-etretat-2.jpg"
+          "_bekleniyor.jpg"
         ],
         "metin": "Denize uzanan beyaz kayalık kemerler.",
         "etiket": "Tren + otobüs ~3 sa"
@@ -107,8 +113,14 @@
           48.6361
         ],
         "foto": [
-          "paris-kacamak-msm.jpg",
-          "paris-kacamak-msm-2.jpg"
+          {
+            "dosya": "video/paris-kacamak/msm-1.mp4",
+            "bas": 7
+          },
+          {
+            "dosya": "video/paris-kacamak/msm-2.mp4",
+            "bas": 1
+          }
         ],
         "metin": "Denizin ortasında manastır adası.",
         "etiket": "Tren + otobüs ~4 sa"
@@ -116,16 +128,63 @@
     ],
     "kapanis": "Kaydet, Paris planına ekle.",
     "kapanis_tek_satir": true,
-    "foto_an": 1.0,
     "giris_yazi": "ust",
     "sureler": [
-      4.8,
-      6.5,
-      6.5,
-      7,
-      7,
-      7,
-      4.3
-    ]
+      5.62,
+      7.41,
+      7.2,
+      8.64,
+      8.09,
+      8.27,
+      4.47
+    ],
+    "cikis": {
+      "ad": "Paris",
+      "konum": [
+        2.3522,
+        48.8566
+      ]
+    },
+    "ses_ofs": {
+      "durak": 1.0
+    },
+    "muzik": {
+      "tarz": "paris",
+      "tohum": 5
+    },
+    "ses": {
+      "dosya": "ses/paris-kacamak-harita-ses.mp3",
+      "ses_adi": "Hasan Yasin (ElevenLabs)",
+      "satirlar": [
+        [
+          0.0,
+          5.32
+        ],
+        [
+          5.74,
+          12.03
+        ],
+        [
+          12.42,
+          18.5
+        ],
+        [
+          18.88,
+          26.4
+        ],
+        [
+          26.72,
+          33.69
+        ],
+        [
+          33.94,
+          41.09
+        ],
+        [
+          41.27,
+          43.39
+        ]
+      ]
+    }
   }
 }
