@@ -82,3 +82,16 @@ Günde 3 hikaye:
 İçerik JSON'unda `belgesel` bloğu varsa video `python3 araclar/belgesel.py icerik/<slug>.json` ile üretilir (aynı `reels/<slug>.mp4` dosyasına yazar; bu içeriklerde `reels.py` çalıştırılmaz).
 Yazıyla anlatım: siyah ekranda soğuk açılış, serif bölüm başlıkları, alt bant (konum), sayaçlı rakamlar, daktilo altyazılar.
 Ses tasarımı (`araclar/sesefekt.py`, hepsi sentez, telifsiz): darbe, riser, ters yankı geçişleri, sayaç tıkları, daktilo, rüzgar yatağı; darbeden önce müzik kısılır. Ses -14 LUFS'a normalize edilir.
+
+## Web sitesi (`index.html`, `rota.html`, `site/`)
+
+GitHub Pages'te yayında: https://ugurkarakas.github.io/ugrkrakas-social/ (Instagram biyografisindeki bağlantı).
+Düz HTML; derleme ve deploy adımı yok. Sayfalar veriyi canlı okur:
+
+- `takvim.csv`: bir içerik, takvimdeki paylaşım saati gelince (İstanbul, öğle 13:00 / akşam 20:00) sitede kendiliğinden görünür. `taslak` olanlar görünmez.
+- `icerik/<slug>.json`: başlık, caption, `harita` bloğu (duraklar haritası ve "Haritada aç" bağlantıları).
+- İsteğe bağlı `site.yazi`: sitede caption yerine gösterilen uzun yazı (blog). Dizi: `"## Ara başlık"` ya da paragraf.
+- `site/ekstra.json`: takvimde olmayan eski içerikleri listeye ekler (slug dizisi).
+- `python3 araclar/site.py`: liste sayfası için küçük kapakları (`site/kucuk/`) üretir; yeni kapak eklenince çalıştırılır.
+
+Rota sayfası: `rota.html?r=<slug>`.
