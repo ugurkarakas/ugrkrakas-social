@@ -97,8 +97,9 @@ const SON=add({tip:'son',d:4.2});
 const TOPLAM=t0;
 // harita.cikis = {"ad":"Paris","konum":[lng,lat]}: her durağa bu noktadan trenle gidilir (yay şeklinde rota + ilerleyen tren)
 const CIKIS=H.cikis||null;
-const T_UZ=.6, T_TREN0=.5, T_TREN1=1.6, T_IN=2.3;   // CIKIS: uzaklaş, tren yolculuğu, durağa iniş
-const PIN_T=CIKIS?2.15:.85;
+// CIKIS: kamera düz (eğim/dönüş yok) ve hep genel planda kalır; sadece yumuşak kaydırma ve hafif yakınlaşma (baş döndürmesin)
+const T_UZ=1.0, T_TREN0=.75, T_TREN1=1.85, T_IN=2.05;
+const PIN_T=CIKIS?1.85:.85;
 const FB=KAT_EKRAN?.35:(H.foto_an??(CIKIS?T_IN:1.6));   // durakta fotoğrafın girdiği an (önce harita uçuşu); harita.foto_an ile ayarlanır
 // ses efektleri için geçiş anları
 window.SEG_OZET=SEG.map(g=>({tip:g.tip,t:g.t,d:g.d,ad:g.s?g.s.ad:(g.kat||'')}));
@@ -112,9 +113,9 @@ const PAD_DURAK=1240, PITCH_DURAK=58;
 const YON=[-28,22,-14,30,-22,12,-30,18];
 let KEYS=[];
 function kameraKur(map){
-  const city={c:H.sehir_kamera.merkez,z:H.sehir_kamera.zoom,p:0,b:-8,pt:42};
-  const ilk={c:H.sehir_kamera.merkez,z:H.sehir_kamera.zoom-1.1,p:0,b:-24,pt:0};
-  KEYS=[{t:0,...ilk},{t:G.d-1.9,...{...ilk,z:ilk.z+.35,b:-18}},{t:G.d,...city}];
+  const city={c:H.sehir_kamera.merkez,z:H.sehir_kamera.zoom,p:0,b:CIKIS?0:-8,pt:CIKIS?0:42};
+  const ilk={c:H.sehir_kamera.merkez,z:H.sehir_kamera.zoom-(CIKIS?.4:1.1),p:0,b:CIKIS?0:-24,pt:0};
+  KEYS=[{t:0,...ilk},{t:G.d-1.9,...{...ilk,z:ilk.z+.35,b:CIKIS?0:-18}},{t:G.d,...city}];
   let son=city;
   for(const g of SEG){
     if(g.tip==='durak'){
@@ -123,16 +124,18 @@ function kameraKur(map){
       if(CIKIS){ // önce çıkış noktası ile durağı birlikte gösteren genel plan, tren yolculuğu, sonra durağa iniş
         const bb=new maplibregl.LngLatBounds(); bb.extend(CIKIS.konum); bb.extend(g.s.konum);
         const cam=map.cameraForBounds(bb,{padding:{top:430,bottom:560,left:230,right:230}});
-        const ov={c:[cam.center.lng,cam.center.lat],z:Math.min(cam.zoom,9.5),p:0,b:0,pt:18};
-        KEYS.push({t:g.t,...son}); KEYS.push({t:g.t+T_UZ,...ov}); KEYS.push({t:g.t+T_TREN1,...ov,z:ov.z+.12,lin:true});
-        KEYS.push({t:g.t+T_IN,...c,yuk:true});
+        const ov={c:[cam.center.lng,cam.center.lat],z:Math.min(cam.zoom,9),p:0,b:0,pt:0};
+        KEYS.push({t:g.t,...son}); KEYS.push({t:g.t+T_UZ,...ov});
+        // varıştan sonra durağa doğru çok hafif itme; pin fotoğrafın altındaki görünür alana yavaşça kayar
+        const yak={c:g.s.konum,z:ov.z+.7,p:PAD_DURAK,b:0,pt:0};
+        KEYS.push({t:g.t+T_TREN1,...ov,z:ov.z+.08,lin:true}); KEYS.push({t:g.t+g.d,...yak,lin:true}); son=yak; continue;
       } else { KEYS.push({t:g.t,...son}); KEYS.push({t:g.t+1.05,...c,yuk:true}); }
       const c2={...c,b:b+9,z:z+.18}; KEYS.push({t:g.t+g.d,...c2,lin:true}); son=c2;}
     if(g.tip==='son'){
       const bb=new maplibregl.LngLatBounds(); D.forEach(s=>bb.extend(s.konum)); if(CIKIS) bb.extend(CIKIS.konum);
       const cam=map.cameraForBounds(bb,{padding:{top:900,bottom:330,left:170,right:170}});
-      const c={c:[cam.center.lng,cam.center.lat],z:cam.zoom-.15,p:0,b:-6,pt:38};
-      KEYS.push({t:g.t,...son}); KEYS.push({t:g.t+1.5,...c}); son={...c,b:6,z:c.z+.12};
+      const c={c:[cam.center.lng,cam.center.lat],z:cam.zoom-.15,p:0,b:CIKIS?0:-6,pt:CIKIS?0:38};
+      KEYS.push({t:g.t,...son}); KEYS.push({t:g.t+1.5,...c}); son={...c,b:CIKIS?0:6,z:c.z+.12};
       KEYS.push({t:TOPLAM,...son,lin:true});}
   }
   KEYS.push({t:TOPLAM+1,...son});
