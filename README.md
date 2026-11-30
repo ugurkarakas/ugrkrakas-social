@@ -83,15 +83,15 @@ Günde 3 hikaye:
 Yazıyla anlatım: siyah ekranda soğuk açılış, serif bölüm başlıkları, alt bant (konum), sayaçlı rakamlar, daktilo altyazılar.
 Ses tasarımı (`araclar/sesefekt.py`, hepsi sentez, telifsiz): darbe, riser, ters yankı geçişleri, sayaç tıkları, daktilo, rüzgar yatağı; darbeden önce müzik kısılır. Ses -14 LUFS'a normalize edilir.
 
-## Web sitesi (`index.html`, `rota.html`, `site/`)
+## Web sitesi
 
-GitHub Pages'te yayında: https://ugurkarakas.github.io/ugrkrakas-social/ (Instagram biyografisindeki bağlantı).
-Düz HTML; derleme ve deploy adımı yok. Sayfalar veriyi canlı okur:
+Site [ugrkrakaswebsite](https://github.com/ugurkarakas/ugrkrakaswebsite) deposunda. Veriyi bu deponun GitHub Pages adresinden (https://ugurkarakas.github.io/ugrkrakas-social/) canlı okur; bu yüzden bu deponun Pages yayını açık kalmalı.
+
+Sitenin buradan okuduğu dosyalar:
 
 - `takvim.csv`: bir içerik, takvimdeki paylaşım saati gelince (İstanbul, öğle 13:00 / akşam 20:00) sitede kendiliğinden görünür. `taslak` olanlar görünmez.
 - `icerik/<slug>.json`: başlık, caption, `harita` bloğu (duraklar haritası ve "Haritada aç" bağlantıları).
 - İsteğe bağlı `site.yazi`: sitede caption yerine gösterilen uzun yazı (blog). Dizi: `"## Ara başlık"` ya da paragraf.
+- `post/`, `carousel/`, `reels/`: kapak, slaytlar, video.
 - `site/ekstra.json`: takvimde olmayan eski içerikleri listeye ekler (slug dizisi).
-- `python3 araclar/site.py`: liste sayfası için küçük kapakları (`site/kucuk/`) üretir; yeni kapak eklenince çalıştırılır.
-
-Rota sayfası: `rota.html?r=<slug>`.
+- `site/kucuk/`: liste sayfası için küçük kapaklar; `python3 araclar/site.py` üretir, yeni kapak eklenince çalıştırılır.

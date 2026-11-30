@@ -2,7 +2,7 @@
 """Site küçük görselleri: post/<slug>.jpg (ya da carousel/<slug>/01.jpg) -> site/kucuk/<slug>.jpg (540 px, ~60 KB).
   python3 araclar/site.py            eksik olanları üretir
   python3 araclar/site.py --hepsi    hepsini yeniden üretir
-Site (index.html, rota.html) veriyi takvim.csv ve icerik/*.json'dan canlı okur; derleme gerekmez."""
+Site ugrkrakaswebsite deposunda; veriyi (takvim.csv, icerik/*.json, site/kucuk/) bu depodan canlı okur, derleme gerekmez."""
 import sys
 from pathlib import Path
 from PIL import Image
