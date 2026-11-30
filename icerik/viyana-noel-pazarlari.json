@@ -9,7 +9,7 @@
   "caption": "Viyana'da bir sarayın önünde, 6 Ocak'a kadar açık bir Noel pazarı var. Aralıkta gidilecek 4 pazar:\n\n• Rathausplatz Christkindlmarkt: 13 Kasım – 26 Aralık, her gün 10:00–22:00. Hemen yanındaki Vienna Ice Dream buz pisti 6 Ocak'a kadar açık.\n• Schönbrunn Sarayı: 6 Kasım – 6 Ocak. Yılbaşından sonra da açık olan az sayıdaki pazardan biri.\n• Karlsplatz: Kilisenin önünde, sanat ağırlıklı Advent pazarı.\n• Freyung (Eski Viyana pazarı): 14 Kasım – 23 Aralık.\n\nAvusturya Schengen bölgesinde: Türk pasaportuyla Schengen vizesi gerekir.\nTarihler 2026 sezonu için, gitmeden resmi sitelerden kontrol et.",
   "soru": "Noel pazarı mı, yılbaşı kutlaması mı?",
   "ilk_yorum": "#viyana #noelpazarı #christmasmarket #avusturya #avrupaseyahati #kışseyahati #seyahat",
-  "fotograf_kredisi": "Fotoğraflar: Unsplash (Jeffrey Zhang, Alisa Anton, Mario Tuzon, Sami Ullah, Toa Heftiba)",
+  "fotograf_kredisi": "Fotoğraflar: Unsplash (Jeffrey Zhang, Alisa Anton, Mario Tuzon, Sami Ullah, Toa Heftiba), Pexels (jcmotive, Molnár Tamás, sataz), WienTourismus",
   "anket": {
     "soru": "Aralıkta hangisi?",
     "secenek_1": "Noel pazarları",
@@ -122,7 +122,7 @@
         ],
         "foto": [
           "viyana-rathaus.jpg",
-          "viyana-pazar-kemer.jpg"
+          "viyana-tezgah-cikolata.jpg"
         ],
         "metin": "En büyük pazar, yanında buz pateni pisti.",
         "etiket": "26 Aralık'a kadar"
@@ -151,9 +151,9 @@
         ],
         "foto": [
           "viyana-karlsplatz.jpg",
-          "viyana-gluhwein.jpg"
+          "viyana-tezgah-icecek.jpg"
         ],
-        "metin": "Kilise önünde sanat pazarı ve sıcak glühwein.",
+        "metin": "Kilise önünde sanat pazarı ve sıcak içecekler.",
         "etiket": "El yapımı hediyeler"
       },
       {
@@ -187,5 +187,5 @@
     ],
     "giris_yazi": "ust"
   },
-  "_not": "Freyung fotoğrafı: Altwiener Christkindlmarkt (wien.info / Vienna Tourist Board basın görseli) — kredi ve kullanım izni kontrol edilmeli. Schönbrunn 2. kare: Pexels (jcmotive), genel bir Noel pazarı tezgahı, Schönbrunn'a özgü değil."
+  "_not": "Freyung fotoğrafı: Altwiener Christkindlmarkt (wien.info / Vienna Tourist Board basın görseli) — kredi ve kullanım izni kontrol edilmeli. Schönbrunn 2. kare: Pexels (jcmotive), genel bir Noel pazarı tezgahı, Schönbrunn'a özgü değil. Rathausplatz 2. kare: Pexels (molnartamasphotography); Karlsplatz 2. kare: Pexels (sataz), fiyat panoları kırpıldı. Hepsi genel tezgah, o pazara özgü değil."
 }
