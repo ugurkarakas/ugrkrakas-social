@@ -6,10 +6,10 @@
   "alt_baslik": "Viyana'da 4 pazar, hangisine ne zaman gidilir.",
   "konum": "Viyana, Avusturya",
   "foto": "viyana-pazar-kemer.jpg",
-  "caption": "Viyana'da bir sarayın önünde, 6 Ocak'a kadar açık bir Noel pazarı var. Aralıkta gidilecek 4 pazar:\n\n• Rathausplatz Christkindlmarkt: 13 Kasım – 26 Aralık, her gün 10:00–22:00. Hemen yanındaki Vienna Ice Dream buz pisti 6 Ocak'a kadar açık.\n• Schönbrunn Sarayı: 6 Kasım – 6 Ocak. Yılbaşından sonra da açık olan az sayıdaki pazardan biri.\n• Karlsplatz: Kilisenin önünde, sanat ağırlıklı Advent pazarı.\n• Freyung (Eski Viyana pazarı): 14 Kasım – 23 Aralık.\n\nAvusturya Schengen bölgesinde: Türk pasaportuyla Schengen vizesi gerekir.\nTarihler 2026 sezonu için, gitmeden resmi sitelerden kontrol et.",
+  "caption": "Aralıkta Viyana'ya gidiyorsan bunu kaydet: 4 Noel pazarı, tek harita.\n\n• Rathausplatz Christkindlmarkt: 13 Kasım – 26 Aralık, her gün 10:00–22:00. Hemen yanındaki Vienna Ice Dream buz pisti 6 Ocak'a kadar açık.\n• Schönbrunn Sarayı: 6 Kasım – 6 Ocak. Yılbaşından sonra da açık olan az sayıdaki pazardan biri.\n• Karlsplatz: Kilisenin önünde, sanat ağırlıklı Advent pazarı.\n• Freyung (Eski Viyana pazarı): 14 Kasım – 23 Aralık. Daha sakin ve geleneksel.\n\nAvusturya Schengen bölgesinde: Türk pasaportuyla Schengen vizesi gerekir.\nTarihler 2026 sezonu için, gitmeden resmi sitelerden kontrol et.",
   "soru": "Noel pazarı mı, yılbaşı kutlaması mı?",
   "ilk_yorum": "#viyana #noelpazarı #christmasmarket #avusturya #avrupaseyahati #kışseyahati #seyahat",
-  "fotograf_kredisi": "Fotoğraflar: Unsplash (Jeffrey Zhang, Alisa Anton, Mario Tuzon, Sami Ullah, Toa Heftiba), Pexels (jcmotive, Molnár Tamás, sataz), WienTourismus",
+  "fotograf_kredisi": "Fotoğraflar: Unsplash (Jeffrey Zhang, Alisa Anton, Mario Tuzon, Sami Ullah, Toa Heftiba), Pexels (jcmotive, Molnár Tamás, sataz), WienTourismus · Ses: Hasan Yasin (ElevenLabs) · Müzik: Starostin (Pixabay) · Harita: © OpenStreetMap katkıcıları, OpenFreeMap",
   "anket": {
     "soru": "Aralıkta hangisi?",
     "secenek_1": "Noel pazarları",
@@ -174,18 +174,50 @@
     ],
     "kapanis": "Kaydet, aralık planına ekle.",
     "muzik": {
-      "tarz": "viyana",
-      "tohum": 7
+      "dosya": "muzik/starostin-christmas-music.mp3",
+      "bas": 0,
+      "seviye": 0.22,
+      "kredi": "Starostin, Pixabay"
     },
     "sureler": [
-      4.6,
-      6.5,
-      6.0,
-      6.0,
-      5.5,
-      4.2
+      4.92,
+      7.49,
+      7.23,
+      7.28,
+      6.11,
+      4.34
     ],
-    "giris_yazi": "ust"
+    "giris_yazi": "ust",
+    "ses": {
+      "dosya": "ses/viyana-noel-pazarlari-ses.mp3",
+      "ses_adi": "Hasan Yasin (ElevenLabs)",
+      "satirlar": [
+        [
+          0.0,
+          4.62
+        ],
+        [
+          4.88,
+          11.5
+        ],
+        [
+          11.88,
+          18.24
+        ],
+        [
+          18.72,
+          25.13
+        ],
+        [
+          25.42,
+          30.66
+        ],
+        [
+          30.84,
+          32.83
+        ]
+      ]
+    }
   },
   "_not": "Freyung fotoğrafı: Altwiener Christkindlmarkt (wien.info / Vienna Tourist Board basın görseli) — kredi ve kullanım izni kontrol edilmeli. Schönbrunn 2. kare: Pexels (jcmotive), genel bir Noel pazarı tezgahı, Schönbrunn'a özgü değil. Rathausplatz 2. kare: Pexels (molnartamasphotography); Karlsplatz 2. kare: Pexels (sataz), fiyat panoları kırpıldı. Hepsi genel tezgah, o pazara özgü değil."
 }
