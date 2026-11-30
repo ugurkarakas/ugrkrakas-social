@@ -135,10 +135,12 @@
           48.1857
         ],
         "foto": [
-          "viyana-agac.jpg"
+          "viyana-agac.jpg",
+          "viyana-tezgah-pexels.jpg"
         ],
         "metin": "Yılbaşından sonra da açık.",
-        "etiket": "6 Ocak'a kadar"
+        "etiket": "6 Ocak'a kadar",
+        "odak": "50% 60%"
       },
       {
         "kat": "pazar",
@@ -185,5 +187,5 @@
     ],
     "giris_yazi": "ust"
   },
-  "_not": "Freyung fotoğrafı: Altwiener Christkindlmarkt (wien.info / Vienna Tourist Board basın görseli) — kredi ve kullanım izni kontrol edilmeli."
+  "_not": "Freyung fotoğrafı: Altwiener Christkindlmarkt (wien.info / Vienna Tourist Board basın görseli) — kredi ve kullanım izni kontrol edilmeli. Schönbrunn 2. kare: Pexels (jcmotive), genel bir Noel pazarı tezgahı, Schönbrunn'a özgü değil."
 }
