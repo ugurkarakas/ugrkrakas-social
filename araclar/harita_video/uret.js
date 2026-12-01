@@ -20,7 +20,8 @@ const STIL_URL = 'https://tiles.openfreemap.org/styles/positron';
   let stil;
   try { stil = await (await fetch(STIL_URL)).json(); }
   catch { stil = JSON.parse(fs.readFileSync(path.join(__dirname, 'stil_kaynak.json'), 'utf8')); }
-  const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--allow-file-access-from-files', '--disable-web-security'] });
+  // CHROME=/yol/chrome: Playwright'ın kendi Chromium'u yoksa sistemdeki tarayıcıyı kullan
+  const b = await chromium.launch({ executablePath: process.env.CHROME || undefined, args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--allow-file-access-from-files', '--disable-web-security'] });
   const p = await b.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
   p.on('pageerror', e => console.error('sayfa hatası:', e.message));
   await p.addInitScript(([v, s]) => { window.VERI = v; window.STIL = s; }, [veri, stil]);

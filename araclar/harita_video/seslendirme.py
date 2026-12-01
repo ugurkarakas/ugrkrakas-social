@@ -57,7 +57,11 @@ with tempfile.TemporaryDirectory() as td:
     muz = os.path.join(td, "m.wav")
     efekt = sys.argv[5] if len(sys.argv) > 5 and sys.argv[5] != "-" else None
     outro = sys.argv[6] if len(sys.argv) > 6 else None
-    XF = 0.5  # outro'ya yumuşak geçiş
+    # outro'ya geçiş: video son 0.45 sn'de outro'nun zemin rengine (#F2EEE6) söner, outro ardından kesmeyle başlar.
+    # İki görüntü üst üste binmez (çift pozlama/kayma olmaz). Eski çapraz geçiş için harita.outro_gecis = "fade".
+    ESKI_GECIS = h.get("outro_gecis") == "fade"
+    XF = 0.5 if ESKI_GECIS else 0.0
+    SONME = 0.45
     od = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", outro],
                               capture_output=True, text=True, check=True).stdout) if outro else 0.0
     T = t + od - XF if outro else t   # toplam süre; müzik outro boyunca devam eder
@@ -86,8 +90,13 @@ with tempfile.TemporaryDirectory() as td:
         oi = 4 if efekt else 3
         girisler += ["-i", outro]
         # outro'nun kendi sesi kullanılmaz: videonun müziği outro boyunca sürer (ton/ritim uyumu)
-        fc.append(f"[0:v]settb=AVTB,fps=30,setsar=1[v0];[{oi}:v]settb=AVTB,fps=30,setsar=1[v1];"
-                  f"[v0][v1]xfade=transition=fade:duration={XF}:offset={t - XF:.3f}[v]")
+        if ESKI_GECIS:
+            fc.append(f"[0:v]settb=AVTB,fps=30,setsar=1[v0];[{oi}:v]settb=AVTB,fps=30,setsar=1[v1];"
+                      f"[v0][v1]xfade=transition=fade:duration={XF}:offset={t - XF:.3f}[v]")
+        else:
+            fc.append(f"color=c=0xF2EEE6:s=1080x1920:r=30:d={t:.3f},format=rgba,fade=t=in:st={t - SONME:.3f}:d={SONME}:alpha=1[zem];"
+                      f"[0:v]settb=AVTB,fps=30,setsar=1,trim=0:{t:.3f}[v0a];[v0a][zem]overlay=shortest=1,format=yuv420p[v0];"
+                      f"[{oi}:v]settb=AVTB,fps=30,setsar=1,format=yuv420p[v1];[v0][v1]concat=n=2:v=1:a=0[v]")
         vmap = "[v]"
     else:
         vmap = "0:v"

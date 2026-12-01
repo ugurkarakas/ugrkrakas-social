@@ -31,6 +31,11 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--zemin);fon
   -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 74%,transparent 100%)}
 .ust-foto img,.ust-foto video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:contrast(1.07) saturate(1.06) brightness(.98)}
 .ust-foto .kar{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,0) 28%)}
+/* tam düzen (varsayılan): video tüm ekranı kaplar, kırpılmaz; alttaki harita üst kenarından yumuşakça saydamlaşır,
+   haritanın üst kısmında videonun alt bölümü görünmeye devam eder. Eski düzen için harita.foto_duzen: "ust" */
+body.tam-duzen .ust-foto{height:1920px;
+  -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 57%,rgba(0,0,0,.82) 64%,rgba(0,0,0,.45) 71%,rgba(0,0,0,.14) 77%,transparent 82%)}
+body.tam-duzen .ust-foto .kar{background:linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,0) 22%)}
 .kart{position:absolute;left:60px;width:960px;top:950px;border-radius:40px;background:var(--glass);
   backdrop-filter:blur(30px) saturate(1.5);box-shadow:0 40px 90px rgba(0,0,0,.18),0 2px 6px rgba(0,0,0,.05);opacity:0;padding:38px 48px 46px}
 .kart>*{will-change:transform}
@@ -75,6 +80,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--zemin);fon
 <script src="node_modules/maplibre-gl/dist/maplibre-gl.js"></script>
 <script>
 const V = window.VERI, H = V.harita, K = H.kategoriler, D = H.duraklar;
+if((H.foto_duzen||'tam')==='tam') document.body.classList.add('tam-duzen');
 const ease = u => u<.5 ? 4*u*u*u : 1-Math.pow(-2*u+2,3)/2;
 const eOut = u => 1-Math.pow(1-u,3);
 const eOut5 = u => 1-Math.pow(1-u,5);
@@ -181,6 +187,10 @@ const bolumler={}; for(const k of katSira){const n=D.filter(s=>s.kat===k).length
 const koken=CIKIS?ekle(`<div class="koken"><div class="d"></div><div class="lbl">${CIKIS.ad}</div></div>`):null;
 const tren=CIKIS?ekle(`<div class="tren"><div class="d"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#1D1D1F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="13" rx="3"/><path d="M5 10h14"/><circle cx="9" cy="13" r=".6" fill="#1D1D1F"/><circle cx="15" cy="13" r=".6" fill="#1D1D1F"/><path d="M8 16l-2 4M16 16l2 4"/></svg></div></div>`):null;
 const son=ekle(`<div class="son"><div class="k">${maskele(D.length+' yer · tek harita')}</div>${H.kapanis?`<div class="ad">${maskele(H.kapanis)}</div>`:''}</div>`);
+// harita.son_video = {"dosya":"video/x.mp4","bas":0}: kapanışta harita yerine tam ekran video + büyük beyaz çağrı yazısı
+const SON_V=H.son_video||null;
+const sonFoto=SON_V?ekle(`<div class="tam">${medya(SON_V)}<div class="kar" style="background:linear-gradient(180deg,rgba(0,0,0,.5) 0%,rgba(0,0,0,.05) 32%,rgba(0,0,0,.2) 52%,rgba(0,0,0,.78) 100%)"></div></div>`):null;
+const sonYazi=SON_V?ekle(`<div class="baslik" style="bottom:470px"><div class="k">${maskele(D.length+' yer · tek harita')}</div><div class="b" style="font-size:104px;line-height:1.02;white-space:nowrap">${maskele(H.kapanis_satirlar||H.kapanis)}</div></div>`):null;
 const ustK=ekle(`<div class="ust koyu"><span>${H.sehir}</span><span class="h">@ugrkrakas</span></div>`);
 const ustA=ekle(`<div class="ust acik"><span>${H.sehir}</span><span class="h">@ugrkrakas</span></div>`);
 const bar=ekle(`<div class="bar">${D.map(s=>`<i><b style="background:${K[s.kat].renk}"></b></i>`).join('')}</div>`);
@@ -270,7 +280,14 @@ function arayuz(t,map){
     tren.style.opacity=yolda;
     if(yolda>0){const p=trenNokta(g.s,u); const r=map.project(p); tren.style.transform=`translate(${r.x}px,${r.y}px) scale(${lerp(.6,1,yolda)})`;}}
   // kapanış
-  if(g.tip==='son'){const a=eOut5(cl((u-1.25)/.55)); gorun(son,a,lerp(50,0,a),lerp(.96,1,a)); satirlar(son,u,1.3,.1,.6);} else son.style.opacity=0;
+  if(SON_V){ son.style.opacity=0;
+    if(g.tip==='son'){ const o=eOut(cl(u/.6)); sonFoto.style.opacity=o; foto=Math.max(foto,o);
+      const im=sonFoto.querySelector('img,video'); if(im.tagName==='VIDEO') vzaman(im,u);
+      const it=itme(im,u); im.style.transform=`scale(${it.s*lerp(1.1,1.03,cl(u/g.d))})`; im.style.filter=`contrast(1.07) saturate(1.06) blur(${it.bl}px)`;
+      sonYazi.style.opacity=1; satirlar(sonYazi,u,.75,.09,.7);
+      ustA.style.opacity=foto; ustK.style.opacity=1-foto; bar.style.opacity=1-o; }
+    else { sonFoto.style.opacity=0; sonYazi.style.opacity=0; } }
+  else if(g.tip==='son'){const a=eOut5(cl((u-1.25)/.55)); gorun(son,a,lerp(50,0,a),lerp(.96,1,a)); satirlar(son,u,1.3,.1,.6);} else son.style.opacity=0;
   flas.style.opacity=fl;
   grenCiz(t);
 }
