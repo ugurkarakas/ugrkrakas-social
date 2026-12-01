@@ -1,0 +1,201 @@
+{
+  "slug": "paris-gizli-eyfel-harita",
+  "tur": "reels",
+  "seri": "Harita rehberi",
+  "_not": "Taslak. Fotoğraflar seçilecek (tercihen Unsplash). Koordinatlar elle girildi, render öncesi haritada kontrol et. Teraslar: Galeries Lafayette ücretsiz (sortiraparis 2026); Printemps çatısında Noel 2026 buz pisti. DM listesi: dm alanı.",
+  "baslik": "Eiffel'i kalabalıksız\ngörebileceğin 12 yer",
+  "alt_baslik": "Yerlilerin bildiği manzaralar. Tek haritada.",
+  "konum": "Paris, Fransa",
+  "foto": "paris-eyfel.jpg",
+  "caption": "Paris'te herkes aynı yerden Eiffel fotoğrafı çekiyor. Bu 12 noktada kalabalık yok, manzara daha güzel 🗼\n\n1. Parc de Belleville\n2. Galeries Lafayette terası\n3. Printemps terası\n4. Rue de l'Université\n5. Rue Saint-Dominique\n6. Avenue de Camoëns\n7. Place de Mexico\n8. Pont de Bir-Hakeim\n9. Allée des Cygnes\n10. Passerelle Debilly\n11. Square Rapp\n12. Rue de Monttessuy\n\nYoruma PARIS yaz, tam haritayı DM'den göndereyim 📍",
+  "soru": "Hangisini ilk görmek isterdin?",
+  "ilk_yorum": "#paris #eiffel #eyfelkulesi #parisgezisi #fransa #avrupaseyahati #seyahat #gezi",
+  "fotograf_kredisi": "Fotoğraflar: (seçilecek) · Harita: © OpenStreetMap katkıcıları, OpenFreeMap",
+  "story_ust": "Yeni gönderi",
+  "story_baslik": "Eiffel'i kalabalıksız\ngörebileceğin 12 yer",
+  "dm": "Paris – Eiffel'i kalabalıksız görebileceğin 12 yer 📍\n\n1. Parc de Belleville: Şehrin tepesinden, gün batımında Eiffel. https://www.google.com/maps/search/?api=1&query=48.8716,2.3847\n2. Galeries Lafayette terası: Opéra ve Eiffel aynı karede. https://www.google.com/maps/search/?api=1&query=48.8737,2.332\n3. Printemps terası: Lafayette'in yanında, daha sakin bir çatı. https://www.google.com/maps/search/?api=1&query=48.8739,2.3283\n4. Rue de l'Université: Binaların arasından klasik Eiffel karesi. https://www.google.com/maps/search/?api=1&query=48.8592,2.3009\n5. Rue Saint-Dominique: Kafeli bir Paris sokağının sonunda Eiffel. https://www.google.com/maps/search/?api=1&query=48.8584,2.304\n6. Avenue de Camoëns: Merdivenlerden sakin bir Eiffel. https://www.google.com/maps/search/?api=1&query=48.8604,2.2851\n7. Place de Mexico: Turistlerin uğramadığı küçük meydan. https://www.google.com/maps/search/?api=1&query=48.8658,2.2827\n8. Pont de Bir-Hakeim: Metro köprüsünün kemerleri altından. https://www.google.com/maps/search/?api=1&query=48.8556,2.2877\n9. Allée des Cygnes: Seine'in ortasında ağaçlı ada yürüyüşü. https://www.google.com/maps/search/?api=1&query=48.8522,2.2815\n10. Passerelle Debilly: Eiffel'e bakan yaya köprüsü. https://www.google.com/maps/search/?api=1&query=48.8627,2.2966\n11. Square Rapp: Art Nouveau çıkmaz sokak, ucunda Eiffel. https://www.google.com/maps/search/?api=1&query=48.8596,2.3016\n12. Rue de Monttessuy: Sabah 8'den önce git, bomboş. https://www.google.com/maps/search/?api=1&query=48.8582,2.3005",
+  "harita": {
+    "sehir": "Paris",
+    "ulke_bayrak": "FR",
+    "giris_ust": "Gitmeden önce kaydet",
+    "giris_baslik": "Eiffel'i kalabalıksız\ngörebileceğin 12 yer",
+    "giris_alt": "Yerlilerin bildiği manzaralar. Tek haritada.",
+    "giris_foto": "paris-eyfel.jpg",
+    "giris_yazi": "ust",
+    "baslangic": {
+      "merkez": [
+        2.35,
+        48.6
+      ],
+      "zoom": 6.4
+    },
+    "sehir_kamera": {
+      "merkez": [
+        2.315,
+        48.864
+      ],
+      "zoom": 12.9
+    },
+    "durak_zoom": 15.2,
+    "kategoriler": {
+      "manzara": {
+        "ad": "Manzara",
+        "renk": "#0A84FF",
+        "foto": "paris-eyfel.jpg"
+      }
+    },
+    "duraklar": [
+      {
+        "kat": "manzara",
+        "ad": "Parc de Belleville",
+        "konum": [
+          2.3847,
+          48.8716
+        ],
+        "foto": "paris-gizli-belleville.jpg",
+        "metin": "Şehrin tepesinden, gün batımında Eiffel.",
+        "etiket": "Gün batımı"
+      },
+      {
+        "kat": "manzara",
+        "ad": "Galeries Lafayette terası",
+        "konum": [
+          2.332,
+          48.8737
+        ],
+        "foto": "paris-gizli-lafayette.jpg",
+        "metin": "Opéra ve Eiffel aynı karede.",
+        "etiket": "Çatı terası"
+      },
+      {
+        "kat": "manzara",
+        "ad": "Printemps terası",
+        "konum": [
+          2.3283,
+          48.8739
+        ],
+        "foto": "paris-gizli-printemps.jpg",
+        "metin": "Lafayette'in yanında, daha sakin bir çatı.",
+        "etiket": "Çatı terası"
+      },
+      {
+        "kat": "manzara",
+        "ad": "Rue de l'Université",
+        "konum": [
+          2.3009,
+          48.8592
+        ],
+        "foto": "paris-gizli-universite.jpg",
+        "metin": "Binaların arasından klasik Eiffel karesi.",
+        "etiket": "Fotoğraf noktası"
+      },
+      {
+        "kat": "manzara",
+        "ad": "Rue Saint-Dominique",
+        "konum": [
+          2.304,
+          48.8584
+        ],
+        "foto": "paris-gizli-dominique.jpg",
+        "metin": "Kafeli bir Paris sokağının sonunda Eiffel.",
+        "etiket": "Kafe sokağı"
+      },
+      {
+        "kat": "manzara",
+        "ad": "Avenue de Camoëns",
+        "konum": [
+          2.2851,
+          48.8604
+        ],
+        "foto": "paris-gizli-camoens.jpg",
+        "metin": "Merdivenlerden sakin bir Eiffel.",
+        "etiket": "Sessiz köşe"
+      },
+      {
+        "kat": "manzara",
+        "ad": "Place de Mexico",
+        "konum": [
+          2.2827,
+          48.8658
+        ],
+        "foto": "paris-gizli-mexico.jpg",
+        "metin": "Turistlerin uğramadığı küçük meydan.",
+        "etiket": "Az bilinen"
+      },
+      {
+        "kat": "manzara",
+        "ad": "Pont de Bir-Hakeim",
+        "konum": [
+          2.2877,
+          48.8556
+        ],
+        "foto": "paris-gizli-birhakeim.jpg",
+        "metin": "Metro köprüsünün kemerleri altından.",
+        "etiket": "Sabah erken"
+      },
+      {
+        "kat": "manzara",
+        "ad": "Allée des Cygnes",
+        "konum": [
+          2.2815,
+          48.8522
+        ],
+        "foto": "paris-gizli-cygnes.jpg",
+        "metin": "Seine'in ortasında ağaçlı ada yürüyüşü.",
+        "etiket": "Yürüyüş"
+      },
+      {
+        "kat": "manzara",
+        "ad": "Passerelle Debilly",
+        "konum": [
+          2.2966,
+          48.8627
+        ],
+        "foto": "paris-gizli-debilly.jpg",
+        "metin": "Eiffel'e bakan yaya köprüsü.",
+        "etiket": "Gece güzel"
+      },
+      {
+        "kat": "manzara",
+        "ad": "Square Rapp",
+        "konum": [
+          2.3016,
+          48.8596
+        ],
+        "foto": "paris-gizli-rapp.jpg",
+        "metin": "Art Nouveau çıkmaz sokak, ucunda Eiffel.",
+        "etiket": "Gizli sokak"
+      },
+      {
+        "kat": "manzara",
+        "ad": "Rue de Monttessuy",
+        "konum": [
+          2.3005,
+          48.8582
+        ],
+        "foto": "paris-gizli-monttessuy.jpg",
+        "metin": "Sabah 8'den önce git, bomboş.",
+        "etiket": "08.00 öncesi"
+      }
+    ],
+    "kapanis": "Yoruma PARIS yaz, haritayı DM'den atayım.",
+    "muzik": {
+      "dosya": "muzik/jakob_welik-le-coeur-de-paris.mp3",
+      "bas": 0,
+      "seviye": 0.4,
+      "kredi": "Jakob Welik, Pixabay"
+    }
+  },
+  "ogle": {
+    "ust": "Biliyor muydun?",
+    "metin": "Eiffel Kulesi yazın ısıyla genleşip 15 cm'ye kadar uzayabiliyor.",
+    "foto": "paris-eyfel.jpg"
+  },
+  "site": {
+    "konu": [
+      "Gezi & Rota"
+    ],
+    "seo_baslik": "Paris: Eiffel'i Kalabalıksız Görebileceğin 12 Gizli Nokta",
+    "seo_aciklama": "Trocadéro kalabalığına girmeden Eiffel'i görebileceğin 12 gizli manzara noktası: sokaklar, köprüler, çatı terasları ve parklar. Haritalı rehber."
+  }
+}
