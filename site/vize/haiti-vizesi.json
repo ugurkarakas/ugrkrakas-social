@@ -1,0 +1,69 @@
+{
+  "slug": "haiti-vizesi",
+  "ulke": "Haiti",
+  "ulke_en": "Haiti",
+  "iso": "HT",
+  "bolge": "Karayipler",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "kapida",
+  "seyahat_uyarisi": "Dışişleri Bakanlığı, kötüleşen güvenlik koşulları ve artan suç oranı nedeniyle zorunlu haller dışında Haiti'ye seyahat edilmemesini tavsiye ediyor.",
+  "seo_baslik": "Haiti Vizesi 2026: Turist Kartı, Ücret ve Güvenlik",
+  "seo_aciklama": "Haiti'ye Türk vatandaşı olarak giriş: varışta 10 USD turist kartı, 90 gün kalış, çıkışta 15 USD vergi, Dışişleri seyahat uyarısı ve Santo Domingo Büyükelçiliği.",
+  "ozet": "Haiti'ye girişte önceden vize almıyorsun; havalimanında 10 USD karşılığında 90 gün kalış sağlayan turist kartı alıyorsun. Ancak Dışişleri Bakanlığı güvenlik durumu nedeniyle zorunlu olmadıkça Haiti'ye gidilmemesini tavsiye ediyor. Haiti'de Türk büyükelçiliği yok; ülkeyle Santo Domingo Büyükelçiliği ilgileniyor.",
+  "hizli": {
+    "vize_tipi": "Varışta turist kartı",
+    "kalis": "90 gün",
+    "islem_suresi": "Havalimanında, girişte",
+    "ucret": "10 USD turist kartı + çıkışta 15 USD",
+    "basvuru": "Ön başvuru yok; varışta havalimanında",
+    "en_erken_basvuru": "Gerekmiyor"
+  },
+  "surec": [
+    { "baslik": "Güvenlik durumunu kontrol et", "metin": "Seyahat planlamadan önce Dışişleri'nin güncel uyarısını ve uçuşların durumunu kontrol et. Port-au-Prince'e uçuşlar güvenlik nedeniyle sık sık askıya alınabiliyor." },
+    { "baslik": "Pasaportunu ve biletini hazırla", "metin": "Pasaportunun girişte en az 6 ay geçerli olması ve dönüş ya da devam biletinin bulunması gerekiyor." },
+    { "baslik": "Varışta turist kartını al", "metin": "Havalimanında 10 USD ödeyerek 90 gün kalış sağlayan turist kartını al. Yanında nakit dolar bulundur." },
+    { "baslik": "Çıkış vergisini unutma", "metin": "Dışişleri'ne göre umuma mahsus pasaportlu vatandaşlar ülkeden çıkarken 15 USD gümrük vergisi ödüyor." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "En az 6 ay geçerli pasaport",
+      "Dönüş ya da devam bileti",
+      "Konaklama adresi",
+      "Turist kartı ve çıkış vergisi için nakit ABD doları"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Randevu gerekmiyor",
+    "url": "https://www.mfa.gov.tr/haiti-seyahat-duyurusu_28-06-2022.tr.mfa",
+    "merkezler": ["Varış havalimanı"],
+    "not": "Haiti'de Türk temsilciliği yok; acil durumda Santo Domingo Büyükelçiliği ve Konsolosluk Çağrı Merkezi ile iletişime geçilir. Haiti'ye gitmeden önce Dışişleri'nin güvenlik duyurusunu oku."
+  },
+  "ucretler": [
+    { "kalem": "Turist kartı (90 gün)", "tutar": "10 USD", "not": "Varışta ödenir" },
+    { "kalem": "Çıkış gümrük vergisi", "tutar": "15 USD", "not": "Ülkeden çıkarken" }
+  ],
+  "vize_turleri": [
+    { "ad": "Turist kartı", "aciklama": "Varışta alınan, 90 gün kalış sağlayan giriş belgesi." },
+    { "ad": "Uzun süreli kalış / oturum", "aciklama": "90 günü aşan kalışlar için Haiti göç idaresinden oturma izni gerekir." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Hayır",
+    "metin": "Turist kartı tek seferlik ve 90 günlük. Daha uzun kalmak için Haiti Göç ve Muhaceret Müdürlüğü'nden oturma izni alınması gerekiyor."
+  },
+  "ipuclari": [
+    "Haiti'ye yalnızca zorunluysan git ve vardığında Santo Domingo Büyükelçiliğine bilgi ver.",
+    "Uçuş iptallerine karşı esnek bilet ve Dominik Cumhuriyeti üzerinden alternatif rota düşün.",
+    "Turist kartı ve çıkış vergisi için küçük banknotlarla nakit dolar taşı."
+  ],
+  "sss": [
+    { "soru": "Haiti'ye vize gerekiyor mu?", "cevap": "Önceden vize almıyorsun; Dışişleri'nin \"giriş vizesi\" olarak tanımladığı turist kartını havalimanında 10 USD karşılığında alıyorsun." },
+    { "soru": "Haiti'de kaç gün kalabilirim?", "cevap": "Turist kartıyla 90 gün kalabilirsin. Daha uzun kalış için oturma izni gerekir." },
+    { "soru": "Haiti'ye seyahat güvenli mi?", "cevap": "Dışişleri Bakanlığı, güvenlik koşulları nedeniyle zorunlu haller dışında Haiti'ye seyahat edilmemesini tavsiye ediyor." }
+  ],
+  "kaynaklar": [
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Haiti'ye yönelik güvenlik ve seyahat duyurusu", "url": "https://www.mfa.gov.tr/haiti-seyahat-duyurusu_28-06-2022.tr.mfa" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

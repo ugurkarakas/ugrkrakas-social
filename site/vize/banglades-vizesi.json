@@ -1,0 +1,131 @@
+{
+  "slug": "banglades-vizesi",
+  "ulke": "Bangladeş",
+  "ulke_en": "Bangladesh",
+  "iso": "BD",
+  "bolge": "Asya",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Bangladeş Vizesi 2026: Başvuru, Kapıda Vize Koşulları",
+  "seo_aciklama": "Bangladeş vizesi nasıl alınır? Ankara Büyükelçiliği başvurusu, kapıda vizenin (VOA) koşulları, 30 gün kalış, evraklar ve Dışişleri'nin sağlık uyarıları.",
+  "ozet": "Bangladeş umuma mahsus pasaport sahiplerinden vize istiyor. Türkiye'de Bangladeş Büyükelçiliği bulunduğu için vizeyi kural olarak yola çıkmadan almalısın. Kapıda vize (VOA) Türk vatandaşlarına yalnızca belirli koşullarda, örneğin Bangladeş temsilciliği olmayan bir ülkeden geliyorsan ya da yatırımcı veya iş amaçlı geliyorsan veriliyor.",
+  "hizli": {
+    "vize_tipi": "Turistik / ticari vize; koşullu kapıda vize",
+    "kalis": "Kapıda vizede en fazla 30 gün",
+    "islem_suresi": "Büyükelçilikten öğren",
+    "ucret": "Büyükelçilikten öğren; kapıda vize nakit USD, EUR ya da GBP",
+    "basvuru": "Bangladeş Ankara Büyükelçiliği",
+    "en_erken_basvuru": ""
+  },
+  "surec": [
+    {
+      "baslik": "Hangi yolun sana uyduğunu belirle",
+      "metin": "Türkiye'den doğrudan gidiyorsan vizeyi Bangladeş Ankara Büyükelçiliği'nden almalısın. Kapıda vize, Bangladeş temsilciliği olmayan bir ülkeden gelenlere, yatırımcılara, ihracatçılara ve resmi seminer katılımcılarına veriliyor."
+    },
+    {
+      "baslik": "Büyükelçilikle iletişime geç",
+      "metin": "Güncel form, ücret ve evrak listesini Büyükelçilikten iste; turistik ve ticari vizelerin belgeleri farklı."
+    },
+    {
+      "baslik": "Başvurunu teslim et",
+      "metin": "Formu, pasaportunu ve ek belgeleri teslim et, ücreti öde."
+    },
+    {
+      "baslik": "Girişte belgelerini hazır tut",
+      "metin": "Dönüş bileti, konaklama ve yeterli para gösterebilmen gerekebilir."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "Herkes için",
+      "liste": [
+        "Pasaport: en az 6 ay geçerli",
+        "Başvuru formu ve vesikalık fotoğraf",
+        "Dönüş bileti ve konaklama bilgisi"
+      ]
+    },
+    {
+      "grup": "Kapıda vize için",
+      "liste": [
+        "Nakit vize ücreti (USD, EUR ya da GBP)",
+        "En az 500 USD nakit ya da kredi kartı",
+        "Dönüş bileti; giriş ve çıkış aynı kapıdan yapılmalı",
+        "İş ya da yatırım amaçlıysan ilgili kurumdan (BOI, BEPZA, FBCCI vb.) belge"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "Bangladeş Ankara Büyükelçiliği",
+    "url": "https://voa.specialbranch.gov.bd/public/voa-info.html",
+    "merkezler": [
+      "Ankara"
+    ],
+    "not": "Kapıda vizeyi verip vermemek göç memurunun takdirinde; Türkiye'den gidiyorsan buna güvenmek yerine vizeyi önceden al."
+  },
+  "ucretler": [
+    {
+      "kalem": "Vize harcı",
+      "tutar": "Büyükelçilikten teyit et",
+      "not": ""
+    },
+    {
+      "kalem": "Kapıda vize",
+      "tutar": "Girişte nakit",
+      "not": "Tutar resmi sayfada belirtilmiyor"
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "Turistik",
+      "aciklama": "Büyükelçilikten önceden alınır."
+    },
+    {
+      "ad": "Ticari / yatırım",
+      "aciklama": "Yatırımcı ve ihracatçılar ilgili kurumların belgesiyle kapıda vize alabiliyor."
+    },
+    {
+      "ad": "Kapıda vize (VOA)",
+      "aciklama": "En fazla 30 gün, tek giriş; Dakka Hazrat Shahjalal Havalimanı başta olmak üzere giriş noktalarında, koşullara bağlı."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Nadiren",
+    "metin": "Kapıda vize en fazla 30 gün ve tek girişli. Çok girişli ya da uzun süreli vize için Büyükelçiliğe gerekçeli başvuru yapman gerekir; bu daha çok iş amaçlı başvurularda veriliyor."
+  },
+  "ipuclari": [
+    "Dışişleri, Dakka'da musluk suyunun içilmemesini ve dişlerin de şişe suyla fırçalanmasını öneriyor.",
+    "Şehirler arası yolculukta karayolu uzun ve riskli; mümkünse iç hat uçuşlarını kullan.",
+    "Kırsal bölgeye gideceksen sıtma önlemi al; hepatit A, tifo gibi aşılar için seyahat öncesi doktora danış."
+  ],
+  "sss": [
+    {
+      "soru": "Bangladeş Türk vatandaşlarına kapıda vize veriyor mu?",
+      "cevap": "Koşullu olarak. Türkiye, kapıda vize alabilecek ülkeler arasında sayılıyor ama bu yalnızca Bangladeş temsilciliği olmayan bir ülkeden geliyorsan ya da yatırım, iş gibi belirli amaçlarla geliyorsan geçerli."
+    },
+    {
+      "soru": "Bangladeş'te kaç gün kalabilirim?",
+      "cevap": "Kapıda vizeyle en fazla 30 gün. Büyükelçilikten alınan vizenin süresi vizede yazar."
+    },
+    {
+      "soru": "Bangladeş için aşı gerekli mi?",
+      "cevap": "Girişte aşı belgesi istenmiyor; ancak Dışişleri hepatit, tifo, kolera, kuduz gibi aşılar için doktora danışmayı öneriyor."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Bangladeş Polisi Özel Şube: kapıda vize bilgileri (resmi)",
+      "url": "https://voa.specialbranch.gov.bd/public/voa-info.html"
+    },
+    {
+      "ad": "T.C. Dışişleri: Bangladeş'e seyahat edecek Türk vatandaşlarının dikkatine",
+      "url": "https://www.mfa.gov.tr/banglades-seyahat-edecek-turk-vatandaslarinin-dikkatine.tr.mfa"
+    },
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

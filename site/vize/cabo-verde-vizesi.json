@@ -1,0 +1,76 @@
+{
+  "slug": "cabo-verde-vizesi",
+  "ulke": "Cabo Verde",
+  "ulke_en": "Cabo Verde",
+  "iso": "CV",
+  "bolge": "Afrika",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "kapida",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Cabo Verde Vizesi 2026: Kapıda Vize, EASE ve Ücretler",
+  "seo_aciklama": "Cabo Verde (Yeşil Burun) vizesi nasıl alınır? EASE ön kaydı, kapıda vize ücreti, havalimanı güvenlik vergisi ve 2026'da değişen kurallar tek sayfada.",
+  "ozet": "Cabo Verde'ye gitmek için vize gerekiyor ve Türk vatandaşları vizeyi girişte alabiliyor. Ancak yola çıkmadan önce EASE portalında ön kayıt yapman ve havalimanı güvenlik vergisini ödemen zorunlu. Ülke 2026'da kurallarını iki kez değiştirdi, bu yüzden uçmadan önce son durumu kontrol et.",
+  "hizli": {
+    "vize_tipi": "Kapıda vize + EASE ön kaydı",
+    "kalis": "Turistik vizede 90 güne kadar",
+    "islem_suresi": "Girişte",
+    "ucret": "4.898 CVE vize + 4.400 CVE havalimanı güvenlik vergisi",
+    "basvuru": "EASE ön kaydı (ease.gov.cv), vize girişte",
+    "en_erken_basvuru": "EASE kaydı tercihen girişten en az 5 gün önce"
+  },
+  "surec": [
+    { "baslik": "Son durumu kontrol et", "metin": "Cabo Verde Ocak 2026'da 96 ülke için kapıda vizeyi kaldırdı; 23 Ocak 2026'daki düzeltmeyle Türkiye bu listeden çıkarıldı. Güncel liste gov.cv sitesinde; Türkiye orada yoksa kapıda vize yolu açık demektir." },
+    { "baslik": "EASE'de ön kayıt yap", "metin": "ease.gov.cv üzerinden pasaport ve uçuş bilgilerinle kayıt ol. Vizeye tabi olsun olmasın tüm yolcular için zorunlu; tercihen girişten en az 5 gün önce yap." },
+    { "baslik": "Ücretleri EASE'de öde", "metin": "Havalimanı güvenlik vergisini (TSA) ve kapıda vize ücretini kayıt sırasında çevrim içi ödeyebilirsin. Ödeme belgesini yazdır ya da telefonda sakla." },
+    { "baslik": "Girişte vizeni al", "metin": "Havalimanında pasaport kontrolünde EASE kaydını, dönüş biletini ve konaklama bilgini göster; vize pasaportuna işlenir." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "Kalış süresinden sonra en az 6 ay geçerli pasaport",
+      "EASE ön kayıt ve ödeme belgesi",
+      "Dönüş ya da devam bileti",
+      "Otel rezervasyonu ya da davet mektubu",
+      "Kalış süresine yetecek para gösterebilmek (banka kartı, döküm)"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "EASE (Cabo Verde resmi ön kayıt sistemi)",
+    "url": "https://www.ease.gov.cv/",
+    "merkezler": ["Çevrim içi", "Varış havalimanı"],
+    "not": "Türkiye'de Cabo Verde temsilciliği yok. Konsolosluk vizesi gerekirse başvuru Avrupa'daki bir Cabo Verde büyükelçiliğine yapılıyor; Kasım 2026'dan beri çevrim içi vize başvurusu da yeniden mümkün."
+  },
+  "ucretler": [
+    { "kalem": "Vize ücreti", "tutar": "4.898 CVE", "not": "gov.cv'nin verdiği tutar; EASE'de yaklaşık karşılığı gösterilir" },
+    { "kalem": "Havalimanı güvenlik vergisi (TSA)", "tutar": "4.400 CVE", "not": "4 Kasım 2026'dan beri; önce 3.400 CVE idi. Vizeden muaf yolcular da öder" }
+  ],
+  "vize_turleri": [
+    { "ad": "Turistik", "aciklama": "90 güne kadar kalış. Kapıda ya da temsilcilikten alınabilir." },
+    { "ad": "Transit", "aciklama": "4 güne kadar geçiş için." },
+    { "ad": "Geçici çok girişli", "aciklama": "180 güne kadar geçerli; temsilcilik üzerinden başvurulur." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Mümkün",
+    "metin": "Resmi sitede 180 güne kadar geçerli geçici ve çok girişli vize türleri var. Bunlar kapıda değil, Cabo Verde temsilcilikleri ya da çevrim içi başvuru sistemi üzerinden alınıyor."
+  },
+  "ipuclari": [
+    "Uçak biletini almadan önce gov.cv'deki 'önceden vize gereken ülkeler' listesine bak; Türkiye 2026 başında önce listeye alındı, sonra çıkarıldı.",
+    "EASE kaydını havalimanına bırakma; kayıtsız yolcular uçağa alınmayabiliyor.",
+    "T.C. Dışişleri sayfası hâlâ kapıda vize ya da temsilcilikten vize seçeneğini gösteriyor; iki kaynak çelişirse Cabo Verde'nin resmi sitesini esas al."
+  ],
+  "sss": [
+    { "soru": "Cabo Verde'ye vize gerekiyor mu?", "cevap": "Evet. Türk vatandaşları vizeye tabi, ancak vize girişte alınabiliyor. Önce EASE ön kaydı zorunlu." },
+    { "soru": "Cabo Verde kapıda vize ücreti ne kadar?", "cevap": "Resmi sitede vize ücreti 4.898 CVE. Buna ek olarak 4.400 CVE havalimanı güvenlik vergisi ödeniyor." },
+    { "soru": "EASE nedir?", "cevap": "Cabo Verde'ye giden tüm yabancıların yola çıkmadan doldurduğu çevrim içi ön kayıt sistemi. Havalimanı güvenlik vergisi de burada ödeniyor." },
+    { "soru": "Türkiye'de Cabo Verde konsolosluğu var mı?", "cevap": "Hayır. Konsolosluk vizesi gerekirse Avrupa'daki bir Cabo Verde büyükelçiliğine başvurman gerekiyor." }
+  ],
+  "kaynaklar": [
+    { "ad": "EASE: Cabo Verde ön kayıt portalı (resmi)", "url": "https://www.ease.gov.cv/" },
+    { "ad": "gov.cv: Vize başvurusu (resmi)", "url": "https://www.gov.cv/en/pedir-visto" },
+    { "ad": "gov.cv: Önceden vize alması gereken ülkeler (resmi)", "url": "https://www.gov.cv/en/paises-com-visto-obrigatorio-para-cabo-verde" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" },
+    { "ad": "VisasNews: Cabo Verde'de çevrim içi vize ve TSA artışı (Kasım 2026)", "url": "https://visasnews.com/en/cape-verde-e-visa-in-the-works-for-91-countries-as-ease-airport-fee-rises-to-44/" },
+    { "ad": "Expresso das Ilhas: Çevrim içi vize başvurusu yeniden açıldı (4 Kasım 2026)", "url": "https://expressodasilhas.cv/pais/2026/11/04/cabo-verde-volta-a-permitir-pedidos-de-visto-online-para-cidadaos-sujeitos-a-controlo-previo/105382" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

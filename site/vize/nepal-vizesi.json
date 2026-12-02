@@ -1,0 +1,75 @@
+{
+  "slug": "nepal-vizesi",
+  "ulke": "Nepal",
+  "ulke_en": "Nepal",
+  "iso": "NP",
+  "bolge": "Asya",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "kapida",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Nepal Vizesi 2026: Kapıda Vize, E-Vize ve Ücretler",
+  "seo_aciklama": "Nepal vizesi nasıl alınır? Kapıda turist vizesi 15 gün 30 USD, 30 gün 50 USD, 90 gün 125 USD; çevrim içi ön form, yeni e-vize sistemi ve vize uzatma kuralları.",
+  "ozet": "Nepal'e vizeyle giriliyor ama vizeni Katmandu havalimanında ya da diğer giriş noktalarında kapıda alabilirsin. Süre seçimine göre 30, 50 ya da 125 USD ödüyorsun; vize çok girişli. Ağustos 2026'dan beri aynı ücretlerle çevrim içi e-vize de alınabiliyor.",
+  "hizli": {
+    "vize_tipi": "Turist vizesi (çok girişli), kapıda ya da çevrim içi",
+    "kalis": "15, 30 ya da 90 gün",
+    "islem_suresi": "Kapıda aynı gün",
+    "ucret": "15 gün 30 USD, 30 gün 50 USD, 90 gün 125 USD",
+    "basvuru": "Varışta (Katmandu, Pokhara, Lumbini havalimanları ve kara kapıları) ya da çevrim içi",
+    "en_erken_basvuru": "Kapıda ön formu varıştan kısa süre önce doldur"
+  },
+  "surec": [
+    { "baslik": "Kalış süreni belirle", "metin": "15, 30 ya da 90 günlük turist vizesinden birini seç; vize süre boyunca çok girişli." },
+    { "baslik": "Çevrim içi formu doldur", "metin": "Nepal Göç Dairesi'nin çevrim içi sisteminde formu doldurup çıktısını al; havalimanında kuyruğu kısaltır. Ağustos 2026'dan beri aynı sistem üzerinden e-vize de alınabiliyor." },
+    { "baslik": "Varışta ücreti öde", "metin": "Havalimanında vize ücretini ABD doları ya da diğer konvertibl dövizle veya uluslararası kartla öde." },
+    { "baslik": "Pasaport kontrolünden geç", "metin": "Görevli vizeni pasaportuna işler. Trekking yapacaksan TIMS kartı ve bölge izinlerini ayrıca almalısın." },
+    { "baslik": "Gerekirse vizeni uzat", "metin": "Uzatma Katmandu ya da Pokhara'daki Göç Dairesi'nde yapılır: en az 15 gün için 45 USD, sonraki her gün 3 USD." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "Pasaport: en az 6 ay geçerli",
+      "Açık fonlu vesikalık fotoğraf",
+      "Çevrim içi formun çıktısı ya da varışta doldurulan form",
+      "Vize ücreti (USD nakit ya da kart)"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Nepal Göç Dairesi",
+    "url": "https://ntb.gov.np/plan-your-trip/before-you-come/tourist-visa",
+    "merkezler": ["Katmandu Tribhuvan Havalimanı", "Pokhara", "Lumbini (Gautam Buddha)", "Kara sınır kapıları"],
+    "not": "Randevu gerekmez. İstersen yola çıkmadan bir Nepal temsilciliğinden de vize alabilirsin; bu vize 6 ay içinde kullanılmalı."
+  },
+  "ucretler": [
+    { "kalem": "Turist vizesi 15 gün", "tutar": "30 USD", "not": "Çok girişli" },
+    { "kalem": "Turist vizesi 30 gün", "tutar": "50 USD", "not": "Çok girişli" },
+    { "kalem": "Turist vizesi 90 gün", "tutar": "125 USD", "not": "Çok girişli" },
+    { "kalem": "Vize uzatma", "tutar": "En az 15 gün için 45 USD, sonra günlük 3 USD", "not": "Gecikmede günlük 5 USD ceza" }
+  ],
+  "vize_turleri": [
+    { "ad": "Kapıda turist vizesi", "aciklama": "Havalimanı ve kara kapılarında verilen 15, 30 ya da 90 günlük çok girişli vize." },
+    { "ad": "E-vize", "aciklama": "Ağustos 2026'da devreye alınan çevrim içi vize; ücretler kapıda vizeyle aynı." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Nadiren",
+    "metin": "Turist vizesi en fazla 90 gün için veriliyor ve Göç Dairesi'nde uzatılabiliyor; uzatmanın üst sınırını başvururken sor. 1 yıllık turist vizesi yok."
+  },
+  "ipuclari": [
+    "Havalimanında kuyruk uzun olabilir; çevrim içi formu önceden doldurmak ve ücreti hazır tutmak zaman kazandırır.",
+    "Trekking rotaların için TIMS kartı ve ulusal park ya da koruma alanı izinleri vize ücretine dahil değil.",
+    "Butan ve Tibet turları için Nepal vizesini çok girişli olduğundan çıkış-dönüşte kullanabilirsin.",
+    "Uzatma için son güne kalma; gecikme cezası günlük işler."
+  ],
+  "sss": [
+    { "soru": "Nepal vizesi kapıda alınır mı?", "cevap": "Evet. Dışişleri'ne göre umuma mahsus pasaport sahipleri vizelerini sınır kapılarında alabiliyor." },
+    { "soru": "Nepal vize ücreti ne kadar?", "cevap": "15 gün 30 USD, 30 gün 50 USD, 90 gün 125 USD." },
+    { "soru": "Nepal vizesi uzatılır mı?", "cevap": "Evet, Katmandu ya da Pokhara'daki Göç Dairesi'nde. En az 15 günlük uzatma 45 USD, sonraki her gün 3 USD." },
+    { "soru": "Nepal'e e-vize ile gidilebilir mi?", "cevap": "Ağustos 2026'da e-vize sistemi tamamen devreye alındı; kapıda vize de devam ediyor." }
+  ],
+  "kaynaklar": [
+    { "ad": "Nepal Turizm Kurulu: turist vizesi (resmi)", "url": "https://ntb.gov.np/plan-your-trip/before-you-come/tourist-visa" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" },
+    { "ad": "Passport Index: Nepal e-vize sistemi 17 Ağustos 2026", "url": "https://discover.passportindex.org/policy-and-regulations/nepal-prepares-to-fully-launch-its-e-visa-system-on-august-17-2026/" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

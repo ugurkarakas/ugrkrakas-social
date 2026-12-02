@@ -1,0 +1,72 @@
+{
+  "slug": "komorlar-vizesi",
+  "ulke": "Komorlar",
+  "ulke_en": "Comoros",
+  "iso": "KM",
+  "bolge": "Afrika",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "kapida",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Komorlar Vizesi 2026: Kapıda Vize, Ücret ve Gerekli Belgeler",
+  "seo_aciklama": "Komorlar'a Türk vatandaşları kapıda vize alabiliyor. Moroni havalimanında yaklaşık 30 € ücret, 45 güne kadar kalış, dönüş bileti ve konaklama şartları.",
+  "ozet": "Komorlar Birliği Türk vatandaşlarından vize istiyor, ama vizeyi Moroni'deki Prince Said Ibrahim Havalimanı'nda kapıda alabiliyorsun. Ücret yaklaşık 30 € ve nakit ödeniyor; dönüş bileti, konaklama adresi ve yeterli para göstermen bekleniyor.",
+  "hizli": {
+    "vize_tipi": "Kapıda vize (tek giriş)",
+    "kalis": "45 güne kadar",
+    "islem_suresi": "Varışta",
+    "ucret": "Yaklaşık 30 €",
+    "basvuru": "Sınır kapısı (Moroni havalimanı)",
+    "en_erken_basvuru": "Önceden başvuru gerekmez"
+  },
+  "surec": [
+    { "baslik": "Belgeleri hazırla", "metin": "Pasaport, dönüş bileti ve otel ya da ev sahibi adresini yanında taşı; havayolu biniş sırasında dönüş biletini sorabilir." },
+    { "baslik": "Nakit ayır", "metin": "Vize ücretini euro ya da yıpranmamış dolar olarak nakit hazırla; kartla ödeme her zaman mümkün olmayabiliyor." },
+    { "baslik": "Varışta vizeni al", "metin": "Moroni'de pasaport kontrolünden önce vize gişesine git, formu doldur, ücreti öde." },
+    { "baslik": "Adalar arası geçişlerde pasaportunu yanında taşı", "metin": "Grande Comore, Mohéli ve Anjouan arasında geçerken kimlik kontrolü yapılabiliyor. Mayotte Fransa'ya bağlı; oraya geçmek için Schengen değil, Fransa'nın ayrı vizesi gerekiyor." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "Girişten itibaren en az 6 ay geçerli pasaport",
+      "Dönüş ya da devam bileti",
+      "Kalacağın yerin adresi (otel rezervasyonu)",
+      "Yeterli para (Fransa Dışişleri günlük 30 € civarı öneriyor)",
+      "Vize ücreti için nakit"
+    ] },
+    { "grup": "Sağlık", "liste": [
+      "Sarıhumma riski olan bir ülkeden geliyorsan sarıhumma aşı sertifikası"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Komorlar sınır polisi (kapıda vize)",
+    "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+    "merkezler": ["Moroni, Prince Said Ibrahim Havalimanı"],
+    "not": "Randevu ya da önceden başvuru gerekmez."
+  },
+  "ucretler": [
+    { "kalem": "Kapıda vize", "tutar": "Yaklaşık 30 €", "not": "Nakit; kaynaklara göre süreye bağlı olarak 60 €'ya kadar çıkabiliyor" }
+  ],
+  "vize_turleri": [
+    { "ad": "Turistik / ziyaret (kapıda)", "aciklama": "45 güne kadar tek girişli." },
+    { "ad": "İş", "aciklama": "Kapıda alınabiliyor; işveren yazısı ya da Komorlar'dan davet yanında olsun." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Hayır",
+    "metin": "Kapıda verilen vize kısa süreli ve tek girişli. Daha uzun kalış için ülkede göç idaresinden uzatma istemen gerekiyor."
+  },
+  "ipuclari": [
+    "Komorlar'a uçuşlar genellikle İstanbul'dan doğrudan değil, Doğu Afrika ya da Körfez aktarmalı; aktarma ülkesinin transit kuralını kontrol et.",
+    "Ada içinde ATM sayısı az; nakit euro taşı.",
+    "Ramazan döneminde gündüz saatlerinde birçok restoran kapalı olur."
+  ],
+  "sss": [
+    { "soru": "Komorlar Türklerden vize istiyor mu?", "cevap": "Evet, ama vizeyi havalimanında kapıda alabiliyorsun; önceden başvuru gerekmiyor." },
+    { "soru": "Komorlar vize ücreti ne kadar?", "cevap": "Yaklaşık 30 €, nakit ödeniyor. Tutar zaman zaman değişebiliyor; yanında biraz fazla nakit bulundur." },
+    { "soru": "Komorlar vizesiyle Mayotte'a gidebilir miyim?", "cevap": "Hayır. Mayotte Fransa'ya bağlı bir bölge ve ayrı Fransız vizesi gerekiyor; Schengen vizesi de Mayotte için geçerli değil." }
+  ],
+  "kaynaklar": [
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" },
+    { "ad": "Fransa Dışişleri: Komorlar giriş ve kalış", "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/comores/conseils-aux-voyageurs-entree-sejour" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

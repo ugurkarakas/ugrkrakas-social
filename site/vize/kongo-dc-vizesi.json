@@ -1,0 +1,80 @@
+{
+  "slug": "kongo-dc-vizesi",
+  "ulke": "Kongo Demokratik Cumhuriyeti",
+  "ulke_en": "Democratic Republic of the Congo",
+  "iso": "CD",
+  "bolge": "Afrika",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Kongo DC Vizesi 2026: Büyükelçilik ve Visa Volant Seçeneği",
+  "seo_aciklama": "Kongo Demokratik Cumhuriyeti vizesi nasıl alınır? Ankara büyükelçiliği, evisa.gouv.cd üzerinden 7 günlük 'visa volant', ücretler ve sarıhumma aşı şartı.",
+  "ozet": "Kongo Demokratik Cumhuriyeti (Kinşasa) Türk vatandaşlarından vize istiyor ve kapıda vize yok. Ana yol, Kongo DC'nin Türkiye'deki büyükelçiliğinden önceden vize almak. Alternatif olarak Göç Genel Müdürlüğü'nün (DGM) evisa.gouv.cd portalından 'visa volant' ön onayı alınıp girişte 7 günlük havalimanı vizesi alınabiliyor, ama bu yol pahalı.",
+  "hizli": {
+    "vize_tipi": "Konsolosluk vizesi; alternatif olarak visa volant + 7 günlük havalimanı vizesi (VAP)",
+    "kalis": "Konsolosluk vizesinde yazan süre; VAP ile 7 gün",
+    "islem_suresi": "Büyükelçiliğe göre değişir; visa volant 72 saat",
+    "ucret": "Büyükelçilikten öğren; visa volant yaklaşık 300 USD + girişte 90 USD",
+    "basvuru": "Kongo DC Ankara Büyükelçiliği ya da evisa.gouv.cd",
+    "en_erken_basvuru": "Seyahatten en az 3-4 hafta önce"
+  },
+  "surec": [
+    { "baslik": "Yolunu seç", "metin": "Turistik ya da birkaç haftalık iş seyahati için büyükelçilik vizesi daha uygun. Çok kısa (en fazla 7 gün) ve acil bir iş ziyaretiyse visa volant seçeneğine bak." },
+    { "baslik": "Büyükelçilikle iletişime geç", "metin": "Kongo DC'nin Ankara Büyükelçiliği'nden güncel formu, ücreti ve başvuru günlerini öğren. Kongo Cumhuriyeti (Brazzaville) ile karıştırma." },
+    { "baslik": "Belgeleri hazırla ve teslim et", "metin": "Form, fotoğraf, davet mektubu ya da otel rezervasyonu, uçak rezervasyonu ve sarıhumma aşı kartıyla başvur." },
+    { "baslik": "Visa volant seçtiysen", "metin": "evisa.gouv.cd üzerinden başvur; onay 72 saat içinde geliyor ve 3 ay içinde kullanılmalı. Kinşasa'ya inince 90 USD ödeyip 7 günlük tek girişli havalimanı vizesini (VAP) alırsın; daha uzun kalacaksan DGM'de süreyi uzatman gerekir." },
+    { "baslik": "Girişte aşı kartını göster", "metin": "Sarıhumma aşı sertifikası girişte zorunlu." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "En az 6 ay geçerli pasaport",
+      "Başvuru formu ve vesikalık fotoğraf",
+      "Davet mektubu (Kongo DC'de noter ya da DGM onaylı istenebilir) ya da otel rezervasyonu",
+      "Gidiş-dönüş uçak rezervasyonu",
+      "Uluslararası sarıhumma aşı sertifikası"
+    ] },
+    { "grup": "Visa volant için", "liste": [
+      "Pasaport fotokopisi",
+      "DGM'ye hitaben yazılmış talep yazısı",
+      "Davet eden kişinin ya da şirketin kimlik/pasaport fotokopisi"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Kongo DC Ankara Büyükelçiliği / DGM e-vize portalı",
+    "url": "https://evisa.gouv.cd/",
+    "merkezler": ["Ankara", "Çevrim içi (visa volant)"],
+    "not": "Büyükelçilik için çevrim içi randevu sistemi bulunamadı; önceden telefonla teyit et. Visa volant ücretinin 50 USD'lik idari kısmı ret halinde iade edilmiyor."
+  },
+  "ucretler": [
+    { "kalem": "Konsolosluk vizesi", "tutar": "Büyükelçilikten öğren", "not": "Resmi tarife bulunamadı" },
+    { "kalem": "Visa volant (e-vize ön onayı)", "tutar": "Yaklaşık 300 USD", "not": "50 USD idari ücret (iade edilmez) + 250 USD vize bedeli; DGM SSS'sine dayanan kaynaklara göre" },
+    { "kalem": "Havalimanı vizesi (VAP), girişte", "tutar": "Yaklaşık 90 USD", "not": "7 gün, tek giriş" }
+  ],
+  "vize_turleri": [
+    { "ad": "Konsolosluk vizesi (turistik / iş)", "aciklama": "Büyükelçilikten önceden alınan standart vize." },
+    { "ad": "Visa volant + VAP", "aciklama": "Çevrim içi ön onaylı, girişte verilen 7 günlük tek girişli vize; uzatma DGM'de yapılır." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Nadiren",
+    "metin": "Çok girişli ve uzun süreli vizeler genellikle iş ya da görev amaçlı, gerekçeli başvurularda veriliyor. Turistler için kısa süreli tek girişli vize standart."
+  },
+  "ipuclari": [
+    "Ülkenin doğusunda (Kuzey Kivu, Güney Kivu, Ituri) silahlı çatışmalar sürüyor; bu bölgelere gitmeden önce Dışişleri ve Kinşasa Büyükelçiliği'nin güncel duyurularını kontrol et.",
+    "Sarıhumma aşı kartı olmadan girişte sorun yaşarsın; aşıyı en az 10 gün önce yaptır.",
+    "Kongo DC 2023'ten beri kapsamlı bir e-vize sistemi kurmaya çalışıyor; Ekim 2026 itibarıyla sistem henüz tam devrede değil, yeni duyurular için DGM'yi takip et."
+  ],
+  "sss": [
+    { "soru": "Kongo DC vizesi kapıda alınır mı?", "cevap": "Hayır. Ya büyükelçilikten önceden vize almalı ya da evisa.gouv.cd üzerinden visa volant ön onayı alıp girişte 7 günlük havalimanı vizesine başvurmalısın." },
+    { "soru": "Visa volant nedir?", "cevap": "Kongo DC Göç Genel Müdürlüğü'nün çevrim içi verdiği ön izin. Onayla Kinşasa'ya inince 7 günlük tek girişli havalimanı vizesi (VAP) alırsın. Toplam maliyet yaklaşık 390 USD." },
+    { "soru": "Kongo DC'ye sarıhumma aşısı zorunlu mu?", "cevap": "Evet, Dışişleri'ne göre girişte sarıhumma aşı sertifikası zorunlu." }
+  ],
+  "kaynaklar": [
+    { "ad": "Kongo DC Göç Genel Müdürlüğü e-vize portalı (resmi)", "url": "https://evisa.gouv.cd/" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Kongo DC'ye seyahat edecek Türk vatandaşlarının dikkatine", "url": "https://www.mfa.gov.tr/kongo-demokratik-seyahat-edecek-turk-vatandaslarinin-dikkatine.tr.mfa" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" },
+    { "ad": "Visa Atlas: Kongo DC visa volant (DGM SSS'sine dayanarak)", "url": "https://visaatlas.org/visas/democratic-republic-of-the-congo/ordinary-flying-visa-evisa" },
+    { "ad": "VisasNews: Kongo DC e-vize sistemi hâlâ hazırlık aşamasında (Ekim 2026)", "url": "https://visasnews.com/en/dr-congo-e-visa-system-still-in-development/" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

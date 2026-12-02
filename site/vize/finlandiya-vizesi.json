@@ -1,0 +1,178 @@
+{
+  "slug": "finlandiya-vizesi",
+  "ulke": "Finlandiya",
+  "ulke_en": "Finland",
+  "iso": "FI",
+  "bolge": "Avrupa",
+  "grup": "Schengen",
+  "populer": false,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Finlandiya Vizesi 2026: Evraklar, Randevu, Ücret, Süreç",
+  "seo_aciklama": "Finlandiya Schengen vizesi nasıl alınır? VFS Global Ankara, İstanbul ve Antalya merkezleri, 90 € harç, 20 € hizmet bedeli, işlem süresi ve kaskad kuralı.",
+  "ozet": "Finlandiya'ya gitmek için Schengen vizesi (C tipi) gerekiyor. Başvuru VFS Global'in Ankara, İstanbul ve Antalya merkezlerinden yapılıyor; kararı Finlandiya'nın Ankara Büyükelçiliği veriyor. İşlem genellikle 15 gün sürüyor.",
+  "hizli": {
+    "vize_tipi": "Schengen C tipi (kısa süreli)",
+    "kalis": "180 günde en fazla 90 gün",
+    "islem_suresi": "Genellikle 15 gün, istisnai durumda 45 güne kadar",
+    "ucret": "90 € harç + 20 € VFS hizmet bedeli",
+    "basvuru": "VFS Global (Ankara, İstanbul, Antalya)",
+    "en_erken_basvuru": "Seyahatten 6 ay önce, en geç 15 gün önce"
+  },
+  "surec": [
+    {
+      "baslik": "Ana varış noktasını kontrol et",
+      "metin": "Schengen'de en uzun Finlandiya'da kalacaksan (ya da süreler eşitse ilk giriş Finlandiya'dan ise) başvuruyu Finlandiya'ya yaparsın."
+    },
+    {
+      "baslik": "Formu doldur ve randevu al",
+      "metin": "VFS Global sitesinden randevu al; başvuru formunu da aynı sitede elektronik olarak doldurabilirsin. Büyükelçilik e-posta ya da faksla gelen formları işleme almıyor."
+    },
+    {
+      "baslik": "Evrakları hazırla",
+      "metin": "Aşağıdaki listeye göre dosyanı hazırla; banka ve SGK dökümlerinin güncel olmasına dikkat et."
+    },
+    {
+      "baslik": "VFS'de başvurunu teslim et",
+      "metin": "Randevu günü evrakını ver, parmak izi ve fotoğrafın alınsın, harcı kartla ya da nakit öde. Ödeme belgesinde pasaport numaran yazmalı."
+    },
+    {
+      "baslik": "Pasaportunu teslim al",
+      "metin": "Kararı Ankara Büyükelçiliği verir; süreç boyunca ara bilgi verilmez. Pasaportunu başvurduğun merkezden alabilir ya da kurye seçebilirsin."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "Herkes için",
+      "liste": [
+        "Pasaport: son 10 yıl içinde verilmiş, dönüşten sonra en az 3 ay geçerli, en az 2 boş sayfa",
+        "Eski pasaportlar ve önceki vizelerin fotokopileri",
+        "Başvuru formunun imzalı çıktısı",
+        "1 adet biyometrik fotoğraf (35x45 mm, beyaz fon, son 6 ay)",
+        "En az 30.000 € teminatlı, tüm Schengen'i ve seyahat süresini kapsayan seyahat sağlık sigortası",
+        "Gidiş-dönüş uçak rezervasyonu ve otel rezervasyonu (ya da davet mektubu)",
+        "Son 3 aya ait kaşeli/onaylı banka hesap dökümü",
+        "Tam vukuatlı nüfus kayıt örneği (e-Devlet'ten)"
+      ]
+    },
+    {
+      "grup": "Çalışan, işveren ve emekliler",
+      "liste": [
+        "Çalışanlar: işveren yazısı (görev, maaş, izin tarihleri), SGK hizmet dökümü, son 3 aylık maaş bordrosu",
+        "İşverenler: vergi levhası, faaliyet belgesi, ticaret sicil gazetesi, imza sirküleri",
+        "Emekliler: emekli maaş dökümü (son 3 ay)"
+      ]
+    },
+    {
+      "grup": "Öğrenciler ve 18 yaş altı",
+      "liste": [
+        "Öğrenci belgesi (e-Devlet barkodlu)",
+        "18 yaş altı: anne-babadan noter onaylı muvafakatname ve kimlik fotokopileri",
+        "Masrafları ailen karşılıyorsa sponsor dilekçesi ve sponsorun gelir belgeleri"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "VFS Global",
+    "url": "https://visa.vfsglobal.com/one-pager/Finland/turkey/English/",
+    "merkezler": [
+      "Ankara",
+      "İstanbul",
+      "Antalya"
+    ],
+    "not": "Büyükelçilik randevuyla gelmeni istiyor; merkezin randevusuz başvuru da kabul ettiği belirtiliyor ama yoğun dönemde randevu almak daha güvenli."
+  },
+  "ucretler": [
+    {
+      "kalem": "Vize harcı (12 yaş ve üstü)",
+      "tutar": "90 €",
+      "not": "Ret durumunda iade edilmez"
+    },
+    {
+      "kalem": "Vize harcı (6-11 yaş)",
+      "tutar": "45 €",
+      "not": ""
+    },
+    {
+      "kalem": "Vize harcı (0-5 yaş)",
+      "tutar": "Ücretsiz",
+      "not": ""
+    },
+    {
+      "kalem": "VFS hizmet bedeli",
+      "tutar": "20 €",
+      "not": "Vergi dahil; TL ile ödenirse güncel kur uygulanır"
+    },
+    {
+      "kalem": "İsteğe bağlı: pasaportun adrese gönderilmesi",
+      "tutar": "Ayrıca ücretli",
+      "not": "Zorunlu değil"
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "Turistik",
+      "aciklama": "Finlandiya ana varış noktan olan gezi amaçlı kısa süreli Schengen vizesi."
+    },
+    {
+      "ad": "Aile / arkadaş ziyareti",
+      "aciklama": "Finlandiya'da yaşayan bir yakının davetiyle; davet mektubu ve davet edenin kimlik/oturum belgesi istenir."
+    },
+    {
+      "ad": "Ticari",
+      "aciklama": "Fuar, toplantı, iş görüşmesi; davet eden şirketin yazısı ve şirket evrakı gerekir."
+    },
+    {
+      "ad": "Uzun süreli (D tipi)",
+      "aciklama": "Öğrenim, çalışma, aile birleşimi gibi 90 günü aşan kalışlar için ayrı süreç ve evrak listesi var."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Evet",
+    "metin": "Evet. AB'nin Temmuz 2025'te Türk vatandaşları için kabul ettiği kaskad kuralı Finlandiya başvurularında da geçerli: son 3 yıl içinde iki Schengen vizesi alıp kurallara uygun kullandıysan 1 yıl geçerli çok girişli vize verilebiliyor; bunu da düzgün kullanırsan sırasıyla 3 ve 5 yıllık çok girişli vizeye geçilebiliyor (pasaportunun süresi yetiyorsa). Her durumda 180 günde 90 gün kuralı geçerli ve son karar temsilciliğindir."
+  },
+  "ipuclari": [
+    "Formdaki tarihlerle uçak ve otel rezervasyonları birebir aynı olsun; tutarsızlık en sık ret sebeplerinden.",
+    "Laponya ve kuzey ışıkları için Aralık-Mart dönemi yoğun; randevuyu erken planla.",
+    "Büyükelçilik başvuru süresince durum bilgisi vermiyor; 15 günden önce sorgulamak süreci hızlandırmaz.",
+    "Önceki Schengen vizelerini gittiğin ülkede ve süresinde kullan: kaskad kuralıyla 1, 3 ve 5 yıllık vizenin şartı budur.",
+    "Schengen'e girişte artık Giriş/Çıkış Sistemi (EES) ile parmak izi ve yüz fotoğrafın alınıyor; ilk girişte sırada biraz daha uzun bekleyebilirsin."
+  ],
+  "sss": [
+    {
+      "soru": "Finlandiya vizesi kaç günde çıkar?",
+      "cevap": "Normalde 15 güne kadar sürer; istisnai durumlarda 30 ya da 45 güne uzayabilir. Başvurular geliş sırasına göre işlenir."
+    },
+    {
+      "soru": "Finlandiya vize ücreti ne kadar?",
+      "cevap": "12 yaş ve üstü için harç 90 €, 6-11 yaş için 45 €, 6 yaş altı ücretsiz. Üstüne 20 € VFS hizmet bedeli eklenir."
+    },
+    {
+      "soru": "Finlandiya vizesiyle diğer Schengen ülkelerine gidebilir miyim?",
+      "cevap": "Evet. Finlandiya için verilen Schengen vizesiyle geçerlilik süresi içinde tüm Schengen ülkelerine gidebilirsin; ancak ana varış noktan Finlandiya olmalı."
+    },
+    {
+      "soru": "Finlandiya vizesine İzmir'den başvurabilir miyim?",
+      "cevap": "Büyükelçiliğin güncel sayfasında başvuru merkezleri Ankara, İstanbul ve Antalya olarak geçiyor. Başvurmadan önce VFS sitesinden güncel merkez listesine bak."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Finlandiya Ankara Büyükelçiliği: vizeye nasıl başvurulur",
+      "url": "https://finlandabroad.fi/web/tur/how-to-apply-for-a-visa-"
+    },
+    {
+      "ad": "VFS Global Finlandiya Türkiye",
+      "url": "https://visa.vfsglobal.com/one-pager/Finland/turkey/English/"
+    },
+    {
+      "ad": "AB Türkiye Delegasyonu: Türk vatandaşları için daha elverişli Schengen vize kuralları",
+      "url": "https://www.eeas.europa.eu/delegations/t%C3%BCrkiye/schengen-vizesine-ba%C5%9Fvuran-t%C3%BCrk-vatanda%C5%9Flar%C4%B1-i%C3%A7in-daha-elveri%C5%9Fli-vize-kurallar%C4%B1_tr"
+    },
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

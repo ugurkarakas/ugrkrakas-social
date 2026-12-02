@@ -1,0 +1,110 @@
+{
+  "slug": "tayvan-vizesi",
+  "ulke": "Tayvan",
+  "ulke_en": "Taiwan",
+  "iso": "TW",
+  "bolge": "Asya",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "e-vize",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Tayvan Vizesi 2026: Ücretsiz E-Vize, 30 Gün Kalış",
+  "seo_aciklama": "Tayvan vizesi nasıl alınır? Türk vatandaşlarına ücretsiz e-vize, 30 gün kalış, tek giriş, 3 ay geçerlilik; kapıda vize 15 Ocak 2026'da sona erdi.",
+  "ozet": "Tayvan'a umuma mahsus pasaportla vizeyle giriliyor; turizm, iş ve aile ziyareti için çevrim içi e-vize alabiliyorsun. Dışişleri'ne göre e-vize Türk vatandaşlarına ücretsiz ve 30 güne kadar kalış sağlıyor. Daha önce verilen kapıda vize 15 Ocak 2026'da sona erdi.",
+  "hizli": {
+    "vize_tipi": "E-vize (tek giriş)",
+    "kalis": "Ziyaret başına en fazla 30 gün, uzatılamaz",
+    "islem_suresi": "Resmi süre belirtilmiyor; birkaç iş günü öngör",
+    "ucret": "Ücretsiz",
+    "basvuru": "Çevrim içi, Tayvan Konsolosluk İşleri Bürosu (BOCA) e-vize sistemi",
+    "en_erken_basvuru": "E-vize verildikten sonra 3 ay geçerli"
+  },
+  "surec": [
+    {
+      "baslik": "Amacını kontrol et",
+      "metin": "E-vize turizm, iş, yakın ziyareti, uluslararası konferans ve spor etkinlikleri için. Eğitim ya da çalışma için Tayvan temsilciliğinden ayrı vize gerekir."
+    },
+    {
+      "baslik": "Çevrim içi başvuru yap",
+      "metin": "BOCA e-vize sisteminde formu doldur; pasaportun başvuru tarihinden itibaren en az 6 ay geçerli olmalı."
+    },
+    {
+      "baslik": "Ek belge isteğini takip et",
+      "metin": "Tayvan temsilciliği e-postayla ek belge isteyebilir; süresinde göndermezsen başvuru reddedilebilir."
+    },
+    {
+      "baslik": "E-vizeyi yazdır",
+      "metin": "Onaylanan e-vizenin kağıt çıktısını girişte göstermen gerekiyor."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "Herkes için",
+      "liste": [
+        "Pasaport: başvuru tarihinden itibaren en az 6 ay geçerli",
+        "E-vizenin kağıt çıktısı",
+        "Dönüş bileti ve konaklama bilgisi",
+        "İstenirse temsilciliğin e-postayla talep ettiği ek belgeler"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "Tayvan Konsolosluk İşleri Bürosu (BOCA)",
+    "url": "https://visawebapp.boca.gov.tw/BOCA_EVISA/MRV04FORM.do",
+    "merkezler": [
+      "Çevrim içi"
+    ],
+    "not": "Randevu gerekmez. Ödeme gerektiren durumlarda yalnızca kredi kartı kabul ediliyor. E-vize sahibine de giriş reddedilebilir."
+  },
+  "ucretler": [
+    {
+      "kalem": "E-vize",
+      "tutar": "Ücretsiz",
+      "not": "Dışişleri'ne göre umuma mahsus ve hususi pasaport hamillerine"
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "E-vize",
+      "aciklama": "30 gün, tek giriş, 3 ay geçerli; uzatılamaz ve başka vize türüne çevrilemez."
+    },
+    {
+      "ad": "Temsilcilik vizesi",
+      "aciklama": "Eğitim, çalışma ve uzun kalışlar için Tayvan'ın Türkiye'deki temsilciliğine başvurulur."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Hayır",
+    "metin": "E-vize tek girişli ve ziyaret başına 30 gün kalışlı. Çok girişli ya da uzun süreli vize için temsilciliğe ayrı başvuru gerekir; bu genelde iş, eğitim gibi amaçlarda veriliyor."
+  },
+  "ipuclari": [
+    "Kapıda vize artık yok; havalimanına e-vize olmadan gitme.",
+    "E-vizenin çıktısını al; ekran görüntüsü yeterli sayılmayabilir.",
+    "30 günü aşacaksan e-vize uzatılamadığı için baştan temsilcilik vizesi düşün."
+  ],
+  "sss": [
+    {
+      "soru": "Tayvan Türklerden vize istiyor mu?",
+      "cevap": "Evet, ama e-vize çevrim içi ve Türk vatandaşları için ücretsiz."
+    },
+    {
+      "soru": "Tayvan kapıda vize veriyor mu?",
+      "cevap": "Hayır. Türk vatandaşlarına verilen kapıda vize 15 Ocak 2026'da sona erdi."
+    },
+    {
+      "soru": "Tayvan e-vizesiyle kaç gün kalabilirim?",
+      "cevap": "Ziyaret başına en fazla 30 gün; süre uzatılamaz."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Tayvan BOCA: e-vize genel bilgiler (resmi)",
+      "url": "https://visawebapp.boca.gov.tw/BOCA_EVISA/MRV04FORM.do"
+    },
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

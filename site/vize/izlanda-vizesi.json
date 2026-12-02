@@ -1,0 +1,183 @@
+{
+  "slug": "izlanda-vizesi",
+  "ulke": "İzlanda",
+  "ulke_en": "Iceland",
+  "iso": "IS",
+  "bolge": "Avrupa",
+  "grup": "Schengen",
+  "populer": false,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "İzlanda Vizesi 2026: Danimarka Üzerinden Başvuru Rehberi",
+  "seo_aciklama": "İzlanda'nın Türkiye'de temsilciliği yok; Schengen vizesine Danimarka Büyükelçiliği ve VFS Global üzerinden başvurulur. Evraklar, 90 € harç, randevu ve süre.",
+  "ozet": "İzlanda'nın Türkiye'de vize veren temsilciliği yok; İzlanda Schengen vizelerini Danimarka'nın Ankara Büyükelçiliği işliyor. Formu ve harcı Danimarka'nın çevrim içi sisteminde tamamlayıp VFS Global'in Danimarka merkezlerinden birinde parmak izi veriyorsun.",
+  "hizli": {
+    "vize_tipi": "Schengen C tipi (kısa süreli)",
+    "kalis": "180 günde en fazla 90 gün",
+    "islem_suresi": "Genellikle 15 gün, gerekirse 30 hatta 60 güne kadar",
+    "ucret": "90 € harç + VFS hizmet bedeli",
+    "basvuru": "Danimarka adına VFS Global (Ankara, İstanbul, İzmir, Antalya)",
+    "en_erken_basvuru": "Seyahatten 6 ay önce, en geç 15 gün önce"
+  },
+  "surec": [
+    {
+      "baslik": "Ana varış noktasını kontrol et",
+      "metin": "Schengen'de en uzun İzlanda'da kalacaksan başvuruyu İzlanda'ya yaparsın; bu başvuru Türkiye'de Danimarka üzerinden yürür."
+    },
+    {
+      "baslik": "Formu doldur ve harcı öde",
+      "metin": "Danimarka Dışişleri'nin applyvisa.um.dk sistemine girip İzlanda için formu doldur ve harcı orada öde. Form ve ödeme zorunlu."
+    },
+    {
+      "baslik": "VFS randevusu al",
+      "metin": "Ödemeden sonra VFS Global'in Danimarka randevu sayfasından tarih al. Danimarka merkezleri İzlanda başvurularını da kabul ediyor."
+    },
+    {
+      "baslik": "Evrakları teslim et",
+      "metin": "İzlanda turistik, aile ziyareti ya da ticari kontrol listesine göre dosyanı hazırla; randevu günü evrakını ver, parmak izi ve fotoğrafın alınsın. Merkeze yalnızca başvuru sahibi girebiliyor."
+    },
+    {
+      "baslik": "Kararı bekle",
+      "metin": "Kararı Danimarka'nın Ankara Büyükelçiliği verir. Büyükelçilik yoğunluk nedeniyle 15 günlük hedefi tutturamayabileceğini ve durum sorgusu için e-posta atılmamasını istiyor."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "Herkes için",
+      "liste": [
+        "Pasaport: son 10 yıl içinde verilmiş, dönüşten sonra en az 3 ay geçerli, en az 2 boş sayfa",
+        "Eski pasaportlar ve önceki vizelerin fotokopileri",
+        "applyvisa.um.dk başvuru formu çıktısı ve harç ödeme belgesi",
+        "1 adet biyometrik fotoğraf (35x45 mm, beyaz fon, son 6 ay)",
+        "En az 30.000 € teminatlı, tüm Schengen'i ve seyahat süresini kapsayan seyahat sağlık sigortası",
+        "Gidiş-dönüş uçak rezervasyonu ve otel rezervasyonu (ya da davet mektubu)",
+        "Son 3 aya ait kaşeli/onaylı banka hesap dökümü",
+        "Tam vukuatlı nüfus kayıt örneği (e-Devlet'ten)"
+      ]
+    },
+    {
+      "grup": "Çalışan, işveren ve emekliler",
+      "liste": [
+        "Çalışanlar: işveren yazısı (görev, maaş, izin tarihleri), SGK hizmet dökümü, son 3 aylık maaş bordrosu",
+        "İşverenler: vergi levhası, faaliyet belgesi, ticaret sicil gazetesi, imza sirküleri",
+        "Emekliler: emekli maaş dökümü (son 3 ay)"
+      ]
+    },
+    {
+      "grup": "Öğrenciler ve 18 yaş altı",
+      "liste": [
+        "Öğrenci belgesi (e-Devlet barkodlu)",
+        "18 yaş altı: anne-babadan noter onaylı muvafakatname ve kimlik fotokopileri",
+        "Masrafları ailen karşılıyorsa sponsor dilekçesi ve sponsorun gelir belgeleri"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "VFS Global (Danimarka adına)",
+    "url": "https://visa.vfsglobal.com/tur/tr/dnk/book-an-appointment",
+    "merkezler": [
+      "Ankara",
+      "İstanbul",
+      "İzmir",
+      "Antalya"
+    ],
+    "not": "Önce form ve harç ödemesi, sonra randevu. Ankara dışından başvuranlar için kurye zorunlu. Danimarka Büyükelçiliği izinsiz form doldurma aracılarıyla çalışmadığını belirtiyor."
+  },
+  "ucretler": [
+    {
+      "kalem": "Vize harcı (12 yaş ve üstü)",
+      "tutar": "90 €",
+      "not": "Ret durumunda iade edilmez"
+    },
+    {
+      "kalem": "Vize harcı (6-11 yaş)",
+      "tutar": "45 €",
+      "not": ""
+    },
+    {
+      "kalem": "Vize harcı (0-5 yaş)",
+      "tutar": "Ücretsiz",
+      "not": ""
+    },
+    {
+      "kalem": "VFS hizmet bedeli",
+      "tutar": "19 €",
+      "not": "TL karşılığı ödenir, KDV dahil, iade edilmez"
+    },
+    {
+      "kalem": "Zorunlu kurye (Ankara dışı merkezler)",
+      "tutar": "5 €",
+      "not": "İstanbul, İzmir ve Antalya başvurularında"
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "Turistik",
+      "aciklama": "İzlanda ana varış noktan olan gezi amaçlı kısa süreli Schengen vizesi."
+    },
+    {
+      "ad": "Aile / arkadaş ziyareti",
+      "aciklama": "İzlanda'da yaşayan bir yakının davetiyle; davet mektubu ve davet edenin kimlik/oturum belgesi istenir."
+    },
+    {
+      "ad": "Ticari",
+      "aciklama": "Fuar, toplantı, iş görüşmesi; davet eden şirketin yazısı ve şirket evrakı gerekir."
+    },
+    {
+      "ad": "Uzun süreli (D tipi)",
+      "aciklama": "Öğrenim, çalışma, aile birleşimi gibi 90 günü aşan kalışlar için ayrı süreç ve evrak listesi var."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Evet",
+    "metin": "Evet. AB'nin Temmuz 2025'te Türk vatandaşları için kabul ettiği kaskad kuralı İzlanda başvurularında da geçerli: son 3 yıl içinde iki Schengen vizesi alıp kurallara uygun kullandıysan 1 yıl geçerli çok girişli vize verilebiliyor; bunu da düzgün kullanırsan sırasıyla 3 ve 5 yıllık çok girişli vizeye geçilebiliyor (pasaportunun süresi yetiyorsa). Her durumda 180 günde 90 gün kuralı geçerli ve son karar temsilciliğindir."
+  },
+  "ipuclari": [
+    "İzlanda'ya Türkiye'den direkt uçuş yok; aktarma yaptığın Schengen ülkesinde fazla kalmıyorsan ana varış noktası yine İzlanda olur.",
+    "Formdaki tarihlerle uçak ve otel rezervasyonları birebir aynı olsun; tutarsızlık en sık ret sebeplerinden.",
+    "Kuzey ışıkları (Eylül-Mart) ve yaz sezonu için VFS randevusu kısa sürede bulunmayabilir; en az 6-8 hafta önceden başla.",
+    "Eksik belgeyi başvurudan sonraki 5 gün içinde tamamlayabiliyorsun; yine de dosyayı eksiksiz götürmek en iyisi.",
+    "Schengen'e girişte artık Giriş/Çıkış Sistemi (EES) ile parmak izi ve yüz fotoğrafın alınıyor; ilk girişte sırada biraz daha uzun bekleyebilirsin."
+  ],
+  "sss": [
+    {
+      "soru": "İzlanda vizesi kaç günde çıkar?",
+      "cevap": "Danimarka Büyükelçiliği hedefini 15 gün olarak veriyor; gerekirse 30, istisnai durumda 60 güne kadar uzayabilir."
+    },
+    {
+      "soru": "İzlanda vize ücreti ne kadar?",
+      "cevap": "12 yaş ve üstü için harç 90 €, 6-11 yaş için 45 €, 6 yaş altı ücretsiz. Harç applyvisa.um.dk'de ödenir; VFS hizmet bedeli 19 € karşılığı TL'dir."
+    },
+    {
+      "soru": "İzlanda vizesiyle diğer Schengen ülkelerine gidebilir miyim?",
+      "cevap": "Evet. İzlanda için verilen Schengen vizesiyle geçerlilik süresi içinde tüm Schengen ülkelerine gidebilirsin; ancak ana varış noktan İzlanda olmalı."
+    },
+    {
+      "soru": "İzlanda vizesine neden Danimarka'ya başvuruluyor?",
+      "cevap": "İzlanda'nın Türkiye'de vize veren temsilciliği yok. Danimarka Büyükelçiliği İzlanda adına Schengen vizesi başvurularını alıyor ve karara bağlıyor; vizen yine İzlanda'yı ana varış noktası olarak kapsar."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Danimarka Ankara Büyükelçiliği: vize (İzlanda dahil)",
+      "url": "https://tyrkiet.um.dk/en/travel-and-residence/practical-information/visa"
+    },
+    {
+      "ad": "VFS Global Danimarka Türkiye (İzlanda bölümü)",
+      "url": "https://www.vfsglobal.com/one-pager/denmark/turkey/turkish/"
+    },
+    {
+      "ad": "AB Türkiye Delegasyonu: Türkiye'deki Schengen temsilcilikleri",
+      "url": "https://www.eeas.europa.eu/delegations/t%C3%BCrkiye/visa-policy-and-local-schengen-cooperation-network-t%C3%BCrkiye-0_en"
+    },
+    {
+      "ad": "AB Türkiye Delegasyonu: Türk vatandaşları için daha elverişli Schengen vize kuralları",
+      "url": "https://www.eeas.europa.eu/delegations/t%C3%BCrkiye/schengen-vizesine-ba%C5%9Fvuran-t%C3%BCrk-vatanda%C5%9Flar%C4%B1-i%C3%A7in-daha-elveri%C5%9Fli-vize-kurallar%C4%B1_tr"
+    },
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "bahreyn-vizesi",
+  "ulke": "Bahreyn",
+  "ulke_en": "Bahrain",
+  "iso": "BH",
+  "bolge": "Orta Doğu",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "e-vize",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Bahreyn Vizesi 2026: E-Vize Başvurusu, Ücret ve Süre",
+  "seo_aciklama": "Bahreyn vizesi Türk vatandaşları için e-vize ile alınıyor. evisa.gov.bh başvurusu, tek ve çok girişli vize seçenekleri, yaklaşık ücretler ve gerekli belgeler.",
+  "ozet": "Türk vatandaşları Bahreyn'e gitmeden önce e-vize almalı; havalimanında kapıda vize uygulaması 2019'da Türk vatandaşları için sona erdi. Başvuru resmi portal evisa.gov.bh üzerinden yapılıyor ve genellikle birkaç iş gününde sonuçlanıyor.",
+  "hizli": {
+    "vize_tipi": "E-vize (turistik ziyaret)",
+    "kalis": "Vizeye göre 2 hafta ile 30 gün arası; geçerli olan, vizende yazan süre",
+    "islem_suresi": "Genellikle 3-5 iş günü",
+    "ucret": "Tek girişli e-vize yaklaşık 9 BHD (başvuru ücreti dahil)",
+    "basvuru": "Çevrim içi: evisa.gov.bh",
+    "en_erken_basvuru": "Seyahatten 1-2 hafta önce; en geç 3 gün önce"
+  },
+  "surec": [
+    { "baslik": "Resmi portala gir", "metin": "evisa.gov.bh tek resmi Bahreyn e-vize portalı. Uyruğunu seçip uygun vize türlerini gör; aracı sitelerden başvurursan ek ücret ödersin." },
+    { "baslik": "Vize türünü seç", "metin": "Kısa bir gezi için tek girişli e-vize yeterli. Sık gideceksen portalda sana açık olan çok girişli seçenekleri kontrol et." },
+    { "baslik": "Belgeleri yükle", "metin": "Pasaport taraması, dönüş bileti, otel rezervasyonu ve banka dökümünü yükle. Başvuru sırasında Bahreyn dışında olmalısın." },
+    { "baslik": "Ücreti öde ve sonucu bekle", "metin": "Ücreti kartla ödersin; iade edilmeyen bir başvuru ücreti de buna dahil. Onaylanan vize e-postayla gelir; çıktısını yanında taşı." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "Varıştan itibaren en az 6 ay geçerli pasaport ve kimlik sayfasının taraması",
+      "Onaylı dönüş ya da devam bileti",
+      "Otel rezervasyonu ya da seni ağırlayan kişinin Bahreyn kimlik belgesi",
+      "Son 3 aya ait banka hesap dökümü (düzenli gelir gösteren)"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Bahreyn Ulusallık, Pasaport ve İkamet İdaresi (NPRA) e-vize portalı",
+    "url": "https://www.evisa.gov.bh/",
+    "merkezler": ["Çevrim içi"],
+    "not": "Randevu yok; başvuru tamamen çevrim içi. Pegasus, en az 3 gün önceden başvurmanı öneriyor."
+  },
+  "ucretler": [
+    { "kalem": "Tek girişli e-vize (yaklaşık 2 hafta kalış)", "tutar": "Yaklaşık 9 BHD", "not": "4 BHD iade edilmeyen başvuru ücreti dahil" },
+    { "kalem": "3 aylık çok girişli e-vize", "tutar": "Yaklaşık 16 BHD", "not": "Uyruğuna açık olup olmadığını portalda kontrol et" },
+    { "kalem": "1 yıllık çok girişli e-vize", "tutar": "Yaklaşık 44 BHD", "not": "Uyruğuna açık olup olmadığını portalda kontrol et" }
+  ],
+  "vize_turleri": [
+    { "ad": "Tek girişli turist e-vizesi", "aciklama": "Kısa ziyaretler için; onaydan sonra belirli süre içinde kullanılmalı." },
+    { "ad": "Çok girişli e-vize", "aciklama": "3 aylık ve 1 yıllık seçenekleri var; hangi uyruklara açık olduğu portalda görünür." },
+    { "ad": "Ticari ziyaret", "aciklama": "Toplantı ve iş görüşmeleri için; Bahreynli şirketten davet ya da sponsorluk istenebilir." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Mümkün",
+    "metin": "Bahreyn e-vize sisteminde 3 aylık ve 1 yıllık çok girişli vizeler bulunuyor. Türk vatandaşlarının hangi seçeneklere başvurabileceği portalda uyruk seçilince görünüyor; kesin bilgi için evisa.gov.bh'yi kontrol et."
+  },
+  "ipuclari": [
+    "Bahreyn'de havalimanında kapıda vize Türk vatandaşları için 2019'dan beri yok; uçmadan önce e-vizeni al.",
+    "Arama motorunda çıkan resmi görünümlü aracı sitelere dikkat et; resmi portal yalnızca evisa.gov.bh.",
+    "Vize başvurusundaki tarihler uçak biletinle uyumlu olsun."
+  ],
+  "sss": [
+    { "soru": "Bahreyn Türklere vize istiyor mu?", "cevap": "Evet. Umuma mahsus pasaportlu Türk vatandaşları Bahreyn'e gitmeden önce e-vize almalı." },
+    { "soru": "Bahreyn'de kapıda vize var mı?", "cevap": "Türk vatandaşları için yok. Pegasus'un duyurusuna göre havalimanında kapıda vize uygulaması 18 Aralık 2019'da sona erdi." },
+    { "soru": "Bahreyn e-vizesi kaç günde çıkar?", "cevap": "Genellikle 3-5 iş günü içinde sonuçlanıyor; seyahatten 1-2 hafta önce başvurmak en güvenlisi." }
+  ],
+  "kaynaklar": [
+    { "ad": "Bahreyn resmi e-vize portalı", "url": "https://www.evisa.gov.bh/" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" },
+    { "ad": "Pegasus: Bahreyn'e turistik amaçlı ziyaret edecek T.C. vatandaşları", "url": "https://www.flypgs.com/basin-odasi/duyurular/bahreyne-turistik-amacli-ziyaret-edecek-tc-vatandaslari" },
+    { "ad": "Wego: Bahreyn e-vize türleri ve ücretleri (destek kaynak)", "url": "https://blog.wego.com/bahrain-evisa-how-to-obtain-the-electronic-visa-to-bahrain/" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

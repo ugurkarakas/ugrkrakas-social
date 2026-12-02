@@ -1,0 +1,71 @@
+{
+  "slug": "tacikistan-vizesi",
+  "ulke": "Tacikistan",
+  "ulke_en": "Tajikistan",
+  "iso": "TJ",
+  "bolge": "Asya",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "e-vize",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Tacikistan Vizesi 2026: E-Vize, GBAO İzni ve Ücretler",
+  "seo_aciklama": "Tacikistan vizesi nasıl alınır? evisa.tj üzerinden e-vize (tek giriş 30 USD, çok giriş 50 USD), Pamir için 20 USD GBAO izni, 60 gün kalış ve kayıt kuralları.",
+  "ozet": "Tacikistan umuma mahsus pasaport sahiplerinden vize istiyor; en pratik yol resmi e-vize portalı evisa.tj. E-vize 90 gün geçerli ve 60 güne kadar kalış sağlıyor. Pamir Otoyolu ve Gorno-Badahşan (GBAO) bölgesine gideceksen e-vizeyle birlikte ayrı bir izin de alman gerekiyor.",
+  "hizli": {
+    "vize_tipi": "Turistik e-vize (tek ya da çok giriş)",
+    "kalis": "En fazla 60 gün (vize 90 gün geçerli)",
+    "islem_suresi": "Birkaç iş günü öngör",
+    "ucret": "Tek giriş 30 USD, çok giriş 50 USD; GBAO izni 20 USD",
+    "basvuru": "Çevrim içi, evisa.tj",
+    "en_erken_basvuru": ""
+  },
+  "surec": [
+    { "baslik": "Rotanı belirle", "metin": "Pamir'e (Horog, Murgab, İşkaşim, Vanç, Ruşan, Darvaz) gideceksen başvuruda GBAO iznini de işaretle." },
+    { "baslik": "evisa.tj'de başvur", "metin": "Formu doldur, pasaport taraması ve fotoğrafını yükle, ücreti kartla öde." },
+    { "baslik": "E-vizeyi yazdır", "metin": "Onaylanan e-vizenin ve varsa GBAO izninin çıktısını al; kontrol noktalarında istenir." },
+    { "baslik": "Kaydını takip et", "metin": "Tacikistan'da yabancıların belirli bir süre içinde kayıt yaptırması gerekebiliyor; otelin bunu yapıp yapmadığını sor ya da Ankara'daki Tacikistan temsilciliğinden güncel kuralı öğren." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "Pasaport: en az 6 ay geçerli",
+      "Dijital vesikalık fotoğraf",
+      "E-vize çıktısı",
+      "GBAO'ya gideceksen izin çıktısı"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Tacikistan e-vize sistemi (evisa.tj)",
+    "url": "https://tajemb-my.org/consular-section/visa-information/",
+    "merkezler": ["Çevrim içi"],
+    "not": "Randevu gerekmez. GBAO izni olmadan Pamir kontrol noktalarından geçemezsin."
+  },
+  "ucretler": [
+    { "kalem": "Tek girişli e-vize", "tutar": "30 USD", "not": "" },
+    { "kalem": "Çok girişli e-vize", "tutar": "50 USD", "not": "" },
+    { "kalem": "GBAO izni", "tutar": "20 USD", "not": "Pamir bölgesi için" }
+  ],
+  "vize_turleri": [
+    { "ad": "Turistik e-vize", "aciklama": "90 gün geçerli, en fazla 60 gün kalış; tek ya da çok giriş." },
+    { "ad": "GBAO izni", "aciklama": "Gorno-Badahşan özerk bölgesi için ek izin; e-vizeyle birlikte alınabiliyor." },
+    { "ad": "Temsilcilik vizesi", "aciklama": "Çalışma, eğitim ve uzun kalış için Tacikistan temsilciliğine başvurulur." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Hayır",
+    "metin": "Turistik e-vize en fazla 60 gün kalış sağlıyor. Çok girişli e-vize seçeneği var ama 1 yıllık turist vizesi yok."
+  },
+  "ipuclari": [
+    "Özbekistan ya da Kırgızistan'dan geçecek bir Orta Asya rotasında çok girişli e-vize al.",
+    "Pamir Otoyolu için GBAO iznini e-vizeyle aynı anda almak en kolayı.",
+    "Kontrol noktaları için pasaport ve izin fotokopilerini yanında taşı."
+  ],
+  "sss": [
+    { "soru": "Tacikistan Türklerden vize istiyor mu?", "cevap": "Evet. Dışişleri'ne göre umuma mahsus pasaport sahipleri vizeye tabi; e-vize çevrim içi alınabiliyor." },
+    { "soru": "Tacikistan e-vize ücreti ne kadar?", "cevap": "Tek giriş 30 USD, çok giriş 50 USD; GBAO izni için 20 USD ek." },
+    { "soru": "Pamir'e gitmek için ne gerekiyor?", "cevap": "E-vizeye ek olarak GBAO izni. İzin olmadan bölgedeki kontrol noktalarından geçemezsin." }
+  ],
+  "kaynaklar": [
+    { "ad": "Tacikistan Kuala Lumpur Büyükelçiliği: vize bilgileri (resmi)", "url": "https://tajemb-my.org/consular-section/visa-information/" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

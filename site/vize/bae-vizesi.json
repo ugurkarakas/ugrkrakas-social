@@ -1,0 +1,100 @@
+{
+  "slug": "bae-vizesi",
+  "ulke": "Birleşik Arap Emirlikleri",
+  "ulke_en": "United Arab Emirates",
+  "iso": "AE",
+  "bolge": "Orta Doğu",
+  "grup": "yok",
+  "populer": true,
+  "vize_sekli": "e-vize",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Dubai (BAE) Vizesi 2026: Ücret, Başvuru Yolları, Evraklar",
+  "seo_aciklama": "Dubai ve BAE vizesi nasıl alınır? Havayolu, otel ve ICP/GDRFA yolları, 30 ve 60 günlük vize ücretleri, 5 yıllık vize ve ABD vizesiyle kapıda vize sorusu.",
+  "ozet": "Türk vatandaşları Birleşik Arap Emirlikleri'ne gitmeden önce vize almak zorunda; kapıda vize yok ve BAE büyükelçilikleri turist vizesi vermiyor. Vizeyi çevrim içi olarak uçtuğun havayolu (Emirates, flydubai, Etihad), otelin, lisanslı bir acente ya da ICP/GDRFA Dubai üzerinden alırsın. Başvuru genellikle birkaç iş gününde sonuçlanıyor.",
+  "hizli": {
+    "vize_tipi": "Turist vizesi (giriş izni), 30 ya da 60 günlük",
+    "kalis": "Vizeye göre 30 ya da 60 gün; 5 yıllık vizede giriş başına 90 gün",
+    "islem_suresi": "Genellikle 3-5 iş günü",
+    "ucret": "Kanala göre değişir; Emirates'te 30 günlük tek giriş 90 USD",
+    "basvuru": "Havayolu, otel, acente ya da ICP / GDRFA Dubai üzerinden çevrim içi",
+    "en_erken_basvuru": "Vize verildiği günden itibaren genellikle 58-60 gün içinde kullanılmalı"
+  },
+  "surec": [
+    { "baslik": "Kanalı seç", "metin": "BAE turist vizesi büyükelçilikten verilmez. Emirates, flydubai ya da Etihad ile uçuyorsan havayolunun vize hizmetini kullanabilirsin; bunun dışında otelin, lisanslı bir seyahat acentesi ya da ICP (Abu Dabi ve diğer emirlikler) veya GDRFA Dubai'nin çevrim içi hizmetleri üzerinden başvurursun." },
+    { "baslik": "Vize türünü belirle", "metin": "Kısa bir tatil için 30 günlük, uzun kalış için 60 günlük turist vizesi yeterli. Aynı tatilde BAE'den çıkıp yeniden gireceksen çok girişli seçeneği seç. Sadece aktarma yapıyorsan 48 ya da 96 saatlik transit vizeleri var." },
+    { "baslik": "Uçak biletini ve konaklamayı ayarla", "metin": "Havayolu üzerinden alınan vizede gidiş-dönüş biletin o havayolundan olmalı (Emirates'te bilet numarası 176 ile başlar). Otel rezervasyonu ya da yakınının yanında kalacaksan kira sözleşmesi istenir." },
+    { "baslik": "Fotoğraf ve pasaport taramasını hazırla", "metin": "Pasaportun en az 6 ay geçerli ve makinede okunabilir olmalı. Beyaz ya da açık fonlu, yüzü net gösteren renkli bir fotoğraf ve pasaportun renkli taraması yüklenir." },
+    { "baslik": "Formu doldur ve öde", "metin": "Seçtiğin kanalda formu doldurup ücreti kartla ödersin. Emirates en az 4 iş günü önceden başvurulmasını istiyor; flydubai en az 5 iş günü öngörüyor." },
+    { "baslik": "Onaylı vizeyi indir", "metin": "Vize e-posta ile PDF olarak gelir. Çıktısını yanına al; Dubai havalimanında basılı kopyan yoksa çıktı için ücret alınabiliyor." },
+    { "baslik": "Girişte pasaport kontrolü", "metin": "Havalimanında pasaport ve vizeni gösterirsin, dönüş biletin ve otel bilgilerin sorulabilir. Vize süresini aşarsan günlük para cezası uygulanır." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "En az 6 ay geçerli, makinede okunabilir pasaport",
+      "Pasaportun kimlik sayfasının renkli taraması",
+      "Renkli vesikalık fotoğraf (açık fon, gözler net, şapkasız)",
+      "Gidiş-dönüş uçak bileti (havayolu üzerinden başvuruda o havayolunun bileti)",
+      "Otel rezervasyonu ya da kalacağın evin kira sözleşmesi"
+    ] },
+    { "grup": "Aile ve çocuklar", "liste": [
+      "Birlikte başvuruda akrabalık belgesi (tam vukuatlı nüfus kayıt örneği)",
+      "Refakatsiz çocuk ve refakatsiz öğrenci başvuruları havayolu kanallarında genellikle kabul edilmez"
+    ] },
+    { "grup": "5 yıllık çok girişli turist vizesi", "liste": [
+      "Son 6 ayda en az 4.000 USD (ya da karşılığı) bakiye gösteren banka dökümü",
+      "BAE'de geçerli, 180 gün süreli sağlık sigortası",
+      "Devam ya da dönüş bileti"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Havayolu, otel, acente ya da ICP / GDRFA Dubai (çevrim içi)",
+    "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/types-of-visas/tourist-visa",
+    "merkezler": ["Çevrim içi", "VFS Global (Türkiye'de, Emirates bileti olanlar için)"],
+    "not": "Randevu gerekmez; başvuru tamamen çevrim içi. Emirates ile uçanlar Türkiye'de VFS Global üzerinden de başvurabiliyor (çağrı merkezi +90 212 373 5819). BAE resmi portalı, ödeme yapmadan önce acentenin gerçekten lisanslı olduğunu kontrol etmeni tavsiye ediyor."
+  },
+  "ucretler": [
+    { "kalem": "30 günlük tek giriş turist vizesi (Emirates)", "tutar": "90 USD", "not": "Emirates bileti şart; diğer kanallarda tutar farklı" },
+    { "kalem": "30 günlük çok girişli turist vizesi (Emirates)", "tutar": "136 USD", "not": "" },
+    { "kalem": "60 günlük tek giriş turist vizesi (Emirates)", "tutar": "177 USD", "not": "" },
+    { "kalem": "60 günlük çok girişli turist vizesi (Emirates)", "tutar": "231 USD", "not": "" },
+    { "kalem": "48 / 96 saatlik transit vize (Emirates)", "tutar": "10 USD / 49 USD", "not": "96 saatlik vize Dubai çıkışlı Emirates biletiyle" },
+    { "kalem": "Turist vizesi uzatma (Emirates)", "tutar": "230 USD", "not": "Yalnızca havalimanındaki ofiste" },
+    { "kalem": "Otel, acente, flydubai, ICP/GDRFA kanalları", "tutar": "Kanala göre değişir", "not": "Güncel tutarı başvuru sırasında gör" }
+  ],
+  "vize_turleri": [
+    { "ad": "30 günlük turist vizesi", "aciklama": "Tek ya da çok girişli; verildiği tarihten itibaren yaklaşık 60 gün içinde kullanılır. Uzatılabilir." },
+    { "ad": "60 günlük turist vizesi", "aciklama": "Uzun tatil ya da aile ziyareti için. Tek ya da çok girişli seçenekleri var." },
+    { "ad": "48 / 96 saatlik transit vize", "aciklama": "Dubai ya da Abu Dabi'de aktarma yaparken şehre çıkmak için kısa süreli vize." },
+    { "ad": "5 yıllık çok girişli turist vizesi", "aciklama": "Her milliyete açık; kendi sponsorluğunla giriş başına 90 gün kalış, 90 gün daha uzatılabilir. Banka bakiyesi ve sağlık sigortası şartı var." },
+    { "ad": "Akraba / arkadaş sponsorluğunda vize", "aciklama": "BAE'de oturum izniyle yaşayan bir yakının, belirli maaş şartını karşılıyorsa senin için ziyaret vizesi alabilir." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Evet",
+    "metin": "BAE her milliyete 5 yıllık çok girişli turist vizesi veriyor. Bu vizeyle her girişte 90 gün kalabilir, süreyi bir kez 90 gün daha uzatabilirsin. Şartlar: son 6 ayda en az 4.000 USD (ya da karşılığı) banka bakiyesi, BAE'de geçerli sağlık sigortası ve dönüş/devam bileti. Başvuru ICP ya da GDRFA Dubai'nin çevrim içi hizmetleri üzerinden yapılır."
+  },
+  "ipuclari": [
+    "ABD vizen, Green Card'ın ya da İngiltere/AB oturumun olsa bile Türk vatandaşı olarak kapıda vize alamazsın; 2026'da genişletilen kapıda vize hakkı yalnızca 7 ülke vatandaşını kapsıyor.",
+    "Emirates ya da flydubai ile uçuyorsan havayolunun vizesi genellikle en kolay ve en ucuz yol; ama dönüşü de aynı havayoluyla yapman gerekir.",
+    "İnternette resmi görünen ama aracı olan çok site var; ICP, GDRFA, havayolu ya da lisanslı acente dışında ödeme yapma.",
+    "Vize çıktısını yanında taşı; Dubai havalimanında basılı vize istenirse kopya başına ücret alınıyor.",
+    "Süreni aşmamaya dikkat et: gün başına para cezası var ve ileride yeni vize almanı zorlaştırabilir."
+  ],
+  "sss": [
+    { "soru": "Dubai'ye gitmek için Türk vatandaşlarına vize gerekiyor mu?", "cevap": "Evet. Umuma mahsus pasaportla BAE'ye gitmeden önce vize almalısın; havalimanında kapıda vize verilmiyor." },
+    { "soru": "Dubai vizesi ne kadar?", "cevap": "Kanala göre değişir. Emirates üzerinden 30 günlük tek giriş vize 90 USD, 60 günlük tek giriş 177 USD. Otel ve acente fiyatları bunlardan farklı olabilir." },
+    { "soru": "ABD vizem varsa Dubai'de kapıda vize alabilir miyim?", "cevap": "Hayır. BAE'nin ABD vizesi ya da İngiltere/AB oturumu olanlara tanıdığı kapıda vize hakkı Hindistan, Endonezya, Kenya, Filipinler, Güney Afrika, Tayland ve Vietnam vatandaşları için geçerli; Türkiye bu listede yok." },
+    { "soru": "Dubai vizesi kaç günde çıkar?", "cevap": "Eksiksiz başvurularda genellikle 3-5 iş günü sürüyor. Emirates en az 4, flydubai en az 5 iş günü önceden başvurmanı istiyor." },
+    { "soru": "Dubai vizesi ile Abu Dabi'ye gidebilir miyim?", "cevap": "Evet. Hangi emirlikten alınırsa alınsın BAE vizesi tüm ülkede geçerli; Abu Dabi, Şarika ve diğer emirliklere gidebilirsin." },
+    { "soru": "BAE vizesi uzatılabilir mi?", "cevap": "Turist vizeleri ülke içinden uzatılabiliyor; Emirates vizesinde uzatma yalnızca havalimanındaki ofiste yapılıyor. 5 yıllık vizede de giriş başına 90 günlük kalış bir kez 90 gün uzatılabiliyor." },
+    { "soru": "BAE büyükelçiliğinden turist vizesi alabilir miyim?", "cevap": "Hayır. BAE resmi portalına göre BAE büyükelçilikleri turist vizesi vermiyor; başvuru havayolu, otel, acente ya da ICP/GDRFA üzerinden yapılıyor." }
+  ],
+  "kaynaklar": [
+    { "ad": "u.ae: Tourist visa (BAE resmi portalı)", "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/types-of-visas/tourist-visa" },
+    { "ad": "Emirates: UAE visas", "url": "https://www.emirates.com/us/english/before-you-fly/visa-passport-information/uae-visas/" },
+    { "ad": "flydubai: UAE visas", "url": "https://www.flydubai.com/en/plan/visas-and-passports/uae-visas" },
+    { "ad": "VFS Global: BAE vizesi (Türkiye, Emirates yolcuları)", "url": "https://www.vfsglobal.com/one-pager/uae/turkey/turkish/index.html" },
+    { "ad": "BAE Dışişleri: 6 ülkeye kapıda vize (25 Haziran 2026)", "url": "https://www.mofa.gov.ae/en/mediahub/news/2026/6/25/uae-grants-visa-on-arrival" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "guney-kibris-vizesi",
+  "ulke": "Güney Kıbrıs (GKRY)",
+  "ulke_en": "Republic of Cyprus",
+  "iso": "CY",
+  "bolge": "Avrupa",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Güney Kıbrıs (GKRY) Vizesi 2026: Başvuru Yeri ve Evraklar",
+  "seo_aciklama": "Türk vatandaşları GKRY vizesini nereden alır? Türkiye'de temsilcilik olmadığı için Atina başvurusu, Schengen vizesinin geçmemesi, ücret, süre ve evraklar.",
+  "ozet": "Güney Kıbrıs Rum Yönetimi (GKRY) AB üyesi ama Schengen'e dahil değil ve Türk vatandaşlarından ulusal vize istiyor. GKRY'nin Türkiye'de temsilciliği bulunmuyor; T.C. Dışişleri'ne göre vize Atina Büyükelçiliği'nden alınabiliyor. Başka bir ülkede yasal olarak yaşıyorsan o ülkedeki GKRY temsilciliğine de başvurabilirsin.",
+  "hizli": {
+    "vize_tipi": "Kısa süreli ulusal vize (yalnızca GKRY için geçerli)",
+    "kalis": "En fazla 90 gün",
+    "islem_suresi": "Genellikle 15 gün, gerekirse 45 güne kadar",
+    "ucret": "Yaklaşık 90 € (güncel tutarı temsilcilikten teyit et)",
+    "basvuru": "Atina Büyükelçiliği (Türkiye'de temsilcilik yok)",
+    "en_erken_basvuru": "Seyahatten en erken 6 ay önce (temsilcilikten teyit et)"
+  },
+  "surec": [
+    { "baslik": "Başvuracağın temsilciliği belirle", "metin": "Türkiye'de GKRY temsilciliği yok. Türkiye'de yaşıyorsan başvuru yolu Atina Büyükelçiliği. Pasaportunu göndermeden önce temsilcilikle iletişime geçip başvurunu kabul edip etmeyeceklerini ve şahsen mi yoksa başka yolla mı teslim edeceğini sor." },
+    { "baslik": "Evrakları hazırla", "metin": "Başvuru formu, fotoğraf, seyahat sigortası, konaklama, uçuş ve maddi durum belgelerini hazırla. Ticari ziyarette davet ve işveren yazısı ekle." },
+    { "baslik": "Başvurunu teslim et ve harcı öde", "metin": "Temsilciliğin belirttiği şekilde başvurunu teslim et. Ret durumunda harç genellikle iade edilmez." },
+    { "baslik": "Kararı bekle", "metin": "Karar kural olarak 15 gün içinde verilir, ek inceleme gerekirse 45 güne kadar uzayabilir. Atina'ya gidiş ve pasaportun geri dönüşü bu süreye eklenir." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "Pasaport: son 10 yıl içinde verilmiş, ayrılıştan sonra en az 3 ay geçerli, en az 2 boş sayfa",
+      "İmzalı başvuru formu ve güncel fotoğraf",
+      "Otel rezervasyonu ya da davet edenin konaklama beyanı",
+      "Gidiş-dönüş uçuş rezervasyonu ve seyahat planı",
+      "En az 30.000 € teminatlı seyahat sağlık sigortası",
+      "Güncel banka hesap dökümleri"
+    ] },
+    { "grup": "Ticari ziyaret", "liste": [
+      "Davet eden kurumun yazısı",
+      "İşveren yazısı"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Atina Büyükelçiliği",
+    "url": "https://mfa.gov.cy/visa-information.html",
+    "merkezler": ["Atina"],
+    "not": "Türkiye'de GKRY temsilciliği ve yetkili aracı kurum yok. Başvuru öncesi Atina Büyükelçiliği ile iletişime geçip teslim yöntemini ve güncel harcı sor. Başka bir ülkede oturum iznin varsa o ülkedeki GKRY temsilciliği de seçenek."
+  },
+  "ucretler": [
+    { "kalem": "Kısa süreli vize harcı (12 yaş ve üstü)", "tutar": "Yaklaşık 90 €", "not": "Tek ya da çok girişli; ret durumunda genellikle iade edilmez" },
+    { "kalem": "Kısa süreli vize harcı (6-11 yaş)", "tutar": "Yaklaşık 45 €", "not": "" },
+    { "kalem": "Kısa süreli vize harcı (0-5 yaş)", "tutar": "Ücretsiz", "not": "" }
+  ],
+  "vize_turleri": [
+    { "ad": "Kısa süreli vize (turistik, ziyaret, ticari)", "aciklama": "90 güne kadar kalış için. Yalnızca GKRY topraklarında geçerli; Schengen vizesi değildir." },
+    { "ad": "Havalimanı transit vizesi", "aciklama": "GKRY havalimanlarında aktarma için gerekebilir; belirli vize ya da oturum izni sahipleri muaf olabilir." },
+    { "ad": "Uzun süreli vize", "aciklama": "90 günü aşan kalışlar için; bir yıla kadar verilebiliyor." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Nadiren",
+    "metin": "GKRY çok girişli kısa süreli vize verebiliyor, ancak Türk vatandaşları için sık uygulanan bir yol değil ve karar tamamen temsilciliğe ait. Önemli bir fark: GKRY, geçerli çok girişli Schengen vizesi olan birçok ülke vatandaşını ayrıca vize almadan kabul ediyor, ama bu kolaylık Türk vatandaşlarını kapsamıyor."
+  },
+  "ipuclari": [
+    "Schengen vizen olsa bile GKRY'ye bu vizeyle giremezsin; ayrı ulusal vize gerekir.",
+    "Atina'ya pasaport göndermeden önce temsilcilikten yazılı bilgi al; süreç ve teslim şekli temsilciliğe göre değişebilir.",
+    "Seyahat tarihinden önce bol zaman bırak: karar süresine Atina'ya ulaşım ve pasaportun geri gelişi de eklenir."
+  ],
+  "sss": [
+    { "soru": "Türk vatandaşları Güney Kıbrıs'a vize alabilir mi?", "cevap": "Evet. Umuma mahsus pasaport sahipleri vizeye tabi ve T.C. Dışişleri'ne göre vize Atina Büyükelçiliği'nden alınabiliyor." },
+    { "soru": "Schengen vizesiyle Güney Kıbrıs'a gidilir mi?", "cevap": "Türk vatandaşları için hayır. GKRY bazı ülke vatandaşlarına geçerli Schengen vizesiyle girme imkânı tanıyor, ama bu kolaylık Türk ve Azerbaycan vatandaşlarını kapsamıyor." },
+    { "soru": "Güney Kıbrıs vizesi Türkiye'den nereye başvurulur?", "cevap": "Türkiye'de GKRY'nin büyükelçiliği, konsolosluğu ya da vize merkezi yok. Türkiye'de yaşayanlar Atina Büyükelçiliği'ne başvuruyor; başka bir ülkede oturum iznin varsa o ülkedeki temsilciliği deneyebilirsin." },
+    { "soru": "GKRY vizesi ile Avrupa'ya gidebilir miyim?", "cevap": "Hayır. GKRY vizesi ulusal bir vizedir ve yalnızca GKRY topraklarında geçerlidir; Schengen ülkelerine girişte kullanılamaz." }
+  ],
+  "kaynaklar": [
+    { "ad": "GKRY Dışişleri Bakanlığı: Vize bilgileri", "url": "https://mfa.gov.cy/visa-information.html" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" },
+    { "ad": "Cyprus Mail: Kıbrıs vize koşulları (15 Ekim 2026, destek kaynağı)", "url": "https://cyprus-mail.com/cyprus-visa-requirements-who-needs-one-and-how-to-apply" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

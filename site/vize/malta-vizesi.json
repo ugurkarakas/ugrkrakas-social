@@ -1,0 +1,188 @@
+{
+  "slug": "malta-vizesi",
+  "ulke": "Malta",
+  "ulke_en": "Malta",
+  "iso": "MT",
+  "bolge": "Avrupa",
+  "grup": "Schengen",
+  "populer": false,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Malta Vizesi 2026: Evraklar, Randevu, Ücret ve Süreç",
+  "seo_aciklama": "Malta Schengen vizesi nasıl alınır? İstanbul Başkonsolosluğu, VFS Global'in 9 şehirdeki merkezi, 90 € harç, 30 € hizmet bedeli, işlem süresi ve dil okulu notu.",
+  "ozet": "Malta'ya gitmek için Schengen vizesi (C tipi) gerekiyor. Başvurular VFS Global merkezlerinden alınıyor ve Malta'nın İstanbul Başkonsolosluğu karara bağlıyor. Yoğun sezonda randevu birkaç hafta sonraya kalabiliyor.",
+  "hizli": {
+    "vize_tipi": "Schengen C tipi (kısa süreli)",
+    "kalis": "180 günde en fazla 90 gün",
+    "islem_suresi": "Genellikle 15 gün, gerekirse 45 güne kadar",
+    "ucret": "90 € harç + 30 € VFS hizmet bedeli",
+    "basvuru": "VFS Global (İstanbul, Ankara, İzmir, Bursa, Antalya ve diğerleri)",
+    "en_erken_basvuru": "Seyahatten 6 ay önce, en geç 15 gün önce"
+  },
+  "surec": [
+    {
+      "baslik": "Vize türünü belirle",
+      "metin": "90 güne kadar gezi, ziyaret ya da kısa dil kursu için Schengen C vizesi alırsın. 90 günü aşan dil okulu, çalışma gibi D tipi ulusal vizeleri konsolosluk değil Malta'nın Identità kurumu yürütür."
+    },
+    {
+      "baslik": "Randevu al",
+      "metin": "VFS Global üzerinden randevu al. Konsolosluk yoğun dönemde birkaç hafta boyunca randevu bulunamayabileceğini belirtiyor."
+    },
+    {
+      "baslik": "Formu doldur ve evrakları hazırla",
+      "metin": "Başvuru formunu eksiksiz ve okunaklı doldurup imzala; kontrol listesindeki belgeleri hazırla. Gelirin yoksa noter onaylı sponsor taahhüdü gerekir."
+    },
+    {
+      "baslik": "VFS'de başvurunu teslim et",
+      "metin": "Evrakını ver, parmak izi ve fotoğrafın alınsın. Ödemeler yalnızca nakit euro; kredi kartı ve 500 €'luk banknot kabul edilmiyor."
+    },
+    {
+      "baslik": "Kararı bekle",
+      "metin": "Dosya İstanbul'daki Başkonsolosluğa gönderilir ve karar orada verilir. Pasaportunu başvurduğun merkezden alırsın ya da kurye seçersin."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "Herkes için",
+      "liste": [
+        "Pasaport: son 10 yıl içinde verilmiş, dönüşten sonra en az 3 ay geçerli, en az 2 boş sayfa",
+        "Eski pasaportlar ve önceki vizelerin fotokopileri",
+        "Başvuru formunun imzalı çıktısı",
+        "1 adet biyometrik fotoğraf (35x45 mm, beyaz fon, son 6 ay)",
+        "En az 30.000 € teminatlı, tüm Schengen'i ve seyahat süresini kapsayan seyahat sağlık sigortası",
+        "Gidiş-dönüş uçak rezervasyonu ve otel rezervasyonu (ya da davet mektubu)",
+        "Son 3 aya ait kaşeli/onaylı banka hesap dökümü",
+        "Tam vukuatlı nüfus kayıt örneği (e-Devlet'ten)"
+      ]
+    },
+    {
+      "grup": "Çalışan, işveren ve emekliler",
+      "liste": [
+        "Çalışanlar: işveren yazısı (görev, maaş, izin tarihleri), SGK hizmet dökümü, son 3 aylık maaş bordrosu",
+        "İşverenler: vergi levhası, faaliyet belgesi, ticaret sicil gazetesi, imza sirküleri",
+        "Emekliler: emekli maaş dökümü (son 3 ay)"
+      ]
+    },
+    {
+      "grup": "Öğrenciler ve sponsorlu başvuranlar",
+      "liste": [
+        "Dil okulu kayıt ve ödeme belgesi (kısa süreli kurslar için)",
+        "Gelirin yoksa sponsorun noter onaylı taahhütnamesi ve gelir belgeleri",
+        "Öğrenci belgesi (e-Devlet barkodlu)"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "VFS Global",
+    "url": "https://www.vfsglobal.com/one-pager/malta/turkey/english/index.html",
+    "merkezler": [
+      "Ankara",
+      "İstanbul (Harbiye)",
+      "İstanbul (Altunizade)",
+      "İzmir",
+      "Bursa",
+      "Gaziantep",
+      "Edirne",
+      "Antalya",
+      "Trabzon"
+    ],
+    "not": "Herhangi bir merkezden başvurup pasaportunu aynı merkezden alabilirsin. Konsolosluk yardım hattı: +90 212 373 58 03. Yaz sezonunda randevuyu erken al."
+  },
+  "ucretler": [
+    {
+      "kalem": "Vize harcı (12 yaş ve üstü)",
+      "tutar": "90 €",
+      "not": "Ret durumunda iade edilmez"
+    },
+    {
+      "kalem": "Vize harcı (6-11 yaş)",
+      "tutar": "45 €",
+      "not": ""
+    },
+    {
+      "kalem": "Vize harcı (0-5 yaş)",
+      "tutar": "Ücretsiz",
+      "not": ""
+    },
+    {
+      "kalem": "VFS hizmet bedeli",
+      "tutar": "30 €",
+      "not": "Nakit euro"
+    },
+    {
+      "kalem": "İsteğe bağlı: kurye",
+      "tutar": "12 €",
+      "not": "Zorunlu değil"
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "Turistik",
+      "aciklama": "Malta ana varış noktan olan gezi amaçlı kısa süreli Schengen vizesi."
+    },
+    {
+      "ad": "Aile / arkadaş ziyareti",
+      "aciklama": "Malta'da yaşayan bir yakının davetiyle; davet mektubu ve davet edenin kimlik/oturum belgesi istenir."
+    },
+    {
+      "ad": "Ticari",
+      "aciklama": "Fuar, toplantı, iş görüşmesi; davet eden şirketin yazısı ve şirket evrakı gerekir."
+    },
+    {
+      "ad": "Kısa dil kursu",
+      "aciklama": "90 güne kadar süren dil kursları için Schengen C vizesiyle başvurulur; okul kayıt belgesi ve konaklama belgesi istenir."
+    },
+    {
+      "ad": "Uzun süreli (D tipi)",
+      "aciklama": "Öğrenim, çalışma, aile birleşimi gibi 90 günü aşan kalışlar için ayrı süreç ve evrak listesi var."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Evet",
+    "metin": "Evet. AB'nin Temmuz 2025'te Türk vatandaşları için kabul ettiği kaskad kuralı Malta başvurularında da geçerli: son 3 yıl içinde iki Schengen vizesi alıp kurallara uygun kullandıysan 1 yıl geçerli çok girişli vize verilebiliyor; bunu da düzgün kullanırsan sırasıyla 3 ve 5 yıllık çok girişli vizeye geçilebiliyor (pasaportunun süresi yetiyorsa). Her durumda 180 günde 90 gün kuralı geçerli ve son karar temsilciliğindir."
+  },
+  "ipuclari": [
+    "Malta'ya giden çoğu kişi dil okulu için gidiyor; kurs 90 günü aşıyorsa Schengen vizesi değil D tipi ulusal vize gerekir.",
+    "Yaz sezonunda randevu haftalarca sonraya kalabiliyor; en az 2 ay önceden planla.",
+    "VFS'ye nakit euro götür, kart geçmiyor.",
+    "Formdaki tarihlerle uçak ve otel rezervasyonları birebir aynı olsun; tutarsızlık en sık ret sebeplerinden.",
+    "Schengen'e girişte artık Giriş/Çıkış Sistemi (EES) ile parmak izi ve yüz fotoğrafın alınıyor; ilk girişte sırada biraz daha uzun bekleyebilirsin."
+  ],
+  "sss": [
+    {
+      "soru": "Malta vizesi kaç günde çıkar?",
+      "cevap": "Kural olarak 15 takvim günü içinde karar verilir; ek inceleme gerekirse 45 güne kadar uzayabilir. Dosyanın İstanbul'a gönderilme süresi buna eklenir."
+    },
+    {
+      "soru": "Malta vize ücreti ne kadar?",
+      "cevap": "12 yaş ve üstü için harç 90 €, 6-11 yaş için 45 €, 6 yaş altı ücretsiz. Üstüne 30 € VFS hizmet bedeli eklenir."
+    },
+    {
+      "soru": "Malta vizesiyle diğer Schengen ülkelerine gidebilir miyim?",
+      "cevap": "Evet. Malta için verilen Schengen vizesiyle geçerlilik süresi içinde tüm Schengen ülkelerine gidebilirsin; ancak ana varış noktan Malta olmalı."
+    },
+    {
+      "soru": "Malta dil okulu için hangi vizeyi almalıyım?",
+      "cevap": "Kurs 90 günü aşmıyorsa Schengen C vizesi yeterli. Daha uzun kurslar için D tipi ulusal vize gerekir; bunu konsolosluk değil Malta'nın Identità kurumu yürütür."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Malta İstanbul Başkonsolosluğu: vize bilgisi",
+      "url": "https://missions.foreign.gov.mt/?p=9017"
+    },
+    {
+      "ad": "VFS Global Malta Türkiye",
+      "url": "https://www.vfsglobal.com/one-pager/malta/turkey/english/index.html"
+    },
+    {
+      "ad": "AB Türkiye Delegasyonu: Türk vatandaşları için daha elverişli Schengen vize kuralları",
+      "url": "https://www.eeas.europa.eu/delegations/t%C3%BCrkiye/schengen-vizesine-ba%C5%9Fvuran-t%C3%BCrk-vatanda%C5%9Flar%C4%B1-i%C3%A7in-daha-elveri%C5%9Fli-vize-kurallar%C4%B1_tr"
+    },
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

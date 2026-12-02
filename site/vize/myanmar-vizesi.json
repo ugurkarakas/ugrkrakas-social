@@ -1,0 +1,70 @@
+{
+  "slug": "myanmar-vizesi",
+  "ulke": "Myanmar",
+  "ulke_en": "Myanmar",
+  "iso": "MM",
+  "bolge": "Asya",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "e-vize",
+  "seyahat_uyarisi": "Dışişleri, olağanüstü hal ve çatışmalar nedeniyle zorunlu olmadıkça Myanmar'a seyahat edilmemesini öneriyor; sınır bölgelerinde sahte iş teklifiyle kandırılıp alıkonulan vatandaşlar olduğu konusunda da uyarıyor.",
+  "seo_baslik": "Myanmar Vizesi 2026: Turistik E-Vize, Kurallar, Uyarılar",
+  "seo_aciklama": "Myanmar vizesi nasıl alınır? 28 gün kalışlı turistik e-vize, giriş yapılabilen havalimanları, işlem süresi ve T.C. Dışişleri'nin güncel seyahat uyarısı.",
+  "ozet": "Myanmar'a umuma mahsus pasaportla vizeyle giriliyor; turistik ziyaret için resmi portaldan tek girişli e-vize alınabiliyor. E-vize 28 gün kalış sağlıyor ve yalnızca belirli havalimanları ile bir kara kapısında geçerli. Dışişleri zorunlu olmadıkça ülkeye gidilmemesini öneriyor.",
+  "hizli": {
+    "vize_tipi": "Turistik e-vize (tek giriş)",
+    "kalis": "Varıştan itibaren 28 gün",
+    "islem_suresi": "En az 3 iş günü",
+    "ucret": "Güncel tutar resmi portalda",
+    "basvuru": "Çevrim içi, Myanmar e-vize portalı",
+    "en_erken_basvuru": "Onay mektubu 90 gün geçerli"
+  },
+  "surec": [
+    { "baslik": "Seyahat uyarısını oku", "metin": "Dışişleri'nin Myanmar duyurusunu oku; bazı bölgelerde sıkıyönetim ve sokağa çıkma yasağı var, iller arası turistik olmayan seyahat izne bağlı." },
+    { "baslik": "Resmi portaldan başvur", "metin": "Myanmar e-vize portalında turistik vize formunu doldur, pasaport ve fotoğrafını yükle, ücreti öde." },
+    { "baslik": "Onay mektubunu bekle", "metin": "Ödeme onayından sonra en az 3 iş günü sürer. Onay mektubu 90 gün geçerli; süresi dolmuşsa girişe izin verilmez." },
+    { "baslik": "Doğru kapıdan gir", "metin": "E-vize yalnızca Yangon, Mandalay ve Nay Pyi Taw havalimanları ile Kawthaung kara kapısında geçerli. Deniz yoluyla girişte e-vize kullanılamaz." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "Pasaport: en az 6 ay geçerli",
+      "Dijital vesikalık fotoğraf",
+      "E-vize onay mektubunun çıktısı",
+      "Dönüş bileti ve konaklama bilgisi"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Myanmar Göç ve Nüfus Bakanlığı e-vize portalı",
+    "url": "https://evisa.moip.gov.mm",
+    "merkezler": ["Çevrim içi"],
+    "not": "Ücret iade edilmez. Turistik olmayan amaçlar (iş, insani yardım) için ayrı vize ve izin gerekir."
+  },
+  "ucretler": [
+    { "kalem": "Turistik e-vize", "tutar": "Resmi portalda", "not": "İade edilmez" }
+  ],
+  "vize_turleri": [
+    { "ad": "Turistik e-vize", "aciklama": "28 gün, tek giriş; yalnızca turizm amaçlı." },
+    { "ad": "Diğer vizeler", "aciklama": "İş, insani yardım ve diğer amaçlar için ayrı başvuru ve Myanmar makamlarının ön onayı gerekir." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Hayır",
+    "metin": "Turistik e-vize tek girişli ve 28 gün kalışlı. Çok girişli ya da uzun süreli turistik vize seçeneği yok."
+  },
+  "ipuclari": [
+    "Sosyal medyada ya da internette gelen Myanmar, Tayland sınırı bağlantılı iş tekliflerine itibar etme; Dışişleri bu yolla alıkonulan vatandaşlar konusunda uyarıyor.",
+    "Gitmeden önce Türkiye'nin Yangon Büyükelçiliği'nin iletişim bilgilerini kaydet.",
+    "Bölgesel sokağa çıkma saatleri değişebiliyor; otelinle düzenli iletişimde ol."
+  ],
+  "sss": [
+    { "soru": "Myanmar'a e-vize ile gidilebilir mi?", "cevap": "Evet, turistik ziyaret için. E-vize 28 gün kalış sağlar ve yalnızca belirlenmiş havalimanları ile Kawthaung kara kapısında geçerlidir." },
+    { "soru": "Myanmar'a gitmek güvenli mi?", "cevap": "Dışişleri olağanüstü hal, çatışmalar ve protestolar nedeniyle zorunlu olmadıkça seyahat edilmemesini öneriyor." },
+    { "soru": "Myanmar e-vizesi kaç günde çıkar?", "cevap": "Ödeme onayından itibaren en az 3 iş günü." }
+  ],
+  "kaynaklar": [
+    { "ad": "T.C. Dışişleri: Myanmar'a seyahat edecek Türk vatandaşlarının dikkatine", "url": "https://www.mfa.gov.tr/myanmar-seyahat-edecek-turk-vatandaslarinin-dikkatine.tr.mfa" },
+    { "ad": "Myanmar Turizm Bakanlığı: e-vize başvurusu", "url": "https://tourism.gov.mm/en/e-visa" },
+    { "ad": "Myanmar e-vize portalı", "url": "https://evisa.moip.gov.mm" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

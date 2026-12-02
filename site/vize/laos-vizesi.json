@@ -1,0 +1,136 @@
+{
+  "slug": "laos-vizesi",
+  "ulke": "Laos",
+  "ulke_en": "Laos",
+  "iso": "LA",
+  "bolge": "Asya",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "e-vize",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Laos Vizesi 2026: E-Vize, Kapıda Vize, Ücret ve Kurallar",
+  "seo_aciklama": "Laos vizesi nasıl alınır? Resmi e-vize 50 USD, kapıda vize 40 USD, 30 gün kalış, e-vize kapıları ve 2026'dan beri zorunlu elektronik giriş formu.",
+  "ozet": "Laos'a umuma mahsus pasaportla vizeyle giriliyor. Resmi portal laoevisa.gov.la üzerinden e-vize alabilir ya da sınır kapısında vize alabilirsin; ikisi de 30 gün kalış sağlıyor. 1 Ocak 2026'dan beri tüm kapılarda elektronik giriş/çıkış formu da zorunlu.",
+  "hizli": {
+    "vize_tipi": "Turistik e-vize ya da kapıda vize (tek giriş)",
+    "kalis": "30 gün",
+    "islem_suresi": "E-vize 3 iş günü",
+    "ucret": "E-vize 50 USD, kapıda vize 40 USD",
+    "basvuru": "Çevrim içi (laoevisa.gov.la) ya da sınır kapısında",
+    "en_erken_basvuru": "E-vize onayından sonra 60 gün içinde giriş yapılmalı"
+  },
+  "surec": [
+    {
+      "baslik": "Giriş kapını kontrol et",
+      "metin": "E-vize yalnızca 9 kapıda geçerli: Vientiane Wattay, Luang Prabang ve Pakse havalimanları, Boten kara kapısı, Boten ve Khamsavath tren istasyonları ile Lao-Tayland Dostluk Köprüleri I, II ve IV."
+    },
+    {
+      "baslik": "E-vize başvurusu yap",
+      "metin": "laoevisa.gov.la'da formu doldur; pasaportun MRZ satırlarını gösteren kimlik sayfası taramasını ve 4x6 cm fotoğrafını yükle, ücreti kartla öde."
+    },
+    {
+      "baslik": "Onay mektubunu yazdır",
+      "metin": "E-vize 3 iş gününde sonuçlanır. Onay mektubunu yazdır; 60 gün içinde girmen gerekir."
+    },
+    {
+      "baslik": "Elektronik giriş formunu doldur",
+      "metin": "Girişten ya da çıkıştan 3 gün önce immigration.gov.la üzerinden elektronik giriş/çıkış formunu doldur."
+    },
+    {
+      "baslik": "Kapıda vize alacaksan hazırlıklı git",
+      "metin": "E-vize kapısı olmayan bir noktadan giriyorsan ya da e-vize almadıysan kapıda vize için pasaport, 2 fotoğraf ve 40 USD nakit hazırla."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "E-vize için",
+      "liste": [
+        "Pasaport kimlik sayfasının MRZ satırlarını gösteren taraması",
+        "4x6 cm, son 6 ayda çekilmiş dijital fotoğraf",
+        "Ödeme için kart"
+      ]
+    },
+    {
+      "grup": "Girişte",
+      "liste": [
+        "En az 6 ay geçerli pasaport",
+        "E-vize onay mektubu çıktısı ya da kapıda vize için 2 fotoğraf ve nakit USD",
+        "Elektronik giriş formu onayı"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "Laos resmi e-vize portalı",
+    "url": "https://laoevisa.gov.la/info",
+    "merkezler": [
+      "Çevrim içi",
+      "Sınır kapıları"
+    ],
+    "not": "Randevu gerekmez. E-vize ücreti hiçbir koşulda iade edilmiyor; e-vize hizmeti olmayan bir kapıdan girersen orada ayrıca kapıda vize ödemen gerekir."
+  },
+  "ucretler": [
+    {
+      "kalem": "E-vize",
+      "tutar": "50 USD",
+      "not": "İade edilmez"
+    },
+    {
+      "kalem": "Kapıda vize (30 gün, tek giriş)",
+      "tutar": "40 USD",
+      "not": "Nakit; 2 fotoğraf gerekir"
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "Turistik e-vize",
+      "aciklama": "30 gün, tek giriş; yalnızca belirlenmiş 9 kapıda geçerli."
+    },
+    {
+      "ad": "Kapıda vize",
+      "aciklama": "Sınır kapılarında verilen 30 günlük tek girişli vize."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Hayır",
+    "metin": "Turistik vizeler 30 gün ve tek girişli. Laos'tan çıkıp tekrar gireceksen yeni vize alman gerekir; çok girişli ya da 1 yıllık turistik vize yok."
+  },
+  "ipuclari": [
+    "Vientiane ile Çin sınırı arasında Lao-Çin demiryolu kullanılıyor; Boten istasyonu e-vize kapıları arasında.",
+    "Kapıda vize için yanında temiz, yeni basım dolar banknotları ve fotoğraf bulundur.",
+    "E-vize alıp e-vize kapısı olmayan bir noktadan girersen ikinci kez ödeme yaparsın; rotanı kapılara göre kur.",
+    "Elektronik giriş formunu son güne bırakma; 3 gün önceden doldurulması isteniyor."
+  ],
+  "sss": [
+    {
+      "soru": "Laos vizesi kapıda alınır mı?",
+      "cevap": "Evet. Dışişleri'ne göre sınır kapılarında 40 USD karşılığında 30 günlük tek girişli vize veriliyor; pasaport ve 2 fotoğraf yeterli."
+    },
+    {
+      "soru": "Laos e-vizesi kaç günde çıkar?",
+      "cevap": "Eksiksiz başvuru ve ödemeden sonra 3 iş günü içinde. Laos saatiyle öğleden sonra gelen başvurular ertesi gün işleme alınıyor."
+    },
+    {
+      "soru": "Laos'ta kaç gün kalabilirim?",
+      "cevap": "E-vize ve kapıda vizeyle 30 gün."
+    },
+    {
+      "soru": "Laos'a girişte form doldurmak gerekiyor mu?",
+      "cevap": "Evet, 1 Ocak 2026'dan beri tüm kapılarda elektronik giriş/çıkış formu zorunlu; girişten 3 gün önce doldurman isteniyor."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Laos resmi e-vize portalı: bilgi",
+      "url": "https://laoevisa.gov.la/info"
+    },
+    {
+      "ad": "Laos resmi e-vize portalı: sıkça sorulan sorular",
+      "url": "https://laoevisa.gov.la/faq"
+    },
+    {
+      "ad": "T.C. Dışişleri: Laos'a seyahat edecek Türk vatandaşlarının dikkatine",
+      "url": "https://www.mfa.gov.tr/laos-seyahat-edecek-turk-vatandaslarinin-dikkatine.tr.mfa"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

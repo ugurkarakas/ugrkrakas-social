@@ -1,0 +1,73 @@
+{
+  "slug": "gine-vizesi",
+  "ulke": "Gine",
+  "ulke_en": "Guinea",
+  "iso": "GN",
+  "bolge": "Afrika",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "e-vize",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Gine Vizesi 2026: E-Vize Başvurusu, Ücret ve Belgeler",
+  "seo_aciklama": "Gine (Konakri) vizesi nasıl alınır? Resmi e-vize portalında başvuru, giriş izin mektubu, Konakri havalimanında biyometrik kayıt, ücret ve gerekli belgeler.",
+  "ozet": "Gine'ye gitmek için vize gerekiyor. Başvuruyu Gine Sınır Polisi'nin (DCPAF) resmi e-vize portalından yapıyorsun; onaylanınca giriş izin mektubu geliyor ve vize Konakri'ye varışta biyometrik kayıtla tamamlanıyor.",
+  "hizli": {
+    "vize_tipi": "E-vize (onay mektubu + varışta biyometrik kayıt)",
+    "kalis": "Resmi portalda seçtiğin vizeye göre",
+    "islem_suresi": "Resmi portalda belirtilir",
+    "ucret": "Turistik e-vize yaklaşık 150 USD",
+    "basvuru": "Çevrim içi, paf.gov.gn/visa",
+    "en_erken_basvuru": ""
+  },
+  "surec": [
+    { "baslik": "Çevrim içi başvuru", "metin": "paf.gov.gn/visa adresinden formu doldur, pasaport sayfanı ve fotoğrafını yükle." },
+    { "baslik": "Ücreti öde", "metin": "Ücreti çevrim içi öde. Başvuru reddedilse de ücret iade edilmiyor." },
+    { "baslik": "Giriş izin mektubunu al", "metin": "Onaylanırsa e-postana vize giriş mektubu (Entry Visa Letter) gelir. Çıktısını al; havayolu biniş sırasında isteyebilir." },
+    { "baslik": "Konakri'de biyometrik kayıt", "metin": "Havalimanında mektubunu göster, parmak izi ve fotoğrafın alınsın; vize pasaportuna işlenir." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "Girişten sonra en az 6 ay geçerli pasaport",
+      "Vesikalık fotoğraf",
+      "Gidiş-dönüş uçak bileti",
+      "Otel rezervasyonu ya da davet mektubu",
+      "Uluslararası sarı humma aşı kartı",
+      "Onaylı vize giriş mektubunun çıktısı"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Gine Sınır Polisi (DCPAF) e-vize portalı (resmi)",
+    "url": "https://www.paf.gov.gn/visa",
+    "merkezler": ["Çevrim içi", "Konakri Gbessia Havalimanı"],
+    "not": "Randevu gerekmez. Portal Chrome tarayıcıda daha sorunsuz çalışıyor."
+  },
+  "ucretler": [
+    { "kalem": "Turistik e-vize", "tutar": "Yaklaşık 150 USD", "not": "Güncel tutar resmi portalda; ret durumunda iade edilmez" },
+    { "kalem": "Transit vize", "tutar": "Yaklaşık 50 USD", "not": "En fazla 3 gün" }
+  ],
+  "vize_turleri": [
+    { "ad": "Turistik e-vize", "aciklama": "Gezi ve ziyaret için; önceden onay mektubu, varışta biyometrik kayıt." },
+    { "ad": "Transit", "aciklama": "En fazla 3 günlük geçiş için; önceden onay gerekir." },
+    { "ad": "Uzun süreli", "aciklama": "Çalışma, iş, aile, öğrenim; Gine makamlarından ayrı izin gerekir." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Mümkün",
+    "metin": "Turistik e-vize kısa kalış içindir. Çalışma, ticari faaliyet, aile ya da öğrenim için uzun süreli vize türleri var; bunlar için Gine Sınır Polisi'ne ve ilgili bakanlıklara ayrıca başvurman gerekiyor."
+  },
+  "ipuclari": [
+    "Onay mektubunun çıktısını mutlaka yanında taşı; havalimanında vize bu belgeyle veriliyor.",
+    "Ücret iade edilmediği için pasaport bilgilerini göndermeden önce iki kez kontrol et.",
+    "Sarı humma aşı kartı girişte kontrol ediliyor."
+  ],
+  "sss": [
+    { "soru": "Gine vizesi nasıl alınır?", "cevap": "Resmi e-vize portalı paf.gov.gn/visa üzerinden başvurup ödeme yaparsın. Onay mektubu gelince Konakri'de biyometrik kayıtla vize verilir." },
+    { "soru": "Gine vize ücreti ne kadar?", "cevap": "Turistik e-vize yaklaşık 150 USD. Kesin tutarı başvuru sırasında portalda gör." },
+    { "soru": "Gine ile Ekvator Ginesi ve Gine-Bissau aynı vize mi?", "cevap": "Hayır, üçü ayrı ülke ve vizeleri ayrı. Bu sayfa Konakri merkezli Gine Cumhuriyeti içindir." }
+  ],
+  "kaynaklar": [
+    { "ad": "Gine e-vize portalı, DCPAF (resmi)", "url": "https://www.paf.gov.gn/visa" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" },
+    { "ad": "Visa Atlas: Gine vize yolları (destek kaynak)", "url": "https://visaatlas.org/visas/guinea" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

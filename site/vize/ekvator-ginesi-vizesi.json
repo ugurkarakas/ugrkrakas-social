@@ -1,0 +1,76 @@
+{
+  "slug": "ekvator-ginesi-vizesi",
+  "ulke": "Ekvator Ginesi",
+  "ulke_en": "Equatorial Guinea",
+  "iso": "GQ",
+  "bolge": "Afrika",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "e-vize",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Ekvator Ginesi Vizesi 2026: E-vize Başvurusu ve Ücreti",
+  "seo_aciklama": "Ekvator Ginesi e-vizesi nasıl alınır? VFS üzerinden çevrim içi başvuru, 50 USD harç + 25 USD hizmet bedeli, 24-72 saatte ön onay ve Malabo girişi şartları.",
+  "ozet": "Ekvator Ginesi Temmuz 2023'ten beri turistik ve iş vizelerini e-vize olarak veriyor; başvuru VFS Global'in işlettiği resmi portaldan yapılıyor. Ücret 50 USD harç ve 25 USD hizmet bedeli, ön onay genellikle 24-72 saatte geliyor. E-vizeyle giriş şu an yalnızca Malabo havalimanından yapılıyor.",
+  "hizli": {
+    "vize_tipi": "E-vize (turistik ya da iş, genellikle tek giriş)",
+    "kalis": "Onay belgesinde yazan süre kadar",
+    "islem_suresi": "Genellikle 24-72 saat",
+    "ucret": "50 USD harç + 25 USD hizmet bedeli + vergiler",
+    "basvuru": "Çevrim içi (VFS Global e-vize portalı)",
+    "en_erken_basvuru": "Seyahatten en az 1-2 hafta önce"
+  },
+  "surec": [
+    { "baslik": "Kontrol listesini incele", "metin": "Resmi e-vize bilgi sayfasında turistik ve iş vizesi için ayrı evrak listesi var; seyahat amacına uygun olanı seç." },
+    { "baslik": "Çevrim içi formu doldur", "metin": "VFS'nin Ekvator Ginesi e-vize portalında hesap aç, formu doldur ve belgeleri yükle. Başvuruda kullandığın pasaportla seyahat etmelisin." },
+    { "baslik": "Ücreti öde", "metin": "Toplam 75 USD (50 USD harç + 25 USD hizmet bedeli) ve vergiler kartla, dolar üzerinden ödenir; iade edilmez." },
+    { "baslik": "Ön onayı yazdır ve Malabo'ya uç", "metin": "Onay e-postayla gelir. Çıktısını, sarıhumma aşı kartını ve diğer belgeleri yanına al; e-vizeyle şu an yalnızca Malabo Havalimanı'ndan giriş yapılabiliyor." }
+  ],
+  "evraklar": [
+    { "grup": "Turistik başvuru", "liste": [
+      "En az 6 ay geçerli pasaport (taraması)",
+      "Vesikalık fotoğraf",
+      "Otel rezervasyonu",
+      "Seyahat sağlık sigortası",
+      "Son 3 aya ait kaşeli banka hesap dökümü",
+      "Uçak rezervasyonu",
+      "Sarıhumma aşı kartı (aslı girişte)"
+    ] },
+    { "grup": "İş başvurusu için ek", "liste": [
+      "Ekvator Ginesi'nden şirket antetli davet ya da iş yazısı"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "VFS Global (Ekvator Ginesi resmi e-vize hizmeti)",
+    "url": "https://egonline.vfsevisa.com/gnq/en/on-boarding",
+    "merkezler": ["Çevrim içi"],
+    "not": "Randevu ya da büyükelçiliğe gitmek gerekmiyor. Ücret, evrak listesi ve sık sorulan sorular equatorialguinea-evisa.com/information adresinde."
+  },
+  "ucretler": [
+    { "kalem": "E-vize harcı", "tutar": "50 USD", "not": "İade edilmez" },
+    { "kalem": "VFS hizmet bedeli", "tutar": "25 USD", "not": "Vergiler ve kart kur farkı ayrıca yansıyabilir" }
+  ],
+  "vize_turleri": [
+    { "ad": "Turistik e-vize", "aciklama": "Gezi amaçlı kısa ziyaretler için, genellikle tek girişli." },
+    { "ad": "İş e-vizesi", "aciklama": "Toplantı, iş görüşmesi için; davet yazısı gerekir." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Hayır",
+    "metin": "E-vizeler genellikle tek girişli ve kısa süreli. Uzun süreli kalış ya da çalışma için Ekvator Ginesi makamlarından ayrı izin gerekiyor."
+  },
+  "ipuclari": [
+    "Ön onay girişi garanti etmiyor; son kararı Malabo'daki sınır görevlisi veriyor, tüm belgelerin aslını yanında taşı.",
+    "Bata ya da başka bir şehre doğrudan uçacaksan önce e-vize girişinin orada mümkün olup olmadığını kontrol et.",
+    "Sarıhumma aşı kartın olmadan yola çıkma."
+  ],
+  "sss": [
+    { "soru": "Ekvator Ginesi vizesi nereden alınır?", "cevap": "Çevrim içi olarak, VFS Global'in işlettiği resmi e-vize portalından. Büyükelçiliğe gitmen gerekmiyor." },
+    { "soru": "Ekvator Ginesi e-vize ücreti ne kadar?", "cevap": "50 USD harç ve 25 USD VFS hizmet bedeli, toplam 75 USD artı vergiler." },
+    { "soru": "Ekvator Ginesi e-vizesi kaç günde çıkar?", "cevap": "Belgeler eksiksizse ön onay genellikle 24-72 saat içinde geliyor; ek belge istenirse uzayabiliyor." }
+  ],
+  "kaynaklar": [
+    { "ad": "Ekvator Ginesi e-vize bilgi sayfası (resmi)", "url": "https://equatorialguinea-evisa.com/information" },
+    { "ad": "VFS Global: Ekvator Ginesi e-vize duyurusu (2023)", "url": "https://www.vfsglobal.com/en/PDF/media-releases/2023/MR_20230619_EquitorialGuineaevisadraft.pdf" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

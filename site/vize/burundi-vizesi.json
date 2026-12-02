@@ -1,0 +1,71 @@
+{
+  "slug": "burundi-vizesi",
+  "ulke": "Burundi",
+  "ulke_en": "Burundi",
+  "iso": "BI",
+  "bolge": "Afrika",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "e-vize",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Burundi Vizesi 2026: Çevrim İçi Ön Onay ve Havalimanı Vizesi",
+  "seo_aciklama": "Burundi'ye Türk vatandaşları nasıl girer? Göç idaresi portalından ön onay, Bujumbura'da 1 aylık vize için yaklaşık 90 USD, sarıhumma aşı şartı ve belgeler.",
+  "ozet": "Burundi'ye girmek için önce Göç Genel Komiserliği'nin (CGM) çevrim içi portalından 'havalimanı giriş vizesi' başvurusu yapıp onay belgesi alıyorsun; vize, Bujumbura havalimanında pasaportuna işleniyor. Bir aylık vize yaklaşık 90 USD; sarıhumma aşı sertifikası zorunlu.",
+  "hizli": {
+    "vize_tipi": "Havalimanı giriş vizesi (çevrim içi ön onaylı)",
+    "kalis": "1 ay",
+    "islem_suresi": "Birkaç iş günü; en az 2 hafta önce başvur",
+    "ucret": "1 aylık vize yaklaşık 90 USD",
+    "basvuru": "Çevrim içi, migration.gov.bi",
+    "en_erken_basvuru": "Seyahatten 2-3 hafta önce"
+  },
+  "surec": [
+    { "baslik": "CGM portalında başvur", "metin": "Burundi Göç Genel Komiserliği'nin sitesinde (migration.gov.bi) havalimanı giriş vizesi formunu seç; kişisel, pasaport ve konaklama bilgilerini doldur." },
+    { "baslik": "Belgeleri yükle", "metin": "Pasaport taraması, fotoğraf, otel rezervasyonu ya da ev sahibi bilgisi ve seyahat tarihlerini yükle." },
+    { "baslik": "Onay belgesini al", "metin": "Başvurunu portalın takip bölümünden izleyebilirsin. Onaylanınca gelen belge vizenin kendisi değil, girişte vizeyi almanı sağlayan doğrulama belgesidir." },
+    { "baslik": "Bujumbura'da vizeyi al", "metin": "Melchior Ndadaye Havalimanı'nda onay belgesini ve sarıhumma aşı kartını göster, ücreti (çevrim içi ödemediysen nakit) öde; vize pasaportuna işlenir." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "Girişten itibaren en az 6 ay geçerli, en az bir boş sayfası olan pasaport",
+      "Biyometrik fotoğraf",
+      "Otel rezervasyonu ya da davet eden kişinin bilgileri",
+      "Gidiş-dönüş uçak rezervasyonu",
+      "CGM onay belgesi (çıktı)",
+      "Sarıhumma aşı sertifikası (zorunlu)"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Burundi Göç Genel Komiserliği (CGM)",
+    "url": "https://migration.gov.bi/",
+    "merkezler": ["Çevrim içi", "Bujumbura Havalimanı"],
+    "not": "Randevu gerekmez. Ücreti çevrim içi ya da varışta nakit dolarla ödeyebiliyorsun; güncel tutarı formda kontrol et."
+  },
+  "ucretler": [
+    { "kalem": "1 aylık giriş vizesi", "tutar": "Yaklaşık 90 USD", "not": "İngiltere Dışişleri'ne göre çevrim içi ya da varışta nakit ödenebiliyor; iade edilmez" }
+  ],
+  "vize_turleri": [
+    { "ad": "Havalimanı giriş vizesi", "aciklama": "Turistik ve kısa iş ziyaretleri için 1 aylık vize." },
+    { "ad": "Transit vize", "aciklama": "Burundi üzerinden başka ülkeye geçenler için ayrı kategori; aynı portaldan başvurulur." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Hayır",
+    "metin": "Turistler için standart seçenek 1 aylık vize. Daha uzun kalış ya da çalışma için Bujumbura'daki göç idaresine ayrıca başvurman gerekir."
+  },
+  "ipuclari": [
+    "Sarıhumma aşısını en az 10 gün önce yaptır; sertifika olmadan giriş yapamazsın.",
+    "Ücreti nakit ödeyeceksen yıpranmamış dolar banknot götür.",
+    "Ruanda ya da Tanzanya'dan karayoluyla gireceksen sınır kapısında vize işleminin yapılıp yapılmadığını önceden CGM'den teyit et."
+  ],
+  "sss": [
+    { "soru": "Burundi kapıda vize veriyor mu?", "cevap": "Vize Bujumbura havalimanında pasaporta işleniyor, ama önce çevrim içi başvuru yapıp onay belgesi alman gerekiyor. Onay belgesi olmadan kapıda vize alamazsın." },
+    { "soru": "Burundi vizesi ne kadar?", "cevap": "1 aylık vize yaklaşık 90 USD. Güncel tutar başvuru formunda gösteriliyor." },
+    { "soru": "Burundi'ye sarıhumma aşısı gerekli mi?", "cevap": "Evet, girişte sarıhumma aşı sertifikası zorunlu." }
+  ],
+  "kaynaklar": [
+    { "ad": "Burundi Göç Genel Komiserliği (resmi)", "url": "https://migration.gov.bi/" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" },
+    { "ad": "GOV.UK: Burundi giriş şartları", "url": "https://www.gov.uk/foreign-travel-advice/burundi/entry-requirements" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

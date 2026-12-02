@@ -1,0 +1,120 @@
+{
+  "slug": "maldivler-vizesi",
+  "ulke": "Maldivler",
+  "ulke_en": "Maldives",
+  "iso": "MV",
+  "bolge": "Asya",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "kapida",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Maldivler Vizesi 2026: Ücretsiz Kapıda Vize ve IMUGA",
+  "seo_aciklama": "Maldivler vizesi nasıl alınır? Havalimanında ücretsiz 30 günlük kapıda vize, zorunlu IMUGA yolcu beyanı (uçuştan 96 saat içinde) ve gerekli belgeler.",
+  "ozet": "Maldivler resmi olarak vize istiyor ama vizeyi havalimanında ücretsiz veriyor: Dışişleri'ne göre sınır kapılarında 30 günlük vize ücretsiz düzenleniyor. Girişte onaylı otel rezervasyonu, dönüş bileti ve yeterli para göstermen, ayrıca uçuştan önceki 96 saat içinde IMUGA yolcu beyanını doldurman gerekiyor.",
+  "hizli": {
+    "vize_tipi": "Kapıda turist vizesi",
+    "kalis": "30 gün",
+    "islem_suresi": "Varışta aynı gün",
+    "ucret": "Ücretsiz",
+    "basvuru": "Varışta (Velana Uluslararası Havalimanı, Male)",
+    "en_erken_basvuru": "IMUGA beyanı uçuştan önceki 96 saat içinde"
+  },
+  "surec": [
+    {
+      "baslik": "Konaklamanı ayarla",
+      "metin": "Girişte onaylı otel ya da resort rezervasyonu göstermen isteniyor."
+    },
+    {
+      "baslik": "IMUGA beyanını doldur",
+      "metin": "Uçuşundan önceki 96 saat içinde imuga.immigration.gov.mv üzerinden yolcu beyanını doldur; daha erken yapılan beyan geçersiz sayılıyor. Çocuklar dahil her yolcu için ayrı beyan gerekiyor."
+    },
+    {
+      "baslik": "Belgelerini yanına al",
+      "metin": "Pasaport, dönüş bileti, otel rezervasyonu ve kalış süresine yetecek para."
+    },
+    {
+      "baslik": "Varışta vizeni al",
+      "metin": "Pasaport kontrolünde 30 günlük vize ücretsiz olarak işlenir. Daha uzun kalacaksan ülkede Göç Dairesi'nden uzatma isteyebilirsin."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "Herkes için",
+      "liste": [
+        "Pasaport: en az 6 ay geçerli",
+        "Dönüş ya da devam bileti",
+        "Onaylı otel ya da resort rezervasyonu",
+        "Kalış süresine yetecek maddi imkân",
+        "IMUGA yolcu beyanı"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "Maldivler Göç Dairesi (IMUGA)",
+    "url": "https://imuga.immigration.gov.mv/traveller",
+    "merkezler": [
+      "Varışta, Male Velana Havalimanı"
+    ],
+    "not": "Randevu ve ön başvuru yok. IMUGA ücretsizdir; beyan için ücret isteyen siteler aracıdır."
+  },
+  "ucretler": [
+    {
+      "kalem": "Kapıda turist vizesi (30 gün)",
+      "tutar": "Ücretsiz",
+      "not": ""
+    },
+    {
+      "kalem": "IMUGA yolcu beyanı",
+      "tutar": "Ücretsiz",
+      "not": ""
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "Kapıda turist vizesi",
+      "aciklama": "30 gün; ülkede uzatılabilir."
+    },
+    {
+      "ad": "Çalışma ve iş vizeleri",
+      "aciklama": "Maldivler'deki işverenin başvurusuyla ayrı süreç."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Hayır",
+    "metin": "Turist vizesi 30 gün ve ücretsiz; Göç Dairesi'nden uzatma istenebiliyor. 1 yıllık turist vizesi yok."
+  },
+  "ipuclari": [
+    "IMUGA'yı uçuştan bir gün önce doldurmak en güvenlisi; 96 saatten önce doldurulanlar geçersiz.",
+    "Resort transferleri (deniz uçağı, sürat teknesi) ayrıca ücretli; rezervasyonda bunu da netleştir.",
+    "Sri Lanka ile birleştireceksen Sri Lanka'nın ücretsiz ETA'sının çift giriş hakkını kullanabilirsin."
+  ],
+  "sss": [
+    {
+      "soru": "Maldivler vize istiyor mu?",
+      "cevap": "Resmi olarak evet, ama vize havalimanında ücretsiz ve 30 günlük veriliyor; önceden başvuru gerekmiyor."
+    },
+    {
+      "soru": "IMUGA zorunlu mu?",
+      "cevap": "Evet, yaş ve uyruk fark etmeksizin herkes için; uçuştan önceki 96 saat içinde doldurulmalı."
+    },
+    {
+      "soru": "Maldivler'de kaç gün kalabilirim?",
+      "cevap": "Kapıda vizeyle 30 gün; ülkede uzatma başvurusu yapılabiliyor."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"
+    },
+    {
+      "ad": "Maldivler Göç Dairesi: IMUGA yolcu beyanı (resmi)",
+      "url": "https://imuga.immigration.gov.mv/traveller"
+    },
+    {
+      "ad": "Wego: IMUGA yolcu beyanı rehberi 2026",
+      "url": "https://blog.wego.com/imuga/"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

@@ -1,0 +1,93 @@
+{
+  "slug": "kenya-vizesi",
+  "ulke": "Kenya",
+  "ulke_en": "Kenya",
+  "iso": "KE",
+  "bolge": "Afrika",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "eta",
+  "seyahat_uyarisi": "Dışişleri, zorunlu olmadıkça Somali sınırındaki Mandera, Garissa, Lamu ve Tana River bölgelerine gidilmemesini tavsiye ediyor.",
+  "seo_baslik": "Kenya Vizesi 2026: eTA Başvurusu, Ücret ve Zorunlu Sigorta",
+  "seo_aciklama": "Kenya'ya gitmek için eTA nasıl alınır? 30 USD'den başlayan ücret, 3 iş günü işlem süresi, Ekim 2026'dan beri zorunlu sağlık sigortası ve safari ipuçları.",
+  "ozet": "Kenya klasik vize yerine Elektronik Seyahat İzni (eTA) istiyor; başvuru tamamen çevrim içi, etakenya.go.ke üzerinden yapılıyor. Ücret 30 USD'den başlıyor, karar genellikle 3 iş gününde çıkıyor. Ekim 2026'dan beri Kenya'nın kendi kurumlarından alınan bir sağlık sigortası da zorunlu.",
+  "hizli": {
+    "vize_tipi": "Elektronik Seyahat İzni (eTA)",
+    "kalis": "Giriş noktasında belirlenir, turistik ziyarette genellikle 90 güne kadar",
+    "islem_suresi": "Genellikle 3 iş günü; ekspres seçenekle hemen",
+    "ucret": "eTA 30 USD'den başlar + zorunlu sigorta yaklaşık 44 USD",
+    "basvuru": "Çevrim içi, etakenya.go.ke",
+    "en_erken_basvuru": "eTA verildiği tarihten itibaren 90 gün içinde kullanılmalı; uçuştan 1-2 hafta önce başvurmak yeterli"
+  },
+  "surec": [
+    { "baslik": "Belgeleri hazırla", "metin": "En az 6 ay geçerli ve en az bir boş sayfası olan pasaport, selfie ya da vesikalık fotoğraf, uçuş planı (giriş ve çıkış), konaklama rezervasyonu ve kart bilgilerini hazır et." },
+    { "baslik": "etakenya.go.ke'de başvur", "metin": "Resmi portalda hesap aç, formu doldur ve belgeleri yükle. Safari turuna katılıyorsan tur şirketinin programını ve konaklama yerlerini girmek işini kolaylaştırır." },
+    { "baslik": "Ücreti ve sigortayı öde", "metin": "eTA ücreti normal işlemde 30 USD'den başlıyor; ekspres işlem için yaklaşık 100 USD ek ödeniyor. Geçerli bir Kenya sigortan yoksa portal sana zorunlu seyahat sağlık sigortasını da satın aldırır." },
+    { "baslik": "Onayı bekle", "metin": "Başvurular genellikle 3 iş gününde sonuçlanıyor, ek inceleme gerekirse uzayabiliyor. Onay gelmeden iade edilemeyen bilet alma." },
+    { "baslik": "eTA ve sigorta belgesini yanına al", "metin": "Onaylanan eTA'yı ve sigorta poliçesini çıktı ya da telefonda yanında taşı; havayolu biniş sırasında, Kenya polisi girişte kontrol ediyor." },
+    { "baslik": "Girişte kalış süresini kontrol et", "metin": "Kaç gün kalabileceğine giriş noktasındaki görevli karar verir. Pasaportuna basılan damgadaki süreyi kontrol et; uzatma gerekiyorsa Nairobi'deki göç idaresine başvurman gerekir." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "Kenya'ya girişte en az 6 ay geçerli, en az bir boş sayfası olan pasaport",
+      "Selfie ya da vesikalık fotoğraf",
+      "E-posta adresi ve telefon numarası",
+      "Gidiş-dönüş uçuş bilgisi",
+      "Otel, kamp ya da safari lodge rezervasyonu",
+      "Kenya'da lisanslı kurumdan alınmış zorunlu seyahat sağlık sigortası (eTA başvurusunda ya da eCitizen'dan)"
+    ] },
+    { "grup": "Ziyaret amacına göre ek belge", "liste": [
+      "Konferans ya da iş toplantısı: davet mektubu",
+      "Aile ya da arkadaş ziyareti: ev sahibinin kimlik ya da oturma izni bilgisi"
+    ] },
+    { "grup": "Sağlık", "liste": [
+      "Sarıhumma aşı kartı Türkiye'den gelenlerden istenmiyor; sarıhumma riski olan bir ülkeden geliyorsan gerekebilir"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Kenya eTA resmi portalı",
+    "url": "https://etakenya.go.ke/how-to-apply",
+    "merkezler": ["Çevrim içi"],
+    "not": "Randevu gerekmez. Başvuruyu yalnızca etakenya.go.ke üzerinden yap; benzer adlı aracı siteler ek ücret alır. Sorun yaşarsan portalın WhatsApp destek hattı (+254 110 922 064) var."
+  },
+  "ucretler": [
+    { "kalem": "eTA (normal işlem)", "tutar": "30 USD'den başlar", "not": "Güncel tutar başvuru sırasında gösterilir; ret halinde iade edilmez" },
+    { "kalem": "Ekspres işlem", "tutar": "Yaklaşık 100 USD ek", "not": "İsteğe bağlı" },
+    { "kalem": "Zorunlu seyahat sağlık sigortası (yetişkin)", "tutar": "Yaklaşık 44 USD prim", "not": "Erişim ve ödeme ücretleriyle toplam 48 USD civarı; 90 gün geçerli, çok girişli" },
+    { "kalem": "Zorunlu sigorta (çocuk)", "tutar": "Yaklaşık 22 USD prim", "not": "" }
+  ],
+  "vize_turleri": [
+    { "ad": "eTA (turistik / ticari / ziyaret)", "aciklama": "Turizm, safari, iş görüşmesi, aile ziyareti gibi kısa ziyaretler için tek izin. Amaç formda seçilir." },
+    { "ad": "Doğu Afrika Turist Vizesi (EATV)", "aciklama": "Kenya, Uganda ve Ruanda'yı kapsayan 100 USD'lik, 90 gün geçerli çok girişli ortak turist vizesi. Vize, ilk gireceğin ülke tarafından verilir. Kenya eTA sistemine geçtiğinden EATV'yi genellikle Ruanda (Irembo) ya da Uganda portalından alıp ilk girişi o ülkeden yapmak gerekiyor; Kenya'ya geçişte zorunlu sigorta yine istenir." },
+    { "ad": "Transit", "aciklama": "Nairobi'de yalnızca aktarma yapacaksan kurallar farklı olabilir; havalimanından çıkacaksan eTA gerekir. Aktarma durumunu başvurudan önce portaldan kontrol et." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Hayır",
+    "metin": "eTA tek bir seyahat için düzenleniyor ve verildiği tarihten itibaren 90 gün içinde kullanılmalı. Uzun süreli turistik vize yok; Kenya, Uganda ve Ruanda'yı aynı seyahatte gezeceksen 90 günlük çok girişli Doğu Afrika Turist Vizesi (EATV) seçeneğine bak. Çalışma ve oturum için ayrı izin gerekir."
+  },
+  "ipuclari": [
+    "Safari sezonu (Temmuz-Ekim, Büyük Göç dönemi) için eTA'yı uçuştan en az 1-2 hafta önce al; onay bazen 3 iş gününü aşabiliyor.",
+    "Kendi seyahat sigortan Kenya'nın zorunlu sigortasının yerine geçmiyor; Kenya'da lisanslı kurumdan alınan poliçe gerekiyor.",
+    "Kenya'dan Tanzanya'ya (ör. Masai Mara'dan Serengeti'ye) geçeceksen Tanzanya için ayrı e-vize ve Tanzanya'nın kendi zorunlu sigortası gerekiyor.",
+    "1 Ocak 2000'den önce basılmış dolarlar kabul edilmiyor; 100 dolardan küçük banknotlara bazı döviz bürolarında ek komisyon alınıyor.",
+    "Nairobi'de gece yürüyüşünden kaçın, taksi ücretini binmeden önce konuş ya da uygulama üzerinden araç çağır."
+  ],
+  "sss": [
+    { "soru": "Kenya vizesi var mı, Türklerden vize istiyor mu?", "cevap": "Kenya 2024'ten beri klasik vize yerine eTA (Elektronik Seyahat İzni) istiyor. Türk vatandaşlarının yola çıkmadan önce etakenya.go.ke üzerinden ücretli eTA alması gerekiyor." },
+    { "soru": "Kenya eTA ücreti ne kadar?", "cevap": "Normal işlem 30 USD'den başlıyor; ekspres işlem için yaklaşık 100 USD ek ödeniyor. Buna Ekim 2026'dan beri zorunlu olan, yetişkin için yaklaşık 44 USD primli sağlık sigortası ekleniyor." },
+    { "soru": "Kenya eTA kaç günde çıkar?", "cevap": "Genellikle 3 iş gününde sonuçlanıyor; ek kontrol gerekirse daha uzun sürebiliyor. Acelen varsa ekspres işlemi seçebilirsin." },
+    { "soru": "Kenya kapıda vize veriyor mu?", "cevap": "Hayır. eTA olmadan uçağa binemezsin; onayın yola çıkmadan önce gelmiş olması gerekiyor." },
+    { "soru": "Kenya'da kaç gün kalabilirim?", "cevap": "Kalış süresini giriş noktasındaki görevli belirler; turistik ziyaretlerde genellikle 90 güne kadar izin veriliyor. Damgadaki süreyi kontrol et." },
+    { "soru": "Tek vizeyle Kenya, Uganda ve Ruanda gezilebilir mi?", "cevap": "Evet, 100 USD'lik Doğu Afrika Turist Vizesi (EATV) bu üç ülkede 90 gün boyunca çok girişli seyahate izin veriyor. Vizeyi ilk gireceğin ülkeden almalısın; Kenya'ya geçişte zorunlu sigortayı ayrıca alman gerekiyor." }
+  ],
+  "kaynaklar": [
+    { "ad": "Kenya eTA resmi portalı: Sıkça sorulan sorular", "url": "https://etakenya.go.ke/faqs" },
+    { "ad": "Kenya eTA resmi portalı: Nasıl başvurulur", "url": "https://etakenya.go.ke/how-to-apply" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Kenya'ya seyahat edecek Türk vatandaşlarının dikkatine", "url": "https://www.mfa.gov.tr/kenya-seyahat-edecek-turk-vatandaslarinin-dikkatine.tr.mfa" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" },
+    { "ad": "Kenya Washington Büyükelçiliği: eTA ve sigorta bilgisi", "url": "https://kenyaembassydc.org/eta/" },
+    { "ad": "Ruanda Singapur Büyükelçiliği: Doğu Afrika Turist Vizesi", "url": "https://www.rwandainsingapore.gov.rw/services/singapore-east-african-tourist-visa" },
+    { "ad": "VisasNews: Kenya zorunlu seyahat sigortası (Ekim 2026)", "url": "https://visasnews.com/en/kenyas-mandatory-travel-insurance-what-visitors-need-to-know/" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

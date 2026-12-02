@@ -1,0 +1,184 @@
+{
+  "slug": "estonya-vizesi",
+  "ulke": "Estonya",
+  "ulke_en": "Estonia",
+  "iso": "EE",
+  "bolge": "Avrupa",
+  "grup": "Schengen",
+  "populer": false,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Estonya Vizesi 2026: Evraklar, Randevu, Ücret ve Süreç",
+  "seo_aciklama": "Estonya Schengen vizesi nasıl alınır? Ankara Büyükelçiliği randevusu ya da VFS Global merkezleri, 90 € harç, 22 € hizmet bedeli, işlem süresi ve kaskad kuralı.",
+  "ozet": "Estonya'ya gitmek için Schengen vizesi (C tipi) gerekiyor. Başvuruyu ya randevuyla doğrudan Estonya'nın Ankara Büyükelçiliği'ne ya da Türkiye genelindeki VFS Global merkezlerine yapıyorsun. Karar genellikle 15 gün içinde çıkıyor.",
+  "hizli": {
+    "vize_tipi": "Schengen C tipi (kısa süreli)",
+    "kalis": "180 günde en fazla 90 gün",
+    "islem_suresi": "Genellikle 15 gün, gerekirse 30-60 güne kadar",
+    "ucret": "90 € harç (+ VFS'den başvurursan 22 € hizmet bedeli)",
+    "basvuru": "Ankara Büyükelçiliği ya da VFS Global merkezleri",
+    "en_erken_basvuru": "Büyükelçilik sayfasında en erken 3 ay önce yazıyor"
+  },
+  "surec": [
+    {
+      "baslik": "Ana varış noktasını kontrol et",
+      "metin": "Schengen'de en uzun Estonya'da kalacaksan (ya da süreler eşitse ilk giriş Estonya'dan ise) başvuruyu Estonya'ya yaparsın."
+    },
+    {
+      "baslik": "Başvuru yerini seç",
+      "metin": "Ankara'daysan büyükelçiliğe doğrudan başvurabilirsin; büyükelçiliğin elektronik takviminden randevu alırsın. Diğer şehirlerde VFS Global merkezlerini kullanırsın; büyükelçiliğe göre Türkiye'de toplam 13 VFS merkezi var."
+    },
+    {
+      "baslik": "Formu doldur ve evrakları hazırla",
+      "metin": "Estonya'nın çevrim içi vize başvuru formunu doldur, çıktısını imzala. Belgeler Estonca, İngilizce ya da Türkçe olabilir; başka dildekiler yeminli tercümeyle verilir."
+    },
+    {
+      "baslik": "Başvurunu teslim et",
+      "metin": "Randevu günü evrakını ver, parmak izi ve fotoğrafın alınsın, harcı öde. VFS'de harç ve hizmet bedeli yalnızca nakit euro ile ödeniyor."
+    },
+    {
+      "baslik": "Kararı bekle",
+      "metin": "Kararı Ankara Büyükelçiliği verir. VFS'den başvurduysan dosyanın Ankara'ya gidip dönmesi için birkaç gün daha ekle."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "Herkes için",
+      "liste": [
+        "Pasaport: son 10 yıl içinde verilmiş, dönüşten sonra en az 3 ay geçerli, en az 2 boş sayfa",
+        "Eski pasaportlar ve önceki vizelerin fotokopileri",
+        "Estonya çevrim içi başvuru formunun imzalı çıktısı",
+        "1 adet biyometrik fotoğraf (35x45 mm, beyaz fon, son 6 ay)",
+        "En az 30.000 € teminatlı, tüm Schengen'i ve seyahat süresini kapsayan seyahat sağlık sigortası",
+        "Gidiş-dönüş uçak rezervasyonu ve otel rezervasyonu (ya da davet mektubu)",
+        "Son 3 aya ait kaşeli/onaylı banka hesap dökümü",
+        "Tam vukuatlı nüfus kayıt örneği (e-Devlet'ten)"
+      ]
+    },
+    {
+      "grup": "Çalışan, işveren ve emekliler",
+      "liste": [
+        "Çalışanlar: işveren yazısı (görev, maaş, izin tarihleri), SGK hizmet dökümü, son 3 aylık maaş bordrosu",
+        "İşverenler: vergi levhası, faaliyet belgesi, ticaret sicil gazetesi, imza sirküleri",
+        "Emekliler: emekli maaş dökümü (son 3 ay)"
+      ]
+    },
+    {
+      "grup": "Ziyaret ve özel durumlar",
+      "liste": [
+        "Aile/arkadaş ziyareti: davet edenin Estonya oturum izni ya da pasaport fotokopisi, akrabalıksa akrabalık belgesi",
+        "Ticari: davet eden şirketin yazısı ve masrafları kimin karşıladığını gösteren belge",
+        "18 yaş altı: anne-babadan noter onaylı muvafakatname"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "Estonya Ankara Büyükelçiliği / VFS Global",
+    "url": "https://broneering.mfa.ee/en/",
+    "merkezler": [
+      "Ankara (büyükelçilik)",
+      "Türkiye genelinde 13 VFS Global merkezi"
+    ],
+    "not": "Büyükelçilikte tüm konsolosluk hizmetleri ve vize kabulü yalnızca randevuyla. VFS merkezlerinin adresleri ve randevusu VFS Global sitesinde."
+  },
+  "ucretler": [
+    {
+      "kalem": "Vize harcı (12 yaş ve üstü)",
+      "tutar": "90 €",
+      "not": "Ret durumunda iade edilmez"
+    },
+    {
+      "kalem": "Vize harcı (6-11 yaş)",
+      "tutar": "45 €",
+      "not": ""
+    },
+    {
+      "kalem": "Vize harcı (0-5 yaş)",
+      "tutar": "Ücretsiz",
+      "not": ""
+    },
+    {
+      "kalem": "VFS hizmet bedeli",
+      "tutar": "22 €",
+      "not": "Yalnızca VFS'den başvurursan; VFS sayfasında KDV dahil 22,5 € yazıyor"
+    },
+    {
+      "kalem": "İsteğe bağlı: kurye, SMS, Premium Lounge",
+      "tutar": "Ayrıca ücretli",
+      "not": "Zorunlu değil"
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "Turistik",
+      "aciklama": "Estonya ana varış noktan olan gezi amaçlı kısa süreli Schengen vizesi."
+    },
+    {
+      "ad": "Aile / arkadaş ziyareti",
+      "aciklama": "Estonya'da yaşayan bir yakının davetiyle; davet mektubu ve davet edenin kimlik/oturum belgesi istenir."
+    },
+    {
+      "ad": "Ticari",
+      "aciklama": "Fuar, toplantı, iş görüşmesi; davet eden şirketin yazısı ve şirket evrakı gerekir."
+    },
+    {
+      "ad": "Uzun süreli (D tipi)",
+      "aciklama": "Öğrenim, çalışma, aile birleşimi gibi 90 günü aşan kalışlar için ayrı süreç ve evrak listesi var."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Evet",
+    "metin": "Evet. AB'nin Temmuz 2025'te Türk vatandaşları için kabul ettiği kaskad kuralı Estonya başvurularında da geçerli: son 3 yıl içinde iki Schengen vizesi alıp kurallara uygun kullandıysan 1 yıl geçerli çok girişli vize verilebiliyor; bunu da düzgün kullanırsan sırasıyla 3 ve 5 yıllık çok girişli vizeye geçilebiliyor (pasaportunun süresi yetiyorsa). Her durumda 180 günde 90 gün kuralı geçerli ve son karar temsilciliğindir. Geçerli çok girişli bir Schengen vizen varsa yeni başvuruyu mevcut vizen bitmeden 4 hafta önce yapabiliyorsun."
+  },
+  "ipuclari": [
+    "Ankara'da oturuyorsan büyükelçiliğe doğrudan başvurmak hizmet bedelinden tasarruf ettirir ve dosyanın taşınma süresini ortadan kaldırır.",
+    "VFS'ye nakit euro götür; harç ve hizmet bedeli kartla alınmıyor.",
+    "Formdaki tarihlerle uçak ve otel rezervasyonları birebir aynı olsun; tutarsızlık en sık ret sebeplerinden.",
+    "Schengen'e girişte artık Giriş/Çıkış Sistemi (EES) ile parmak izi ve yüz fotoğrafın alınıyor; ilk girişte sırada biraz daha uzun bekleyebilirsin."
+  ],
+  "sss": [
+    {
+      "soru": "Estonya vizesi kaç günde çıkar?",
+      "cevap": "Normalde başvurudan sonra 15 gün içinde karar verilir; bazı durumlarda 30, istisnai durumlarda 60 güne kadar uzar. VFS başvurularında taşıma süresi eklenir."
+    },
+    {
+      "soru": "Estonya vize ücreti ne kadar?",
+      "cevap": "12 yaş ve üstü için harç 90 €, 6-11 yaş için 45 €, 6 yaş altı ücretsiz. VFS'den başvurursan yaklaşık 22 € hizmet bedeli eklenir."
+    },
+    {
+      "soru": "Estonya vizesiyle diğer Schengen ülkelerine gidebilir miyim?",
+      "cevap": "Evet. Estonya için verilen Schengen vizesiyle geçerlilik süresi içinde tüm Schengen ülkelerine gidebilirsin; ancak ana varış noktan Estonya olmalı."
+    },
+    {
+      "soru": "Estonya vizesine İstanbul'dan başvurabilir miyim?",
+      "cevap": "Evet, VFS Global'in İstanbul merkezleri dahil Türkiye'deki VFS merkezlerinden başvurabilirsin. Büyükelçiliğe doğrudan başvuru ise yalnızca Ankara'da."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Estonya Ankara Büyükelçiliği: Türkiye'de nereden başvurulur",
+      "url": "https://ankara.mfa.ee/where-in-turkey-it-is-possible-to-lodge-an-application-for-schengen-visa-to-estonia/"
+    },
+    {
+      "ad": "Estonya Ankara Büyükelçiliği: genel başvuru kuralları",
+      "url": "https://ankara.mfa.ee/general-rules-of-applying-for-schengen-visa/"
+    },
+    {
+      "ad": "Estonya Büyükelçiliği randevu takvimi",
+      "url": "https://broneering.mfa.ee/en/"
+    },
+    {
+      "ad": "VFS Global Estonya Türkiye",
+      "url": "https://www.vfsglobal.com/one-pager/estonia/turkey/turkish/index.html"
+    },
+    {
+      "ad": "AB Türkiye Delegasyonu: Türk vatandaşları için daha elverişli Schengen vize kuralları",
+      "url": "https://www.eeas.europa.eu/delegations/t%C3%BCrkiye/schengen-vizesine-ba%C5%9Fvuran-t%C3%BCrk-vatanda%C5%9Flar%C4%B1-i%C3%A7in-daha-elveri%C5%9Fli-vize-kurallar%C4%B1_tr"
+    },
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

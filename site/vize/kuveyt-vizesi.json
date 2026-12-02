@@ -1,0 +1,70 @@
+{
+  "slug": "kuveyt-vizesi",
+  "ulke": "Kuveyt",
+  "ulke_en": "Kuwait",
+  "iso": "KW",
+  "bolge": "Orta Doğu",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "kapida",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Kuveyt Vizesi 2026: Kapıda Vize, E-Vize ve Kalış Süresi",
+  "seo_aciklama": "Kuveyt Türk vatandaşlarına kapıda vize veriyor mu? Dışişleri'ne göre 90 günlük vize sınır kapısında alınıyor. E-vize seçeneği, gerekli belgeler ve dikkat edilecekler.",
+  "ozet": "Kuveyt Türk vatandaşlarından vize istiyor, ancak Dışişleri'ne göre 90 günlük vize sınır kapılarında ücretsiz alınabiliyor. Dilersen gitmeden önce Kuveyt İçişleri Bakanlığı'nın resmi vize portalından da başvurabilirsin.",
+  "hizli": {
+    "vize_tipi": "Kapıda vize (ziyaret)",
+    "kalis": "90 güne kadar",
+    "islem_suresi": "Sınır kapısında aynı gün",
+    "ucret": "Dışişleri'ne göre ücretsiz",
+    "basvuru": "Kuveyt havalimanı ve sınır kapıları; ya da kuwaitvisa.moi.gov.kw",
+    "en_erken_basvuru": ""
+  },
+  "surec": [
+    { "baslik": "Pasaportunu kontrol et", "metin": "Pasaportunun girişten itibaren en az 6 ay geçerli olması gerekiyor." },
+    { "baslik": "Dönüş biletini ve konaklamanı ayarla", "metin": "Sınırda dönüş ya da devam biletin ve kalacağın yer sorulabilir; belgelerini çıktı ya da telefonda hazır tut." },
+    { "baslik": "Havalimanında vize gişesine git", "metin": "Kuveyt Uluslararası Havalimanı'nda pasaport kontrolünden önce vize işlemini yaptır. Vize genellikle birkaç dakika içinde pasaportuna işlenir." },
+    { "baslik": "İstersen önceden e-vize al", "metin": "Kapıda beklememek istersen Kuveyt İçişleri Bakanlığı'nın resmi vize portalından önceden başvurabilirsin; uygunluk ve ücret portalda görünür." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "En az 6 ay geçerli pasaport",
+      "Dönüş ya da devam bileti",
+      "Otel rezervasyonu ya da ev sahibinin adresi"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Kuveyt İçişleri Bakanlığı (sınır kapısı / resmi vize portalı)",
+    "url": "https://kuwaitvisa.moi.gov.kw/",
+    "merkezler": ["Kuveyt Uluslararası Havalimanı", "Çevrim içi"],
+    "not": "Kapıda vize için randevu gerekmez. Kurallar sık değişebildiği için uçmadan önce havayolunla da teyit et."
+  },
+  "ucretler": [
+    { "kalem": "Kapıda vize (90 gün)", "tutar": "Ücretsiz", "not": "T.C. Dışişleri bilgisine göre; sınırda farklı uygulama olursa güncel tutar orada belirtilir" },
+    { "kalem": "Çevrim içi e-vize", "tutar": "Portalda belirtilir", "not": "" }
+  ],
+  "vize_turleri": [
+    { "ad": "Kapıda turist vizesi", "aciklama": "Sınır kapısında verilen, 90 güne kadar kalış sağlayan ziyaret vizesi." },
+    { "ad": "E-vize", "aciklama": "Kuveyt İçişleri Bakanlığı portalından önceden alınan elektronik vize." },
+    { "ad": "Aile ziyareti ve ticari vize", "aciklama": "Kuveyt'te yaşayan bir sponsor ya da şirket üzerinden başvurulur." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Nadiren",
+    "metin": "Kapıda vize tek seferlik ziyaret içindir. E-vize sisteminde 1 yıla kadar geçerli çok girişli seçenekler bulunuyor, ancak bunlar genellikle Schengen, ABD, İngiltere vizesi ya da Körfez oturumu gibi ek şartlara bağlı. Uygunluğunu resmi portalda kontrol et."
+  },
+  "ipuclari": [
+    "Pasaportunda İsrail vizesi ya da giriş damgası varsa Kuveyt'e girişte sorun yaşayabileceğin bildiriliyor; böyle bir durumda önceden temsilciliğe danış.",
+    "Dönüş biletini ve otel rezervasyonunu çıktı olarak yanında taşı.",
+    "Bölgedeki güvenlik durumu nedeniyle uçuşlar değişebiliyor; yola çıkmadan uçuş durumunu kontrol et."
+  ],
+  "sss": [
+    { "soru": "Kuveyt Türklere vize istiyor mu?", "cevap": "Evet, ama Dışişleri'ne göre Türk vatandaşları 90 günlük vizeyi sınır kapısında ücretsiz alabiliyor." },
+    { "soru": "Kuveyt'te kaç gün kalabilirim?", "cevap": "Kapıda verilen vizeyle 90 güne kadar kalabilirsin." },
+    { "soru": "Kuveyt e-vizesi nereden alınır?", "cevap": "Kuveyt İçişleri Bakanlığı'nın resmi vize portalı kuwaitvisa.moi.gov.kw üzerinden." }
+  ],
+  "kaynaklar": [
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" },
+    { "ad": "Kuveyt İçişleri Bakanlığı: resmi vize portalı", "url": "https://kuwaitvisa.moi.gov.kw/" },
+    { "ad": "Wikipedia: Kuveyt vize politikası (destek kaynak)", "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Kuwait" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "dogu-timor-vizesi",
+  "ulke": "Doğu Timor",
+  "ulke_en": "Timor-Leste",
+  "iso": "TL",
+  "bolge": "Asya",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "kapida",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Doğu Timor Vizesi 2026: Kapıda Vize, 30 USD, 30 Gün",
+  "seo_aciklama": "Doğu Timor vizesi nasıl alınır? Dili havalimanında 30 USD nakit kapıda vize, 30 gün kalış, bir kez uzatma, zorunlu çevrim içi e-Declaration ve gerekli belgeler.",
+  "ozet": "Doğu Timor'a umuma mahsus pasaportla vizeyle giriliyor, ama vizeyi Dili havalimanında kapıda alabiliyorsun. Kapıda vize 30 USD nakit ve 30 gün kalış sağlıyor; Dili'deki Göç Servisi'nden bir kez 30 gün uzatılabiliyor.",
+  "hizli": {
+    "vize_tipi": "Kapıda turist vizesi",
+    "kalis": "30 gün, bir kez 30 gün uzatılabilir",
+    "islem_suresi": "Varışta aynı gün",
+    "ucret": "30 USD (nakit)",
+    "basvuru": "Dili Nicolau Lobato Uluslararası Havalimanı",
+    "en_erken_basvuru": "e-Declaration'ı uçuştan en fazla 5 gün önce doldur"
+  },
+  "surec": [
+    { "baslik": "e-Declaration formunu doldur", "metin": "Uçuştan en fazla 5 gün önce çevrim içi e-Declaration'ı doldur; verilen karekodu girişte gösterirsin." },
+    { "baslik": "Belgelerini hazırla", "metin": "Dönüş ya da devam bileti, konaklama belgesi ve yeterli para gösterebileceğin belgeleri yanına al." },
+    { "baslik": "Varışta vizeyi al", "metin": "Dili havalimanında 30 USD'yi nakit öde. Kara ve deniz kapılarında kapıda vize verildiği resmi kaynakta net değil; havalimanından girmeyi tercih et." },
+    { "baslik": "Gerekirse uzat", "metin": "30 gün daha kalacaksan süren bitmeden en az 15 gün önce Dili'deki Göç Servisi'ne başvur." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "Pasaport: en az 6 ay geçerli",
+      "Dönüş ya da devam bileti",
+      "Konaklama belgesi",
+      "Yeterli maddi imkân kanıtı",
+      "e-Declaration karekodu",
+      "Sarıhumma bölgesinden geliyorsan aşı belgesi"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Doğu Timor Göç Servisi (varışta)",
+    "url": "https://timorleste.tl/plan-your-trip",
+    "merkezler": ["Dili Havalimanı"],
+    "not": "Randevu gerekmez. Ücret yalnızca nakit alınıyor; ülkede para birimi ABD doları."
+  },
+  "ucretler": [
+    { "kalem": "Kapıda vize (30 gün)", "tutar": "30 USD", "not": "Nakit" }
+  ],
+  "vize_turleri": [
+    { "ad": "Kapıda turist vizesi", "aciklama": "30 gün; bir kez 30 gün uzatılabilir." },
+    { "ad": "Diğer vizeler", "aciklama": "Çalışma ve uzun kalış için Doğu Timor makamlarına ayrı başvuru gerekir." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Hayır",
+    "metin": "Kapıda vize 30 gün ve bir kez uzatılabiliyor; toplamda 60 gün. Çok girişli ya da uzun süreli turist vizesi yok."
+  },
+  "ipuclari": [
+    "Yanında küçük kupürlü dolar bulundur; ülkede ABD doları kullanılıyor.",
+    "Endonezya'dan (Batı Timor) kara yoluyla geçeceksen kapıda vize verilip verilmediğini önceden teyit et.",
+    "Dili dışına çıkarken yol koşulları zor olabiliyor; ulaşımı önceden ayarla."
+  ],
+  "sss": [
+    { "soru": "Doğu Timor vizesi kapıda alınır mı?", "cevap": "Evet. Dışişleri'ne göre sınır kapılarında 30 güne kadar vize veriliyor; Dili havalimanında ücret 30 USD nakit." },
+    { "soru": "Doğu Timor'da kaç gün kalabilirim?", "cevap": "30 gün; bir kez 30 gün uzatılabilir." },
+    { "soru": "Doğu Timor'a girişte form var mı?", "cevap": "Evet, uçuştan en fazla 5 gün önce çevrim içi e-Declaration doldurman gerekiyor." }
+  ],
+  "kaynaklar": [
+    { "ad": "Doğu Timor resmi turizm sitesi: seyahat planı ve vize", "url": "https://timorleste.tl/plan-your-trip" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

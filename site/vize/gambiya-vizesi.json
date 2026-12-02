@@ -1,0 +1,74 @@
+{
+  "slug": "gambiya-vizesi",
+  "ulke": "Gambiya",
+  "ulke_en": "The Gambia",
+  "iso": "GM",
+  "bolge": "Afrika",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Gambiya Vizesi 2026: Başvuru, Evraklar ve Kalış Süresi",
+  "seo_aciklama": "Gambiya vizesi nasıl alınır? Ankara'daki büyükelçiliğe başvuru, gerekli belgeler, tek ve çok girişli vize, 90 günlük kalış ve havalimanında ödenen ücret.",
+  "ozet": "Gambiya'ya gitmek için vize gerekiyor. Türkiye'de Gambiya'nın Ankara'da büyükelçiliği bulunduğu için başvuruyu yola çıkmadan oraya yapman en sağlam yol. Kısa ziyaret vizesi en fazla 90 günlük kalışa izin veriyor.",
+  "hizli": {
+    "vize_tipi": "Kısa ziyaret vizesi (turistik ve ticari)",
+    "kalis": "En fazla 90 gün",
+    "islem_suresi": "Büyükelçilikten öğren",
+    "ucret": "Büyükelçilikten öğren",
+    "basvuru": "Gambiya Büyükelçiliği, Ankara",
+    "en_erken_basvuru": ""
+  },
+  "surec": [
+    { "baslik": "Büyükelçilikle iletişime geç", "metin": "Gambiya'nın Ankara Büyükelçiliği'ni arayıp güncel başvuru formu, ücret ve teslim günlerini öğren." },
+    { "baslik": "Evraklarını hazırla", "metin": "Pasaport, fotoğraf, dönüş bileti, konaklama bilgisi ve maddi durumunu gösteren belgeleri topla." },
+    { "baslik": "Başvurunu teslim et", "metin": "Formu ve evrakları büyükelçiliğe ver, harcı öde. Tek girişli ya da 12 aya kadar çok girişli vize talep edebilirsin." },
+    { "baslik": "Girişte kontrol", "metin": "Vize girişi garanti etmez; son kararı Banjul'daki göç memuru verir. Havalimanında giriş ve çıkışta ayrıca Securiport ücreti alınır." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "Geçerli pasaport (girişten sonra en az 6 ay geçerli olması önerilir)",
+      "Doldurulmuş başvuru formu ve vesikalık fotoğraf",
+      "Dönüş ya da devam bileti",
+      "Otel rezervasyonu ya da davet mektubu",
+      "Kalış süresine yetecek parayı gösteren banka dökümü",
+      "Uluslararası sağlık belgeleri (sarı humma aşı kartı)"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Gambiya Büyükelçiliği, Ankara",
+    "url": "https://gid.gov.gm/visa/",
+    "merkezler": ["Ankara"],
+    "not": "Büyükelçiliğin resmi bir web sitesi bulunamadı; başvuru öncesi telefonla teyit et. Resmi kurallar Gambiya Göç İdaresi (GID) sitesinde."
+  },
+  "ucretler": [
+    { "kalem": "Vize harcı", "tutar": "Büyükelçilikten öğren", "not": "Tek ve çok girişli vize için farklı" },
+    { "kalem": "Securiport havalimanı ücreti", "tutar": "1.000 GMD", "not": "Varışta ve çıkışta ayrı ayrı ödenir; 2 yaş ve altı muaf" }
+  ],
+  "vize_turleri": [
+    { "ad": "Kısa ziyaret", "aciklama": "Turistik ya da iş amaçlı 90 güne kadar kalış." },
+    { "ad": "Tek girişli", "aciklama": "Gambiya'ya bir kez giriş hakkı verir." },
+    { "ad": "Çok girişli", "aciklama": "Belirlenen sayıda giriş; geçerlilik en fazla 12 ay." },
+    { "ad": "Transit", "aciklama": "Başka ülkeye geçiş için; yalnızca yurt dışındaki Gambiya temsilcilikleri verir, ücretsiz." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Mümkün",
+    "metin": "Gambiya Göç İdaresi'ne göre çok girişli vize en fazla 12 ay geçerli olabiliyor. Tek seferde 90 günden uzun kalış için Göç İdaresi Genel Müdürlüğü'nden ayrıca izin gerekiyor."
+  },
+  "ipuclari": [
+    "Securiport ücretini nakit ödemeye hazırlıklı ol; hem gelişte hem dönüşte alınıyor.",
+    "Senegal üzerinden kara yoluyla geçeceksen iki ülkenin de vize durumunu ayrı ayrı kontrol et.",
+    "Vize, girişte göç memurunun onayına bağlı; dönüş biletini ve otel bilgisini yanında taşı."
+  ],
+  "sss": [
+    { "soru": "Gambiya'ya vize gerekiyor mu?", "cevap": "Evet. Umuma mahsus pasaport sahibi Türk vatandaşları Gambiya'ya vizeye tabi." },
+    { "soru": "Gambiya vizesi nereden alınır?", "cevap": "Gambiya'nın Ankara Büyükelçiliği'nden. Resmi kurallara göre temsilciliği olmayan ülkelerden gelenler için havalimanında vize seçeneği var, ama Türkiye'de temsilcilik bulunduğu için önceden başvurman önerilir." },
+    { "soru": "Gambiya'da kaç gün kalabilirim?", "cevap": "Kısa ziyaret vizesiyle en fazla 90 gün. Daha uzun kalış için Göç İdaresi'nden izin gerekiyor." }
+  ],
+  "kaynaklar": [
+    { "ad": "Gambiya Göç İdaresi: Vize hizmetleri (resmi)", "url": "https://gid.gov.gm/visa/" },
+    { "ad": "Gambiya Göç İdaresi: Giriş koşulları (resmi)", "url": "https://gid.gov.gm/entry-requirements/" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

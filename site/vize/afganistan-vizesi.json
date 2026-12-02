@@ -1,0 +1,118 @@
+{
+  "slug": "afganistan-vizesi",
+  "ulke": "Afganistan",
+  "ulke_en": "Afghanistan",
+  "iso": "AF",
+  "bolge": "Asya",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "Dışişleri, Afgan makamlarının vizesiz giren Türk vatandaşlarını sınır dışı edeceğini bildirdiği konusunda uyarıyor ve uzun kalacak vatandaşların Kabil Büyükelçiliği ya da Mezar-ı Şerif Başkonsolosluğu'na kaydolmasını öneriyor.",
+  "seo_baslik": "Afganistan Vizesi 2026: Başvuru Yeri, Evraklar, Uyarılar",
+  "seo_aciklama": "Afganistan vizesi nasıl alınır? Ankara Büyükelçiliği ve İstanbul Başkonsolosluğu başvurusu, vizesiz girişte sınır dışı uyarısı ve konsolosluk kaydı.",
+  "ozet": "Afganistan umuma mahsus pasaport sahiplerinden vize istiyor; vizeyi seyahat amacına göre (turistik, ticari, çalışma) Afganistan'ın Ankara Büyükelçiliği ya da İstanbul Başkonsolosluğu'ndan önceden almalısın. Dışişleri, vizesiz girenlerin sınır dışı edileceği ve oturum süresini aşanlara ceza uygulandığı konusunda uyarıyor.",
+  "hizli": {
+    "vize_tipi": "Turistik, ticari, çalışma vizesi",
+    "kalis": "Vizede yazan süre",
+    "islem_suresi": "Temsilcilikten öğren",
+    "ucret": "Temsilcilikten öğren",
+    "basvuru": "Afganistan Ankara Büyükelçiliği / İstanbul Başkonsolosluğu",
+    "en_erken_basvuru": ""
+  },
+  "surec": [
+    {
+      "baslik": "Seyahat uyarısını oku",
+      "metin": "Dışişleri'nin Afganistan duyurularını oku; güvenlik durumu değişken."
+    },
+    {
+      "baslik": "Temsilciliğe başvur",
+      "metin": "Seyahat amacına uygun vize için Ankara Büyükelçiliği ya da İstanbul Başkonsolosluğu ile iletişime geçip güncel evrak listesini ve ücreti öğren."
+    },
+    {
+      "baslik": "Evraklarını teslim et",
+      "metin": "Form, pasaport, fotoğraf ve amacına göre davet ya da görev yazısını teslim et."
+    },
+    {
+      "baslik": "Varınca konsolosluk kaydı yaptır",
+      "metin": "Uzun kalacaksan Kabil Büyükelçiliği konsolosluk şubesine ya da Mezar-ı Şerif Başkonsolosluğu'na kaydol."
+    },
+    {
+      "baslik": "Kalış süreni aşma",
+      "metin": "Vize ya da oturum süresini yenilemeyenlere para cezası ya da sınır dışı uygulanabiliyor."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "Herkes için",
+      "liste": [
+        "Pasaport: en az 6 ay geçerli",
+        "Başvuru formu ve vesikalık fotoğraf",
+        "Seyahat amacını gösteren belge (davet, görev yazısı, otel ya da tur programı)"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "Afganistan Ankara Büyükelçiliği / İstanbul Başkonsolosluğu",
+    "url": "https://www.mfa.gov.tr/afganistan-seyahat-edecek-turk-vatandaslarinin-dikkatine.tr.mfa",
+    "merkezler": [
+      "Ankara",
+      "İstanbul"
+    ],
+    "not": "Başvuru koşulları ve ücret temsilcilikten teyit edilmeli."
+  },
+  "ucretler": [
+    {
+      "kalem": "Vize harcı",
+      "tutar": "Temsilcilikten teyit et",
+      "not": ""
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "Turistik",
+      "aciklama": "Gezi amaçlı; güvenlik durumu nedeniyle genelde yerel tur şirketiyle planlanıyor."
+    },
+    {
+      "ad": "Ticari / çalışma",
+      "aciklama": "Afganistan'daki kurum ya da şirketin daveti ve gerekli izinlerle."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Nadiren",
+    "metin": "Turistik vizeler kısa süreli veriliyor. Uzun kalış ancak çalışma ya da oturum izniyle mümkün; sürelerin yenilenmemesi cezaya ya da sınır dışına yol açabiliyor."
+  },
+  "ipuclari": [
+    "Vizesiz ya da süresi dolmuş vizeyle kesinlikle ülkeye girme; sınır dışı ediliyorsun.",
+    "Kabil Büyükelçiliği ve Mezar-ı Şerif Başkonsolosluğu'nun telefonlarını yanına kaydet.",
+    "Seyahat sigortanın Afganistan'ı kapsayıp kapsamadığını kontrol et; çoğu poliçe kapsamaz."
+  ],
+  "sss": [
+    {
+      "soru": "Afganistan'a vizesiz gidilebilir mi?",
+      "cevap": "Hayır. Umuma mahsus pasaport sahipleri vizeye tabi ve vizesiz girenler sınır dışı ediliyor."
+    },
+    {
+      "soru": "Afganistan vizesi nereden alınır?",
+      "cevap": "Afganistan'ın Ankara Büyükelçiliği ya da İstanbul Başkonsolosluğu'ndan."
+    },
+    {
+      "soru": "Afganistan'da Türk temsilciliği var mı?",
+      "cevap": "Evet, Kabil'de Büyükelçilik ve Mezar-ı Şerif'te Başkonsolosluk bulunuyor."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "T.C. Dışişleri: Afganistan'a seyahat edecek Türk vatandaşlarının dikkatine",
+      "url": "https://www.mfa.gov.tr/afganistan-seyahat-edecek-turk-vatandaslarinin-dikkatine.tr.mfa"
+    },
+    {
+      "ad": "T.C. Dışişleri: Afganistan'a seyahat edecek vatandaşlarımızın dikkatine (sınır dışı uyarısı)",
+      "url": "https://www.mfa.gov.tr/afganistan_a-seyahat-edecek-vatandaslarimizin-dikkatine_.tr.mfa"
+    },
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

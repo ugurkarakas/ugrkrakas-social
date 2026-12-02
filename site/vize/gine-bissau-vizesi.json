@@ -1,0 +1,72 @@
+{
+  "slug": "gine-bissau-vizesi",
+  "ulke": "Gine-Bissau",
+  "ulke_en": "Guinea-Bissau",
+  "iso": "GW",
+  "bolge": "Afrika",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "e-vize",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Gine-Bissau Vizesi 2026: E-Vize, Ön Onay ve Süreç",
+  "seo_aciklama": "Gine-Bissau vizesi nasıl alınır? Çevrim içi ön başvuru, onay e-postası, Bissau havalimanında biyometrik vize, kalış süresi ve gereken belgeler.",
+  "ozet": "Gine-Bissau'ya gitmek için vize gerekiyor. Başvuruyu Göç Dairesi'nin elektronik vize sisteminden çevrim içi yapıyorsun; onaylanırsa e-postana bir onay belgesi geliyor ve biyometrik vize Bissau havalimanında veriliyor.",
+  "hizli": {
+    "vize_tipi": "Biyometrik vize (çevrim içi ön onay + havalimanında basım)",
+    "kalis": "Tek girişli vizede 90 güne kadar",
+    "islem_suresi": "Resmi portalda belirtilir",
+    "ucret": "Resmi portalda; ayrıca 2,5 € işlem bedeli",
+    "basvuru": "Çevrim içi, rgb-visa.com",
+    "en_erken_basvuru": ""
+  },
+  "surec": [
+    { "baslik": "Çevrim içi başvuru", "metin": "Gine-Bissau elektronik vize başvuru sisteminde formu doldur ve pasaport bilgilerini gir." },
+    { "baslik": "Ücreti öde", "metin": "Ücreti çevrim içi öde; buna 2,5 € işlem bedeli ekleniyor. Vize verilmezse ödenen tutar iade edilmiyor." },
+    { "baslik": "Onay belgesini yazdır", "metin": "Onaylanırsa e-postana vize düzenleme onayı gelir. Bu belge makbuz yerine geçer; havayolu biniş için de bakar." },
+    { "baslik": "Bissau'da vizeni al", "metin": "Osvaldo Vieira Uluslararası Havalimanı'nda belgeni ve pasaportunu göster; biyometrik vize burada basılır." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "Girişten sonra en az 6 ay geçerli pasaport",
+      "Çevrim içi onay belgesinin çıktısı",
+      "Dönüş bileti ve konaklama bilgisi",
+      "Uluslararası sarı humma aşı kartı"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Gine-Bissau Göç Dairesi elektronik vize sistemi",
+    "url": "https://www.rgb-visa.com/",
+    "merkezler": ["Çevrim içi", "Bissau havalimanı"],
+    "not": "Sitede vizeyle ilgisi olmayan şüpheli bağlantılar görülüyor; yalnızca vize başvuru bölümünü kullan ve ödeme yapmadan önce adres çubuğunu kontrol et. Biyometrik vize şu an yalnızca Bissau havalimanında veriliyor."
+  },
+  "ucretler": [
+    { "kalem": "Vize ücreti", "tutar": "Resmi portalda", "not": "Vize türüne göre değişir" },
+    { "kalem": "Çevrim içi işlem bedeli", "tutar": "2,5 €", "not": "Vize verilmezse iade edilmez" }
+  ],
+  "vize_turleri": [
+    { "ad": "Kısa süreli, tek giriş", "aciklama": "90 güne kadar kalış için biyometrik vize." },
+    { "ad": "90 gün çok giriş", "aciklama": "Sık gidip gelenler için." },
+    { "ad": "Transit", "aciklama": "Kısa aktarma ve geçişler için." },
+    { "ad": "Uzun süreli çok giriş", "aciklama": "Uzun dönem ve sık seyahat için; ek belge istenebilir." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Mümkün",
+    "metin": "Sistemde 90 günlük çok girişli vize ve uzun süreli çok girişli vize seçenekleri var. Hangi süreyle verileceğine Göç Dairesi karar veriyor."
+  },
+  "ipuclari": [
+    "Kara yoluyla Senegal ya da Gine'den gireceksen havalimanı dışında vize basılmadığını unutma; önceden Göç Dairesi'yle teyit et.",
+    "Onay e-postasının çıktısı olmadan havayolu seni uçağa almayabilir.",
+    "Ödeme sayfasında adresin rgb-visa.com olduğundan emin ol."
+  ],
+  "sss": [
+    { "soru": "Gine-Bissau vizesi nasıl alınır?", "cevap": "Çevrim içi başvurup ödeme yaparsın; onay belgesiyle Bissau havalimanına varınca biyometrik vize pasaportuna basılır." },
+    { "soru": "Gine-Bissau'da kaç gün kalabilirim?", "cevap": "Tek girişli biyometrik vize 90 güne kadar kalışa izin veriyor." },
+    { "soru": "Gine-Bissau'ya kapıda vize var mı?", "cevap": "Vize havalimanında basılıyor, ama önce çevrim içi onay ya da Göç Dairesi'nden izin mektubu gerekiyor. Onaysız gitme." }
+  ],
+  "kaynaklar": [
+    { "ad": "Gine-Bissau elektronik vize başvuru sistemi", "url": "https://www.rgb-visa.com/" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" },
+    { "ad": "Visa Atlas: Gine-Bissau vize yolları (destek kaynak)", "url": "https://visaatlas.org/visas/guinea-bissau" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

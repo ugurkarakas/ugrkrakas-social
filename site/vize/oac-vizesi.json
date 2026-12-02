@@ -1,0 +1,77 @@
+{
+  "slug": "oac-vizesi",
+  "ulke": "Orta Afrika Cumhuriyeti",
+  "ulke_en": "Central African Republic",
+  "iso": "CF",
+  "bolge": "Afrika",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "Dışişleri, ülkedeki kırılgan güvenlik durumu nedeniyle vatandaşların güvenlik tedbirlerine azami dikkat göstermesini tavsiye ediyor.",
+  "seo_baslik": "Orta Afrika Cumhuriyeti Vizesi 2026: Nereden, Nasıl Alınır",
+  "seo_aciklama": "Orta Afrika Cumhuriyeti vizesi için Türkiye'de temsilcilik yok. Başvuru yolu, gerekli belgeler, sarıhumma aşı şartı ve güvenlik uyarısı bu sayfada.",
+  "ozet": "Orta Afrika Cumhuriyeti (OAC) Türk vatandaşlarından vize istiyor, ama Türkiye'de vize veren bir temsilciliği yok. Türkiye'deki aracı kurumlar başvuruların Fransa Büyükelçiliği üzerinden alındığını bildiriyor; bu hizmet zaman zaman durduğu için başvurudan önce mutlaka teyit et. Girişte sarıhumma aşı sertifikası zorunlu.",
+  "hizli": {
+    "vize_tipi": "Konsolosluk vizesi (kısa süreli)",
+    "kalis": "Vizede yazan süre kadar",
+    "islem_suresi": "Değişken; en az 1 ay önceden başvur",
+    "ucret": "Başvurduğun temsilcilikten öğren",
+    "basvuru": "Türkiye'de OAC temsilciliği yok; Fransa Büyükelçiliği aracılığıyla ya da yurt dışındaki bir OAC büyükelçiliğinden",
+    "en_erken_basvuru": "Seyahatten en az 1 ay önce"
+  },
+  "surec": [
+    { "baslik": "Başvuru yolunu teyit et", "metin": "Türkiye'de OAC temsilciliği yok. Türkiye'deki vize aracıları başvuruların Fransa Büyükelçiliği tarafından alındığını yazıyor, ancak hizmetin zaman zaman askıya alındığını da belirtiyor. Ankara'daki Fransa Büyükelçiliği'nden ya da yurt dışındaki en yakın OAC büyükelçiliğinden güncel durumu öğren." },
+    { "baslik": "Davet ya da görev yazısı al", "metin": "OAC'ye turist olarak gidiş çok sınırlı; başvuruların çoğu iş, insani yardım ya da görev amaçlı. Bangui'deki kurumdan davet ya da görev yazısı dosyanı güçlendirir." },
+    { "baslik": "Belgeleri hazırla", "metin": "İki form, fotoğraf, rezervasyonlar, sarıhumma aşı belgesi ve harç dekontunu hazırla." },
+    { "baslik": "Başvur ve pasaportunu teslim al", "metin": "Belgeleri temsilciliğe ver; vize çıkınca girişte aşı kartının aslını göstermeyi unutma." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "Seyahat boyunca ve sonrasında en az 6 ay geçerli, iki boş sayfası olan pasaport",
+      "Kimlik fotokopisi",
+      "2 adet doldurulmuş başvuru formu",
+      "Beyaz fonlu biyometrik fotoğraf",
+      "Gidiş-dönüş uçak rezervasyonu",
+      "Otel rezervasyonu ya da davet mektubu",
+      "Uluslararası sarıhumma aşı belgesi",
+      "Vize harcı ödeme dekontu"
+    ] },
+    { "grup": "Çalışanlar ve 18 yaş altı", "liste": [
+      "Çalışanlar: işveren yazısı (izin tarihleriyle)",
+      "18 yaş altı: muvafakatname ve doğum belgesi"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Türkiye'de OAC temsilciliği yok",
+    "url": "https://www.mfa.gov.tr/orta-afrika-seyahat.tr.mfa",
+    "merkezler": ["Başvuru öncesi teyit gerekli"],
+    "not": "Başvuru kanalı zaman zaman değişiyor ve durabiliyor. Bilet almadan önce vizenin kesinleştiğinden emin ol."
+  },
+  "ucretler": [
+    { "kalem": "Vize harcı", "tutar": "Temsilcilikten öğren", "not": "Resmi bir tarife bulunamadı" }
+  ],
+  "vize_turleri": [
+    { "ad": "Kısa süreli (iş / görev / ziyaret)", "aciklama": "En sık verilen tür; davet ya da görev yazısıyla." },
+    { "ad": "Turistik", "aciklama": "Teorik olarak mümkün, ama güvenlik koşulları nedeniyle turistik seyahat çok sınırlı." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Nadiren",
+    "metin": "Uzun süreli ya da çok girişli vize genellikle Bangui'de çalışan kurumların (BM, sivil toplum, şirketler) personeline, görev yazısıyla veriliyor."
+  },
+  "ipuclari": [
+    "Seyahat sigortanın OAC'yi kapsayıp kapsamadığını kontrol et; birçok poliçe yüksek riskli ülkeleri hariç tutuyor.",
+    "Başkent Bangui dışına çıkmadan önce yerel güvenlik bilgisi al ve Bangui'deki Türkiye Büyükelçiliği'ne kaydını bildir.",
+    "Sarıhumma aşısını en az 10 gün önce yaptır; menenjit, tifo ve sıtma önlemleri için Hudut ve Sahiller Sağlık Merkezi'ne danış."
+  ],
+  "sss": [
+    { "soru": "Orta Afrika Cumhuriyeti vizesi nereden alınır?", "cevap": "Türkiye'de OAC temsilciliği yok. Aracı kurumlara göre başvurular Fransa Büyükelçiliği tarafından alınıyor; hizmet zaman zaman durduğundan önceden teyit et ya da yurt dışındaki bir OAC büyükelçiliğine başvur." },
+    { "soru": "Orta Afrika Cumhuriyeti kapıda vize veriyor mu?", "cevap": "Hayır, Türk vatandaşlarının önceden vize alması gerekiyor." },
+    { "soru": "Orta Afrika Cumhuriyeti'ne gitmek güvenli mi?", "cevap": "Dışişleri güvenlik durumunun kırılgan olduğunu belirterek azami dikkat çağrısı yapıyor. Gitmen gerekiyorsa güncel duyuruları izle ve Bangui dışına yerel güvenlik bilgisi olmadan çıkma." }
+  ],
+  "kaynaklar": [
+    { "ad": "T.C. Dışişleri Bakanlığı: Orta Afrika Cumhuriyeti'ne seyahat edecek Türk vatandaşlarının dikkatine", "url": "https://www.mfa.gov.tr/orta-afrika-seyahat.tr.mfa" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" },
+    { "ad": "EAGVS: Orta Afrika Cumhuriyeti turistik vize evrakları (aracı kurum)", "url": "https://www.eagvs.com/orta-afrika-cumhuriyeti/turistik-vize-icin-gerekli-evraklar" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

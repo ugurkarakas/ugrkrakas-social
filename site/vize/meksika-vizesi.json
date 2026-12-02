@@ -1,0 +1,144 @@
+{
+  "slug": "meksika-vizesi",
+  "ulke": "Meksika",
+  "ulke_en": "Mexico",
+  "iso": "MX",
+  "bolge": "Kuzey Amerika",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "e-vize",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Meksika Vizesi 2026: E-Vize, Muafiyetler ve Başvuru",
+  "seo_aciklama": "Meksika vizesi nasıl alınır? Ücretsiz e-vize (SAE), ABD, Kanada, İngiltere, Schengen ya da Japonya vizesiyle muafiyet, konsolosluk vizesi ve giriş belgeleri.",
+  "ozet": "Meksika Türk vatandaşlarından vize istiyor, ama iki kolay yol var. Geçerli bir ABD, Kanada, İngiltere, Japonya ya da Schengen vizen veya bu ülkelerden oturum iznin varsa vizesiz girebilirsin. Yoksa hava yoluyla gidiyorsan Meksika Göç İdaresi'nin (INM) ücretsiz elektronik vizesini (SAE) alabilirsin; kara ya da deniz yolu için Ankara Büyükelçiliği'nden konsolosluk vizesi gerekiyor.",
+  "hizli": {
+    "vize_tipi": "Elektronik vize (SAE); muafiyet ya da konsolosluk vizesi",
+    "kalis": "Girişte göç memuru belirler (180 güne kadar)",
+    "islem_suresi": "E-vize genellikle hemen ya da kısa sürede",
+    "ucret": "E-vize ücretsiz",
+    "basvuru": "Çevrim içi (inm.gob.mx); konsolosluk vizesi için Ankara Büyükelçiliği",
+    "en_erken_basvuru": "Uçuştan birkaç gün önce (e-vize 30 gün geçerli)"
+  },
+  "surec": [
+    {
+      "baslik": "Muafiyetin var mı, kontrol et",
+      "metin": "Pasaportunda geçerli bir ABD, Kanada, Japonya, İngiltere ya da Schengen vizesi veya bu ülkelerden daimi oturum iznin varsa Meksika vizesi almadan gidebilirsin. Büyükelçilik bu vizenin çok girişli olmasını şart koşuyor; tek girişli Schengen vizesiyle gideceksen önceden teyit et."
+    },
+    {
+      "baslik": "E-vize (SAE) başvurusu yap",
+      "metin": "Muafiyetin yoksa ve hava yoluyla, SAE sistemine katılan bir havayoluyla uçacaksan INM'nin resmi sitesinden ücretsiz başvur. Başvuru için kimseye ücret ödeme; resmi sistem ücretsiz."
+    },
+    {
+      "baslik": "E-vizeyi yazdır, tarihine dikkat et",
+      "metin": "E-vize düzenlendiği tarihten itibaren 30 gün içinde tek giriş için geçerli. Uçuş tarihine yakın başvur ki geçerlilik bitmeden gir."
+    },
+    {
+      "baslik": "Giriş belgelerini yanında taşı",
+      "metin": "Göç memuru otel rezervasyonu, dönüş bileti, seyahat amacı ve maddi yeterlilik belgesi isteyebilir. T.C. Dışişleri, davet varsa noter onaylı davet mektubunu da yanında bulundurmanı öneriyor."
+    },
+    {
+      "baslik": "Kara veya deniz yoluyla gideceksen konsolosluk vizesi al",
+      "metin": "E-vize yalnızca hava yolu girişleri için geçerli. ABD'den kara yoluyla geçecek ya da kruvaziyerle gelecek ve muafiyeti olmayanlar Ankara Büyükelçiliği'nden randevuyla konsolosluk vizesi almalı."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "E-vize ile girişte",
+      "liste": [
+        "Bordo pasaport ve e-vize çıktısı",
+        "Doldurulmuş FMM göç formu",
+        "Otel rezervasyonu ve dönüş ya da devam bileti",
+        "Seyahat amacını gösteren belgeler (davet varsa noter onaylı davet mektubu)",
+        "Maddi yeterlilik belgesi (banka dökümü, kredi kartı)"
+      ]
+    },
+    {
+      "grup": "Konsolosluk vizesi",
+      "liste": [
+        "En az 6 ay geçerli pasaport ve fotokopisi",
+        "Elle doldurulmuş başvuru formu ve biyometrik fotoğraf",
+        "İşveren yazısı",
+        "Son 3 ayın maaş bordrosu ve banka dökümü",
+        "İspanyolca ya da İngilizce olmayan belgelerin tercümesi"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "Meksika Göç İdaresi (INM) / Meksika Ankara Büyükelçiliği",
+    "url": "https://embamex.sre.gob.mx/turquia/index.php/consular-services/electronic-visa",
+    "merkezler": [
+      "Çevrim içi (e-vize)",
+      "Ankara"
+    ],
+    "not": "E-vize randevusuz ve çevrim içi; başvuru bağlantısı büyükelçilik sayfasında. Konsolosluk vizesi için Ankara Büyükelçiliği'nde şahsen biyometri ve mülakat randevusu gerekiyor. Büyükelçilik hiçbir seyahat acentesiyle anlaşmalı değil."
+  },
+  "ucretler": [
+    {
+      "kalem": "Elektronik vize (SAE)",
+      "tutar": "Ücretsiz",
+      "not": "Ücret isteyen siteler resmi değil"
+    },
+    {
+      "kalem": "Konsolosluk vizesi",
+      "tutar": "Yaklaşık 40 USD",
+      "not": "Büyükelçilik sayfasındaki tutar 2020 tarihli; güncel harcı büyükelçilikten teyit et. İade edilmez"
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "Elektronik vize (SAE)",
+      "aciklama": "Yalnızca bordo pasaport sahiplerine, hava yoluyla girişte. 30 gün içinde tek giriş; kalış süresini sınırdaki göç memuru belirler."
+    },
+    {
+      "ad": "Vize muafiyeti",
+      "aciklama": "Geçerli ABD, Kanada, Japonya, İngiltere ya da Schengen vizesi veya bu ülkelerden daimi oturum izni sahipleri için; hava, kara ve deniz yoluyla."
+    },
+    {
+      "ad": "Konsolosluk vizesi",
+      "aciklama": "Turizm, iş görüşmesi, konferans, kısa eğitim için; 6 ay geçerli, çok girişli, hava, kara ve deniz yolu."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Mümkün",
+    "metin": "E-vize tek girişlidir. Ankara Büyükelçiliği'nden alınan konsolosluk vizesi ise 6 ay geçerli ve çok girişli. Sık gidiyorsan en pratik yol, geçerli çok girişli bir ABD, Kanada, İngiltere ya da Schengen vizesiyle muafiyetten yararlanmak; bu vize geçerli olduğu sürece Meksika vizesine gerek kalmaz."
+  },
+  "ipuclari": [
+    "ABD vizen varsa Meksika için ayrıca başvurmana gerek yok; pasaportundaki vizenin seyahat boyunca geçerli olduğundan emin ol.",
+    "E-vizeyi uçuştan birkaç gün önce al; 30 günlük geçerlilik süresi dolmadan Meksika'ya girmiş olmalısın.",
+    "Girişte otel rezervasyonu, dönüş bileti ve yeterli para gösterememek geri çevrilmenin en sık sebeplerinden; belgeleri basılı taşı.",
+    "Uçuşun SAE sistemine katılan bir havayoluyla olmalı; bileti alırken havayoluna sor."
+  ],
+  "sss": [
+    {
+      "soru": "Meksika Türklerden vize istiyor mu?",
+      "cevap": "Evet, ama geçerli ABD, Kanada, Japonya, İngiltere ya da Schengen vizesi veya bu ülkelerden daimi oturumu olanlar muaf. Diğerleri hava yoluyla gidiyorsa ücretsiz e-vize alabiliyor."
+    },
+    {
+      "soru": "Meksika e-vizesi nasıl alınır?",
+      "cevap": "Meksika Göç İdaresi'nin (INM) elektronik yetkilendirme sisteminden çevrim içi ve ücretsiz başvurursun. E-vize 30 gün içinde tek giriş için geçerli ve yalnızca hava yolu girişlerinde kullanılabiliyor."
+    },
+    {
+      "soru": "ABD vizesiyle Meksika'ya gidilir mi?",
+      "cevap": "Evet. Geçerli bir ABD vizesi (büyükelçiliğe göre çok girişli) varsa Meksika vizesi gerekmez; hava, kara ya da deniz yoluyla girebilirsin."
+    },
+    {
+      "soru": "Meksika'da ne kadar kalabilirim?",
+      "cevap": "Kalış süresini girişte göç memuru belirler; 180 güne kadar verilebilir ama genellikle seyahat planına göre daha kısa süre yazılır. Dönüş biletin ve otel rezervasyonun bunu belirlemede önemli."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Meksika Ankara Büyükelçiliği: Elektronik vize",
+      "url": "https://embamex.sre.gob.mx/turquia/index.php/consular-services/electronic-visa"
+    },
+    {
+      "ad": "Meksika Göç İdaresi (INM): Elektronik yetkilendirme sistemi",
+      "url": "https://www.inm.gob.mx/sae/publico/en/solicitud.html"
+    },
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

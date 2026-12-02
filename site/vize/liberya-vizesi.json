@@ -1,0 +1,70 @@
+{
+  "slug": "liberya-vizesi",
+  "ulke": "Liberya",
+  "ulke_en": "Liberia",
+  "iso": "LR",
+  "bolge": "Afrika",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "kapida",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Liberya Vizesi 2026: Kapıda Vize Ön Başvurusu ve Süreç",
+  "seo_aciklama": "Liberya vizesi nasıl alınır? Monrovia Roberts Havalimanı'nda kapıda vize için en az bir hafta önce yapılan çevrim içi başvuru, belgeler ve dikkat edilecekler.",
+  "ozet": "Liberya'ya gitmek için vize gerekiyor. Türk vatandaşları vizeyi Monrovia'daki Roberts Uluslararası Havalimanı'nda kapıda alabiliyor, ama bunun için en az bir hafta önce Liberya Göç İdaresi'nin sitesinden çevrim içi ön başvuru yapmak zorunlu.",
+  "hizli": {
+    "vize_tipi": "Kapıda vize (çevrim içi ön başvurulu)",
+    "kalis": "Resmi portalda belirtilir",
+    "islem_suresi": "Ön başvuru en az 1 hafta önce",
+    "ucret": "Resmi portalda",
+    "basvuru": "Çevrim içi ön başvuru, vize Roberts Havalimanı'nda",
+    "en_erken_basvuru": "Varıştan en geç 1 hafta önce"
+  },
+  "surec": [
+    { "baslik": "Ön başvuruyu yap", "metin": "Liberya Göç İdaresi'nin kapıda vize portalında formu doldur. T.C. Dışişleri'ne göre bunu varıştan en az bir hafta önce yapman gerekiyor." },
+    { "baslik": "Ücreti öde ve onayı bekle", "metin": "Ücret ve ödeme yöntemi başvuru sırasında gösterilir. Onay e-postanı yazdır." },
+    { "baslik": "Yalnızca Roberts Havalimanı'ndan gir", "metin": "Kapıda vize yalnızca Monrovia Roberts Uluslararası Havalimanı'na gelenler için geçerli; kara sınırlarında bu yol yok." },
+    { "baslik": "Girişte vizeni al", "metin": "Pasaport kontrolünde onay belgeni, dönüş biletini ve konaklama bilgini göster; vize pasaportuna işlenir." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "Girişten sonra en az 6 ay geçerli pasaport",
+      "Çevrim içi ön başvuru onayının çıktısı",
+      "Dönüş ya da devam bileti",
+      "Otel rezervasyonu ya da davet mektubu",
+      "Uluslararası sarı humma aşı kartı"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Liberya Göç İdaresi (LIS) kapıda vize portalı",
+    "url": "https://apply.visaonarrival.lis.gov.lr/",
+    "merkezler": ["Çevrim içi", "Monrovia Roberts Uluslararası Havalimanı"],
+    "not": "Kapıda vize turizm, iş ve transit amaçlı seyahatler için. Portal zaman zaman açılmayabiliyor; son haftaya bırakma."
+  },
+  "ucretler": [
+    { "kalem": "Kapıda vize ücreti", "tutar": "Resmi portalda", "not": "Başvuru sırasında gösterilir" }
+  ],
+  "vize_turleri": [
+    { "ad": "Kapıda vize (turistik, ticari, transit)", "aciklama": "Çevrim içi ön başvuruyla Roberts Havalimanı'nda verilir." },
+    { "ad": "Büyükelçilik vizesi", "aciklama": "Kara yoluyla girecekler ya da uzun kalacaklar için Liberya temsilciliği üzerinden." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Nadiren",
+    "metin": "Kapıda vize kısa ziyaretler içindir. Uzun kalış, çalışma ya da oturum için Liberya Göç İdaresi'nden oturum izni ve Çalışma Bakanlığı'ndan çalışma izni gerekiyor."
+  },
+  "ipuclari": [
+    "Ön başvuru bir haftadan kısa sürede yapılırsa onay yetişmeyebilir; biletini almadan önce başvur.",
+    "Fildişi Sahili ya da Sierra Leone'den kara yoluyla geçeceksen kapıda vize işine yaramaz; önceden temsilcilikten vize al.",
+    "Sarı humma aşı kartın girişte kontrol edilir."
+  ],
+  "sss": [
+    { "soru": "Liberya'ya kapıda vize var mı?", "cevap": "Evet, ama yalnızca Monrovia Roberts Uluslararası Havalimanı'nda ve en az bir hafta önce çevrim içi ön başvuru yaptıysan." },
+    { "soru": "Liberya vizesi için nereye başvurulur?", "cevap": "Liberya Göç İdaresi'nin kapıda vize portalına (apply.visaonarrival.lis.gov.lr)." },
+    { "soru": "Liberya vize ücreti ne kadar?", "cevap": "Güncel ücret başvuru sırasında portalda gösteriliyor." }
+  ],
+  "kaynaklar": [
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" },
+    { "ad": "Liberya Göç İdaresi: Kapıda vize başvurusu (resmi)", "url": "https://apply.visaonarrival.lis.gov.lr/" },
+    { "ad": "Liberya Göç İdaresi (resmi)", "url": "https://lis.gov.lr/" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

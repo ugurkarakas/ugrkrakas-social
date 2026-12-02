@@ -1,0 +1,73 @@
+{
+  "slug": "fildisi-sahili-vizesi",
+  "ulke": "Fildişi Sahili",
+  "ulke_en": "Côte d'Ivoire",
+  "iso": "CI",
+  "bolge": "Afrika",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "e-vize",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Fildişi Sahili Vizesi 2026: E-Vize, Ücret ve Belgeler",
+  "seo_aciklama": "Fildişi Sahili vizesi nasıl alınır? SNEDAI ön kaydı, 73 € ücret, 48 saatlik onay süresi, Abidjan havalimanında biyometrik vize ve gereken belgeler.",
+  "ozet": "Fildişi Sahili'ne gitmek için vize gerekiyor. Resmi SNEDAI sitesinde çevrim içi ön kayıt yapıp 73 € ödüyorsun; onay e-postayla geliyor, vize ise Abidjan havalimanında parmak izi ve fotoğraf alındıktan sonra pasaportuna basılıyor.",
+  "hizli": {
+    "vize_tipi": "Biyometrik e-vize (ön kayıt + havalimanında basım)",
+    "kalis": "3 ay geçerli, çok girişli",
+    "islem_suresi": "Genellikle 48 iş saati, kontrollerle uzayabilir",
+    "ucret": "73 € (banka masrafı dahil)",
+    "basvuru": "Çevrim içi, snedai.com; vize Abidjan havalimanında verilir",
+    "en_erken_basvuru": "Onaylı ön kayıt 3 ay geçerli"
+  },
+  "surec": [
+    { "baslik": "Ön kayıt formunu doldur", "metin": "snedai.com üzerinden kişisel bilgilerini, seyahat bilgilerini ve Fildişi Sahili'ndeki irtibat kişisini gir." },
+    { "baslik": "Belgeleri yükle ve öde", "metin": "Pasaport, uçuş rezervasyonu ve davet ya da konaklama belgesini yükle (her biri en fazla 1 MB). 73 € ücreti Visa ya da Mastercard ile öde." },
+    { "baslik": "Onay e-postasını bekle", "metin": "Sonuç genellikle 48 iş saati içinde barkodlu bir belgeyle e-postana gelir. Bu belge vizenin kendisi değil, havalimanında vize almanı sağlayan ön onay." },
+    { "baslik": "Abidjan'da vizeni al", "metin": "Abidjan havalimanındaki 'Visa aéroport' bölümüne git; parmak izi ve fotoğrafın alınır, vize pasaportuna basılır. Gişeler 7/24 açık." }
+  ],
+  "evraklar": [
+    { "grup": "Çevrim içi yüklenecekler", "liste": [
+      "Pasaport bilgi sayfası (başvuru tarihinde en az 6 ay geçerli)",
+      "Gidiş-dönüş uçuş rezervasyonu",
+      "İmzalı, kaşeli ve onaylı davet mektubu ya da konaklama belgesi"
+    ] },
+    { "grup": "Havalimanında gösterilecekler", "liste": [
+      "Ödeme makbuzunun aslı",
+      "Onaylı ön kayıt belgesi",
+      "Pasaport",
+      "Uluslararası sarı humma aşı kartı"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "SNEDAI (resmi vize sistemi)",
+    "url": "https://snedai.com/e-visa/",
+    "merkezler": ["Çevrim içi", "Abidjan Félix Houphouët-Boigny Havalimanı"],
+    "not": "Randevu gerekmez. Resmi olarak tanınan tek başvuru sitesi SNEDAI; arama sonuçlarındaki ücretli aracı sitelere dikkat et."
+  },
+  "ucretler": [
+    { "kalem": "E-vize (ön kayıt)", "tutar": "73 €", "not": "70 € başvuru + 3 € çevrim içi ödeme komisyonu; ret durumunda iade edilmez" }
+  ],
+  "vize_turleri": [
+    { "ad": "Biyometrik havalimanı vizesi", "aciklama": "Turistik ve iş seyahatleri için; 3 ay geçerli, çok girişli. Yalnızca Abidjan havalimanından girişte geçerli." },
+    { "ad": "Büyükelçilik vizesi", "aciklama": "Kara ya da deniz yoluyla girecekler ya da resmi pasaport sahipleri için temsilcilik üzerinden." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Nadiren",
+    "metin": "Biyometrik vize 3 ay geçerli ve çok girişli. Daha uzun kalış ya da çalışma için Fildişi Sahili makamlarından oturum izni gerekiyor."
+  },
+  "ipuclari": [
+    "Davet mektubu ya da konaklama belgesi eksikse başvuru reddediliyor; otel rezervasyonu yerine otelden imzalı belge iste.",
+    "Kara yoluyla (Gana, Liberya vb.) gireceksen havalimanı vizesi geçerli değil; önceden temsilcilikle görüş.",
+    "Sarı humma aşı kartın yoksa girişte sorun yaşarsın."
+  ],
+  "sss": [
+    { "soru": "Fildişi Sahili vizesi ne kadar?", "cevap": "Resmi SNEDAI sistemine göre 73 €, banka masrafı dahil." },
+    { "soru": "Fildişi Sahili vizesi kaç günde çıkar?", "cevap": "Ön kayıt onayı genellikle 48 iş saati içinde gelir; ek kontrol gerekirse uzayabilir. Vize havalimanında aynı gün basılır." },
+    { "soru": "Fildişi Sahili e-vizesi kaç gün geçerli?", "cevap": "Verilen vize 3 ay geçerli ve çok girişli. Onaylı ön kayıt belgesi de onay tarihinden itibaren 3 ay kullanılabilir." }
+  ],
+  "kaynaklar": [
+    { "ad": "SNEDAI: Fildişi Sahili e-vize (resmi)", "url": "https://snedai.com/e-visa/" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

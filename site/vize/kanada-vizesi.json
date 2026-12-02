@@ -1,0 +1,196 @@
+{
+  "slug": "kanada-vizesi",
+  "ulke": "Kanada",
+  "ulke_en": "Canada",
+  "iso": "CA",
+  "bolge": "Kuzey Amerika",
+  "grup": "yok",
+  "populer": true,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Kanada Vizesi 2026: Evraklar, Ücret, Biyometri ve Süreç",
+  "seo_aciklama": "Kanada ziyaretçi vizesi nasıl alınır? IRCC başvurusu, 100 CAD harç ve 85 CAD biyometri, VFS Ankara, gerekli evraklar ve 10 yıla kadar çok girişli vize.",
+  "ozet": "Kanada'ya turistik, aile ziyareti ya da kısa iş seyahati için ziyaretçi vizesi (TRV) gerekiyor; Türk vatandaşları eTA'ya uygun değil. Başvuruyu IRCC portalından çevrim içi yapıp ücreti ödüyorsun, ardından VFS Global merkezinde biyometri veriyorsun. Vize 10 yıla kadar, pasaportunun ya da biyometrinin geçerliliği ile sınırlı olarak çok girişli verilebiliyor.",
+  "hizli": {
+    "vize_tipi": "Ziyaretçi vizesi (Temporary Resident Visa)",
+    "kalis": "Her girişte genellikle 6 aya kadar (sınır görevlisi belirler)",
+    "islem_suresi": "Değişken; güncel süre IRCC sitesinde",
+    "ucret": "100 CAD harç + 85 CAD biyometri",
+    "basvuru": "IRCC çevrim içi + VFS Global (Ankara)",
+    "en_erken_basvuru": "İşlem süresine göre birkaç ay önce"
+  },
+  "surec": [
+    {
+      "baslik": "eTA değil vize gerektiğini kontrol et",
+      "metin": "Türk vatandaşları Kanada'ya eTA ile giremiyor; ziyaretçi vizesi gerekiyor. ABD'de daimi oturum iznin (green card) varsa vize yerine eTA yeterli."
+    },
+    {
+      "baslik": "IRCC hesabı aç ve formu doldur",
+      "metin": "IRCC Portal üzerinden çevrim içi başvuru yap. Sistem cevaplarına göre sana özel bir evrak listesi çıkarır. Kağıt başvuru yalnızca engellilik gibi istisnai durumlarda kabul ediliyor."
+    },
+    {
+      "baslik": "Belgeleri yükle",
+      "metin": "Pasaportunun taramasını ve kişisel evrak listesindeki belgeleri dijital olarak yükle. Pasaportun yenilenecekse bunu başvurudan önce yap; vize pasaport süresini aşamaz."
+    },
+    {
+      "baslik": "Ücretleri öde",
+      "metin": "100 CAD vize harcı ve 85 CAD biyometri ücretini başvurunun sonunda kartla ödersin. 5 ve daha fazla kişilik aile başvurusunda vize harcı en fazla 500 CAD, biyometri en fazla 170 CAD."
+    },
+    {
+      "baslik": "Biyometri randevusu al",
+      "metin": "Başvurudan sonra biyometri talimat mektubu gelir. Bu mektupla VFS Global'den randevu alıp parmak izi ve fotoğraf verirsin; gecikmemek için randevuyu hemen al."
+    },
+    {
+      "baslik": "Ek talepleri takip et",
+      "metin": "IRCC ek belge, tıbbi muayene ya da mülakat isteyebilir. Hesabını düzenli kontrol et."
+    },
+    {
+      "baslik": "Pasaportunu gönder",
+      "metin": "Onay olursa pasaport talebi (passport request) gelir. Pasaportunu VFS Global'e teslim edersin, vize etiketi basılıp sana geri verilir."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "Herkes için",
+      "liste": [
+        "Pasaport: planlanan seyahat tarihinden itibaren en az 6 ay geçerli (dijital kopya)",
+        "Son 6 aya ait banka hesap dökümü",
+        "Seyahat planı (uçuş ve otel rezervasyonu)",
+        "Seyahat geçmişi: önceki vizeler ve giriş-çıkış damgaları",
+        "Nüfus kayıt örneği ve varsa evlilik cüzdanı",
+        "Kişisel evrak listende istenen diğer belgeler"
+      ]
+    },
+    {
+      "grup": "Çalışanlar ve işverenler",
+      "liste": [
+        "İşveren yazısı (görev, maaş, izin tarihleri) ve SGK hizmet dökümü",
+        "Maaş bordroları",
+        "İşverensen vergi levhası, faaliyet belgesi, ticaret sicil gazetesi"
+      ]
+    },
+    {
+      "grup": "Aile ya da arkadaş ziyareti",
+      "liste": [
+        "Kanada'daki kişiden davet mektubu",
+        "Davet edenin Kanada statüsünü (vatandaşlık, oturum) gösteren belge",
+        "Akrabalık ilişkisini gösteren belge"
+      ]
+    },
+    {
+      "grup": "Öğrenciler ve 18 yaş altı",
+      "liste": [
+        "Öğrenci belgesi",
+        "18 yaş altı: yalnız ya da tek ebeveynle seyahatte seyahat izin mektubu"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "VFS Global",
+    "url": "https://visa.vfsglobal.com/tur/en/can",
+    "merkezler": [
+      "Ankara"
+    ],
+    "not": "Başvuru IRCC portalında yapılır; VFS Global yalnızca biyometri ve pasaport teslimi için. VFS sayfasında Ankara (Regnum Sky Tower) merkezi listeleniyor; başka şehirde merkez olup olmadığını VFS sitesinden kontrol et. VFS hizmet bedelleri 1 Mayıs 2026'da güncellendi."
+  },
+  "ucretler": [
+    {
+      "kalem": "Ziyaretçi vizesi harcı",
+      "tutar": "100 CAD",
+      "not": "Kişi başı; ret durumunda iade edilmez"
+    },
+    {
+      "kalem": "Ziyaretçi vizesi harcı (5+ kişilik aile)",
+      "tutar": "En fazla 500 CAD",
+      "not": ""
+    },
+    {
+      "kalem": "Biyometri ücreti",
+      "tutar": "85 CAD",
+      "not": "Aile için en fazla 170 CAD"
+    },
+    {
+      "kalem": "VFS hizmet bedelleri (kurye, pasaport iadesi vb.)",
+      "tutar": "Ayrıca ücretli",
+      "not": "1 Mayıs 2026'dan beri yeni tarifeler geçerli; tutar VFS sitesinde"
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "Turistik",
+      "aciklama": "Gezi amaçlı ziyaretçi vizesi."
+    },
+    {
+      "ad": "Aile / arkadaş ziyareti",
+      "aciklama": "Kanada'daki yakının davetiyle. Kanada vatandaşı ya da daimi oturumlu çocuklarını ziyaret eden ebeveyn ve büyükanne-büyükbabalar için 'Super Visa' seçeneği de var."
+    },
+    {
+      "ad": "Ticari ziyaret",
+      "aciklama": "Toplantı, fuar, konferans. Kanada iş piyasasına girmeden yapılan faaliyetler için."
+    },
+    {
+      "ad": "Transit",
+      "aciklama": "Kanada'da 48 saatten kısa aktarma için transit vizesi (ücretsiz) gerekir."
+    },
+    {
+      "ad": "Öğrenim ve çalışma izinleri",
+      "aciklama": "6 aydan uzun eğitim ve çalışma için ayrı izinler gerekir."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Evet",
+    "metin": "Kanada ziyaretçi vizesi 10 yıla kadar çok girişli olarak verilebiliyor; ancak pasaportunun ya da biyometrinin bitiş tarihini geçemez ve memur daha kısa süre de verebilir. 2024'ten beri en uzun süre otomatik verilmiyor; memur seyahat amacına ve geçmişine göre süreyi belirliyor. Her girişte kalış süresini sınırdaki görevli belirler, genellikle 6 aya kadar."
+  },
+  "ipuclari": [
+    "Pasaportunun süresi kısa ise önce yenile; vize pasaportun bitiş tarihinden sonraya verilmiyor.",
+    "Banka dökümünde başvurudan hemen önceki açıklanamayan büyük para girişleri şüphe uyandırır; düzenli gelir göster.",
+    "Önceki ABD, İngiltere ve Schengen vizelerini ekle; iyi seyahat geçmişi en güçlü destek.",
+    "Biyometri talimat mektubu geldiğinde randevuyu hemen al; son 10 yılda biyometri verdiysen tekrar gerekmeyebilir.",
+    "IRCC hesabındaki mesajları düzenli kontrol et; ek belge talebine geç cevap vermek başvuruyu geciktirir ya da ret sebebi olur."
+  ],
+  "sss": [
+    {
+      "soru": "Kanada vizesi kaç günde çıkar?",
+      "cevap": "Süre başvuru yoğunluğuna göre değişiyor. IRCC sitesindeki işlem süresi aracından Türkiye için güncel süreye bak ve seyahatinden birkaç ay önce başvur."
+    },
+    {
+      "soru": "Kanada vize ücreti ne kadar?",
+      "cevap": "Ziyaretçi vizesi harcı kişi başı 100 CAD, biyometri 85 CAD. Buna kurye gibi isteğe bağlı VFS hizmetleri eklenebilir."
+    },
+    {
+      "soru": "Türk vatandaşları Kanada'ya eTA ile girebilir mi?",
+      "cevap": "Hayır. Türk vatandaşları ziyaretçi vizesine tabi; eTA'ya uygun ülkeler arasında Türkiye yok. ABD green card sahipleri ise vize yerine eTA ile girebiliyor."
+    },
+    {
+      "soru": "Kanada 10 yıllık vize veriyor mu?",
+      "cevap": "Evet, 10 yıla kadar çok girişli vize verilebiliyor; ama süre pasaportunun ve biyometrinin geçerliliğiyle sınırlı ve memur daha kısa süre verebilir."
+    },
+    {
+      "soru": "Kanada vizesi başvurusu nereye yapılır?",
+      "cevap": "Başvuru IRCC portalından çevrim içi yapılır. Biyometri ve pasaport teslimi için Türkiye'de VFS Global'in Ankara'daki merkezine gidilir."
+    },
+    {
+      "soru": "Kanada vizesi reddedilirse ne yapabilirim?",
+      "cevap": "Ret mektubunda gerekçe yazar; daha ayrıntılı gerekçe için memur notlarını (GCMS) talep edebilirsin. Eksikleri gidererek yeniden başvurabilirsin."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "IRCC: Ziyaretçi vizesi başvurusu (resmi)",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/apply-visitor-visa.html"
+    },
+    {
+      "ad": "IRCC: eTA başvurusu ve uygunluk",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/apply.html"
+    },
+    {
+      "ad": "VFS Global Kanada Türkiye",
+      "url": "https://visa.vfsglobal.com/tur/en/can"
+    },
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

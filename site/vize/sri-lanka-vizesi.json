@@ -1,0 +1,119 @@
+{
+  "slug": "sri-lanka-vizesi",
+  "ulke": "Sri Lanka",
+  "ulke_en": "Sri Lanka",
+  "iso": "LK",
+  "bolge": "Asya",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "eta",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Sri Lanka Vizesi 2026: Ücretsiz ETA, 30 Gün Kalış",
+  "seo_aciklama": "Sri Lanka vizesi 2026: Türk vatandaşları 25 Mayıs 2026'dan beri ücretsiz ETA ile 30 gün kalabiliyor. Başvuru eta.gov.lk üzerinden, çift giriş hakkı.",
+  "ozet": "Sri Lanka'ya girmek için yola çıkmadan Elektronik Seyahat İzni (ETA) alman gerekiyor. 25 Mayıs 2026'dan beri Türkiye, ETA'nın ücretsiz verildiği 40 ülke arasında: 30 gün geçerli, çift girişli turist vizesi resmi portal eta.gov.lk üzerinden ücretsiz alınıyor.",
+  "hizli": {
+    "vize_tipi": "Turist ETA (çift giriş)",
+    "kalis": "İlk girişten itibaren 30 gün",
+    "islem_suresi": "Genellikle kısa; resmi süre belirtilmiyor",
+    "ucret": "Ücretsiz (25 Mayıs 2026'dan beri)",
+    "basvuru": "Çevrim içi, eta.gov.lk",
+    "en_erken_basvuru": "Uçuştan önce mutlaka"
+  },
+  "surec": [
+    {
+      "baslik": "Resmi ETA portalına gir",
+      "metin": "Başvuruyu eta.gov.lk üzerinden yap; ETA ücretli veren aracı sitelere dikkat et."
+    },
+    {
+      "baslik": "Turist ETA formunu doldur",
+      "metin": "Pasaport bilgilerini, varış tarihini ve konaklama adresini gir."
+    },
+    {
+      "baslik": "Onayı al",
+      "metin": "Türk vatandaşları için ETA ücretsiz. Onay e-postasının çıktısını ya da ekran görüntüsünü yanında taşı."
+    },
+    {
+      "baslik": "Gerekirse uzatma yap",
+      "metin": "30 günden fazla kalacaksan Sri Lanka Göç Dairesi'ne ücretli uzatma başvurusu yap."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "Herkes için",
+      "liste": [
+        "Pasaport: en az 6 ay geçerli",
+        "ETA onayı",
+        "Dönüş ya da devam bileti",
+        "Konaklama bilgisi"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "Sri Lanka Göç Dairesi ETA portalı",
+    "url": "https://eta.gov.lk/",
+    "merkezler": [
+      "Çevrim içi"
+    ],
+    "not": "25 Mayıs 2026'dan önce ödenmiş ETA ücretleri iade edilmiyor. Ücretsiz olsa da ETA'yı varıştan önce almak zorunlu."
+  },
+  "ucretler": [
+    {
+      "kalem": "Turist ETA (30 gün)",
+      "tutar": "Ücretsiz",
+      "not": "25 Mayıs 2026'dan beri 40 ülke için"
+    },
+    {
+      "kalem": "Vize uzatma",
+      "tutar": "Ücretli",
+      "not": "Tutar resmi portalda belirtilmiyor"
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "Turist ETA",
+      "aciklama": "30 gün, çift giriş; ücretsiz."
+    },
+    {
+      "ad": "Ticari ETA / vize",
+      "aciklama": "İş amaçlı ziyaretler için ayrı başvuru; ücretsiz kapsamına girip girmediğini portalda kontrol et."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Hayır",
+    "metin": "Ücretsiz turist ETA 30 gün geçerli ve çift girişli. Daha uzun kalmak için ülke içinden ücretli uzatma başvurusu yapılabiliyor; 1 yıllık turist vizesi yok."
+  },
+  "ipuclari": [
+    "Çift giriş hakkı sayesinde Maldivler ya da Hindistan'a gidip 30 gün içinde dönebilirsin.",
+    "ETA'yı uçuştan birkaç gün önce al; havayolu check-in'de sorulabilir.",
+    "Aracı sitelerin 'Sri Lanka ETA' için para istemesine dikkat; Türk vatandaşları için resmi ücret yok."
+  ],
+  "sss": [
+    {
+      "soru": "Sri Lanka vizesi Türklere ücretsiz mi?",
+      "cevap": "Evet. 25 Mayıs 2026'dan beri Türkiye, turist ETA'nın ücretsiz verildiği 40 ülke arasında."
+    },
+    {
+      "soru": "Sri Lanka'ya vizesiz gidilebilir mi?",
+      "cevap": "Hayır, ETA almak zorunlu; yalnızca ücreti kaldırıldı."
+    },
+    {
+      "soru": "Sri Lanka ETA ile kaç gün kalabilirim?",
+      "cevap": "İlk girişten itibaren 30 gün; bu süre içinde iki kez giriş yapabilirsin."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Sri Lanka resmi ETA portalı",
+      "url": "https://eta.gov.lk/"
+    },
+    {
+      "ad": "Sri Lanka Göç Dairesi: 40 ülkeye ücretsiz turist vizesi (PDF)",
+      "url": "https://www.immigration.gov.lk/content/files/visa/Free%20Tourist%20Visas%20for%20Nationals%20of%2040%20Selected%20Countries.pdf"
+    },
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

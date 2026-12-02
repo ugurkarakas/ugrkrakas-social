@@ -1,0 +1,75 @@
+{
+  "slug": "ruanda-vizesi",
+  "ulke": "Ruanda",
+  "ulke_en": "Rwanda",
+  "iso": "RW",
+  "bolge": "Afrika",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "kapida",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Ruanda Vizesi 2026: Kapıda Vize, Irembo ve Doğu Afrika Vizesi",
+  "seo_aciklama": "Ruanda'ya Türk vatandaşları kapıda vize alabiliyor: 30 gün 50 USD. Irembo ile önceden başvuru, 100 USD'lik Doğu Afrika Turist Vizesi ve gerekli belgeler.",
+  "ozet": "Ruanda 2018'den beri tüm ülke vatandaşlarına kapıda vize veriyor; Türk vatandaşları Kigali'ye inince 30 günlük tek girişli vizeyi 50 USD'ye alabiliyor. İstersen Irembo portalından önceden başvurabilir ya da Kenya ve Uganda'yı da kapsayan Doğu Afrika Turist Vizesi'ni seçebilirsin.",
+  "hizli": {
+    "vize_tipi": "Kapıda vize ya da Irembo üzerinden çevrim içi vize",
+    "kalis": "Tek girişte 30 gün",
+    "islem_suresi": "Kapıda hemen; Irembo başvurusu 7 iş günü",
+    "ucret": "30 gün tek giriş 50 USD",
+    "basvuru": "Sınır kapısı ya da çevrim içi (Irembo)",
+    "en_erken_basvuru": "Kapıda alacaksan önceden başvuru gerekmez"
+  },
+  "surec": [
+    { "baslik": "Yolunu seç", "metin": "Sadece Ruanda'ya gidiyorsan kapıda vize yeterli. Uganda ve Kenya'yı da gezeceksen Doğu Afrika Turist Vizesi'ni (EATV) Ruanda'dan almak mantıklı; bu durumda ilk girişin Ruanda olmalı." },
+    { "baslik": "İstersen Irembo'dan önceden başvur", "metin": "irembo.gov.rw üzerinde 'Visa Application' hizmetinden başvurabilirsin; işlem 7 iş günü sürüyor. Ücreti çevrim içi ya da varışta ödeyebilirsin. Ruanda yetkili acente tanımıyor; resmi portal dışında ödeme yapma." },
+    { "baslik": "Belgeleri yanına al", "metin": "Girişte en az 6 ay geçerli pasaport, dönüş bileti ve konaklama bilgisi hazır olsun." },
+    { "baslik": "Kigali'de vizeni al", "metin": "Varışta ücreti öde, vizen pasaportuna işlensin. Ücret iade edilmez." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "Girişte en az 6 ay geçerli pasaport",
+      "Dönüş ya da devam bileti",
+      "Otel ya da konaklama bilgisi",
+      "Ücret için kart ya da nakit dolar"
+    ] },
+    { "grup": "Sağlık", "liste": [
+      "Sarıhumma riski olan bir ülkeden (ör. Uganda) geliyorsan sarıhumma aşı sertifikası"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Irembo (Ruanda devlet hizmetleri portalı)",
+    "url": "https://rwandainturkey.gov.rw/services/service-details/tourist-and-business-visa",
+    "merkezler": ["Sınır kapıları ve Kigali Havalimanı", "Çevrim içi (Irembo)"],
+    "not": "Randevu gerekmez. Ruanda'nın Ankara Büyükelçiliği var (Çankaya); ancak vize için büyükelçiliğe gitmen gerekmiyor."
+  },
+  "ucretler": [
+    { "kalem": "Kapıda vize, 30 gün tek giriş", "tutar": "50 USD", "not": "İade edilmez" },
+    { "kalem": "Kapıda vize, 90 gün çok giriş", "tutar": "70 USD", "not": "Ruanda göç idaresi tek giriş için en fazla 50 USD, çok giriş için en fazla 70 USD alındığını belirtiyor" },
+    { "kalem": "Doğu Afrika Turist Vizesi (Ruanda, Uganda, Kenya)", "tutar": "100 USD", "not": "90 gün, çok girişli" }
+  ],
+  "vize_turleri": [
+    { "ad": "Turistik / iş (kapıda)", "aciklama": "30 gün tek girişli; iş ziyareti için davet mektubu istenmiyor." },
+    { "ad": "Doğu Afrika Turist Vizesi (EATV)", "aciklama": "Ruanda, Uganda ve Kenya'yı kapsayan 100 USD'lik, 90 gün geçerli çok girişli vize. Vizeyi ilk gireceğin ülke verir; üç ülke dışına çıkınca geçerliliği biter. Kenya'ya geçişte Kenya'nın zorunlu sağlık sigortası ayrıca istenir." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Hayır",
+    "metin": "Turistler için en uzun seçenek 90 gün geçerli çok girişli vize ya da 90 günlük Doğu Afrika Turist Vizesi. Daha uzun kalış için Ruanda'da göç idaresinden uzatma ya da oturum izni gerekir."
+  },
+  "ipuclari": [
+    "Goril yürüyüşü (Volcanoes Milli Parkı) izinleri vizeden çok daha önce tükenebiliyor; önce izni ayarla.",
+    "Uganda'da da goril görmeyi planlıyorsan EATV ile iki ülke arasında ek vize ücreti ödemeden geçebilirsin.",
+    "Plastik poşet Ruanda'da yasak; bavulunda poşet taşıma, havalimanında el konulabilir."
+  ],
+  "sss": [
+    { "soru": "Ruanda Türklere vize istiyor mu?", "cevap": "Evet, ama tüm ülkelerin vatandaşları gibi Türkler de Ruanda'ya inince kapıda vize alabiliyor. 30 günlük tek girişli vize 50 USD." },
+    { "soru": "Ruanda vizesi önceden alınabilir mi?", "cevap": "Evet, Irembo portalındaki 'Visa Application' hizmetinden başvurabilirsin; işlem 7 iş günü sürüyor." },
+    { "soru": "Doğu Afrika Turist Vizesi nedir?", "cevap": "Ruanda, Uganda ve Kenya'yı 90 gün boyunca çok girişli gezmeye izin veren 100 USD'lik ortak turist vizesi. İlk gireceğin ülkeden alınır; Ruanda'dan aldıysan ilk girişin Ruanda olmalı." }
+  ],
+  "kaynaklar": [
+    { "ad": "Ruanda Ankara Büyükelçiliği: Turistik ve iş vizesi", "url": "https://rwandainturkey.gov.rw/services/service-details/tourist-and-business-visa" },
+    { "ad": "Ruanda Göç İdaresi: Kapıda vize", "url": "https://migration.gov.rw/visa-on-arrival" },
+    { "ad": "Ruanda Singapur Büyükelçiliği: Doğu Afrika Turist Vizesi", "url": "https://www.rwandainsingapore.gov.rw/services/singapore-east-african-tourist-visa" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

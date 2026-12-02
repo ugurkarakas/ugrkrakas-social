@@ -1,0 +1,199 @@
+{
+  "slug": "cin-vizesi",
+  "ulke": "Çin",
+  "ulke_en": "China",
+  "iso": "CN",
+  "bolge": "Asya",
+  "grup": "yok",
+  "populer": true,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Çin Vizesi 2026: Evraklar, Başvuru Merkezi, Ücret, Süre",
+  "seo_aciklama": "Çin vizesi nasıl alınır? İstanbul Çin Vize Merkezi ve Ankara Büyükelçiliği, L tipi turist vizesi, evraklar, ücretler, işlem süresi ve çok girişli vize.",
+  "ozet": "Umuma mahsus pasaportla Çin'e gitmek için önceden vize alman gerekiyor; Türkiye, Çin'in tek taraflı vizesiz giriş listesinde ve 240 saatlik vizesiz transit listesinde yok. Başvuru çevrim içi formla başlıyor, İstanbul'da Çin Vize Başvuru Hizmet Merkezi'ne (CVASC), Ankara'da ise doğrudan Büyükelçiliğe pasaport teslim ediliyor. İşlem genellikle 4 ila 7 iş günü sürüyor.",
+  "hizli": {
+    "vize_tipi": "L (turistik), M (ticari), F, Q/S (aile ziyareti)",
+    "kalis": "Vizede yazan süre; turistikte genellikle giriş başına 30 gün",
+    "islem_suresi": "Ankara'da yaklaşık 4 iş günü, İstanbul'da yaklaşık 7 iş günü",
+    "ucret": "Tek giriş toplamı yaklaşık 3.755 TL (harç + hizmet bedeli)",
+    "basvuru": "İstanbul Çin Vize Başvuru Merkezi (Maslak) ve Ankara Büyükelçiliği",
+    "en_erken_basvuru": "Seyahatten 3 ay önce; en geç 3 ila 4 hafta önce başvur"
+  },
+  "surec": [
+    {
+      "baslik": "Vize türünü belirle",
+      "metin": "Gezi için L, iş görüşmesi ya da fuar (ör. Kanton Fuarı) için M, Çin'de yaşayan bir yakını ziyaret için Q2 ya da S2 vizesi alırsın. Türün belgelerini buna göre hazırlarsın."
+    },
+    {
+      "baslik": "Çevrim içi başvuru formunu doldur",
+      "metin": "Çin Çevrim İçi Vize Başvuru Sistemi (COVA) üzerinden formu doldur, fotoğrafını yükle. İstanbul'da başvuruyorsan merkez, formun ön incelemeden geçmesini istiyor; onay gelmeden merkeze gitme."
+    },
+    {
+      "baslik": "Başvuracağın yeri seç",
+      "metin": "İstanbul'daki Çin Vize Başvuru Hizmet Merkezi (CVASC, Maslak) ya da Ankara'daki Çin Büyükelçiliği konsolosluk bölümü. Ankara'da çevrim içi ön onaydan sonra pasaportunu bizzat teslim ediyorsun."
+    },
+    {
+      "baslik": "Evraklarını hazırla",
+      "metin": "Aşağıdaki listeye göre dosyanı hazırla. Ankara'ya başvuranlardan karekodlu adli sicil kaydı, arşiv kaydı ve tam vukuatlı nüfus kayıt örneği de isteniyor."
+    },
+    {
+      "baslik": "Pasaportunu teslim et ve ücreti öde",
+      "metin": "Belgeler ve pasaportla merkeze git, ücreti öde. 180 günü aşmayan kalışlarda parmak izi alınması 31 Aralık 2026'ya kadar geçici olarak kaldırılmış durumda."
+    },
+    {
+      "baslik": "Ek belge ya da mülakat isteğine hazırlıklı ol",
+      "metin": "Konsolosluk ek belge isteyebilir ya da seni görüşmeye çağırabilir; bu durumda süre uzar."
+    },
+    {
+      "baslik": "Pasaportunu teslim al",
+      "metin": "Teslim tarihinde makbuzunla pasaportunu al. Vizedeki giriş sayısını, geçerlilik tarihini ve giriş başına kalış süresini kontrol et."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "Herkes için",
+      "liste": [
+        "Pasaport: en az 6 ay geçerli, en az 2 boş vize sayfası olan",
+        "Pasaportun kimlik sayfasının fotokopisi",
+        "Çevrim içi doldurulmuş başvuru formunun imzalı çıktısı",
+        "1 adet renkli fotoğraf (33x48 mm, beyaz fon, son 6 ay içinde çekilmiş)",
+        "Varsa önceki Çin vizelerinin fotokopisi"
+      ]
+    },
+    {
+      "grup": "Turistik (L) vize",
+      "liste": [
+        "Gidiş-dönüş uçak rezervasyonu",
+        "Otel rezervasyonu ya da Çin'den davet mektubu",
+        "Gerekirse banka hesap dökümü ve çalışma ya da öğrenci belgesi"
+      ]
+    },
+    {
+      "grup": "Ticari (M) vize",
+      "liste": [
+        "Çin'deki şirketten ya da fuar organizatöründen davet mektubu",
+        "Çalıştığın şirketin görevlendirme yazısı"
+      ]
+    },
+    {
+      "grup": "Ankara'ya başvuranlar için ek",
+      "liste": [
+        "Karekodlu adli sicil kaydı (e-Devlet)",
+        "Adli sicil arşiv kaydı",
+        "Tam vukuatlı nüfus kayıt örneği"
+      ]
+    },
+    {
+      "grup": "Grup turu (L) için",
+      "liste": [
+        "Turizm davet mektubu ve grup seyahat belgeleri; grup en az 5 kişi olmalı"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "Çin Vize Başvuru Hizmet Merkezi (CVASC) İstanbul; Çin Büyükelçiliği Ankara",
+    "url": "https://visaforchina.cn/IST4_EN/tongzhigonggao",
+    "merkezler": [
+      "İstanbul",
+      "Ankara"
+    ],
+    "not": "İstanbul merkezi randevu yerine çevrim içi ön inceleme sistemiyle çalışıyor; ön onaydan sonra merkeze gidiyorsun. Merkeze büyük valizle girilemiyor. Duyurular ve güncel tarife merkezin sitesinde yayımlanıyor."
+  },
+  "ucretler": [
+    {
+      "kalem": "Tek giriş (harç + hizmet bedeli, İstanbul)",
+      "tutar": "Yaklaşık 3.755 TL",
+      "not": "31 Aralık 2026'ya kadar indirimli tarife; güncel tutarı merkezin sitesinden kontrol et"
+    },
+    {
+      "kalem": "Çok girişli (standart)",
+      "tutar": "Yaklaşık 4.370 TL",
+      "not": ""
+    },
+    {
+      "kalem": "6 ay çok girişli",
+      "tutar": "Yaklaşık 4.980 TL",
+      "not": ""
+    },
+    {
+      "kalem": "1 yıl çok girişli",
+      "tutar": "Yaklaşık 6.650 TL",
+      "not": ""
+    },
+    {
+      "kalem": "Ekspres / acil işlem (yalnızca İstanbul)",
+      "tutar": "Yaklaşık 610 TL / 900 TL ek",
+      "not": "Konsolosluğun onayına bağlı, süre garantisi yok"
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "Turistik (L)",
+      "aciklama": "Gezi amaçlı. Bireysel başvuruda uçak ve otel rezervasyonu ya da davet mektubu istenir; ayrıca en az 5 kişilik grup turu vizesi de var."
+    },
+    {
+      "ad": "Ticari (M)",
+      "aciklama": "Fuar, iş görüşmesi ve ticari ziyaretler. Çin'deki şirketten ya da fuardan davet mektubu gerekir."
+    },
+    {
+      "ad": "Aile ziyareti (Q2 / S2)",
+      "aciklama": "Çin vatandaşı ya da Çin'de oturum izniyle yaşayan yakınını ziyaret için."
+    },
+    {
+      "ad": "24 saatlik transit",
+      "aciklama": "Üçüncü bir ülkeye onaylı biletin varsa ve havalimanının transit alanından çıkmadan 24 saat içinde devam ediyorsan vize gerekmez. 240 saatlik vizesiz transit Türk vatandaşlarına uygulanmıyor."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Mümkün",
+    "metin": "Çin 6 aylık ve 1 yıllık çok girişli vize de veriyor; tarifede bu seçenekler ayrı fiyatla yer alıyor. Ancak genelde daha önce Çin'e gidip vizesini kurallara uygun kullanmış, özellikle ticari amaçla sık seyahat eden başvuru sahiplerine veriliyor. İlk başvuruda tek ya da iki girişli vize alman daha olası. Önceki Çin vizelerinin fotokopilerini dosyaya eklemek talebini güçlendirir; karar konsolosluğundur."
+  },
+  "ipuclari": [
+    "Türk vatandaşları Çin'in 30 günlük vizesiz giriş ve 240 saatlik vizesiz transit listelerinde yok; 'Çin vizesi kalktı' haberleri Türkiye'nin Çin vatandaşlarına tanıdığı muafiyetle ilgili.",
+    "Kanton Fuarı dönemlerinde başvurular artıyor; fuar için en az 4 ila 5 hafta önceden davet mektubunu alıp başvur.",
+    "Fotoğraf ölçüsü 33x48 mm; Schengen fotoğrafı (35x45) reddedilebilir.",
+    "Formdaki tarih ve otel bilgileri rezervasyonlarınla aynı olsun.",
+    "Çin'de Google, WhatsApp ve Instagram erişime kapalı; gitmeden önce ödeme için Alipay ya da WeChat Pay kur ve uluslararası kartını tanımla."
+  ],
+  "sss": [
+    {
+      "soru": "Türk vatandaşları Çin'e vizesiz gidebilir mi?",
+      "cevap": "Hayır. Umuma mahsus (bordo) pasaport sahipleri vizeye tabi. Hususi, hizmet ve diplomatik pasaport sahipleri 30 güne kadar vizesiz gidebiliyor. Türkiye'nin Ocak 2026'da Çin vatandaşlarına vizeyi kaldırması karşılıklı değil."
+    },
+    {
+      "soru": "Çin vizesi kaç günde çıkar?",
+      "cevap": "Ankara'da yaklaşık 4 iş günü, İstanbul'da standart işlemde yaklaşık 7 iş günü. Ek belge ya da mülakat istenirse süre uzar."
+    },
+    {
+      "soru": "Çin vizesi ne kadar?",
+      "cevap": "İstanbul merkezinde tek giriş için harç ve hizmet bedeli dahil toplam yaklaşık 3.755 TL; çok girişli seçenekler daha pahalı. Tarife dönemsel değişiyor, başvurmadan önce merkezin sitesinden kontrol et."
+    },
+    {
+      "soru": "Çin vizesi için randevu gerekiyor mu?",
+      "cevap": "İstanbul'da klasik randevu yerine çevrim içi ön inceleme var; formun onaylandıktan sonra merkeze gidiyorsun. Ankara'da da önce çevrim içi başvuru yapılıyor, ardından pasaport Büyükelçiliğe bizzat teslim ediliyor."
+    },
+    {
+      "soru": "Çin'de aktarma yapacağım, vize gerekir mi?",
+      "cevap": "Uluslararası transit alanından çıkmadan 24 saat içinde üçüncü bir ülkeye devam ediyorsan genellikle gerekmez. Havalimanından çıkmak istiyorsan vize alman gerekir; 240 saatlik vizesiz transit Türk vatandaşlarına açık değil."
+    },
+    {
+      "soru": "Çin 1 yıllık vize veriyor mu?",
+      "cevap": "Veriyor; ancak genelde Çin'e daha önce gidip gelmiş, özellikle ticari amaçlı başvuranlara. İlk başvuruda tek ya da iki girişli vize çıkması daha olası."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Çin Vize Başvuru Hizmet Merkezi İstanbul: duyurular (resmi)",
+      "url": "https://visaforchina.cn/IST4_EN/tongzhigonggao"
+    },
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"
+    },
+    {
+      "ad": "Turkish Airlines Blog: Çin vizesi başvuru rehberi 2026 (ücret ve süreler)",
+      "url": "https://blog.turkishairlines.com/en/chinese-visa-application-guide/"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

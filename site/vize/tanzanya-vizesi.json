@@ -1,0 +1,90 @@
+{
+  "slug": "tanzanya-vizesi",
+  "ulke": "Tanzanya",
+  "ulke_en": "Tanzania",
+  "iso": "TZ",
+  "bolge": "Afrika",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "e-vize",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Tanzanya Vizesi 2026: E-vize, Ücret ve Zanzibar Sigortası",
+  "seo_aciklama": "Tanzanya e-vizesi nasıl alınır? 50 USD tek giriş, 10 günlük işlem süresi, kapıda vize seçeneği ve Zanzibar ile anakara için zorunlu 44 USD sigorta.",
+  "ozet": "Türk vatandaşları Tanzanya'ya vizeyle giriyor; en kolay yol resmi e-vize portalından tek girişli 50 USD'lik vizeyi önceden almak, sınır kapısında vize almak da mümkün. Zanzibar 2024'ten, anakara Tanzanya 1 Ekim 2026'dan beri yabancılardan 44 USD'lik devlet seyahat sigortası istiyor.",
+  "hizli": {
+    "vize_tipi": "Turistik e-vize (Ordinary Visa) ya da kapıda vize",
+    "kalis": "90 güne kadar",
+    "islem_suresi": "Genellikle 10 gün içinde",
+    "ucret": "Tek giriş 50 USD + zorunlu sigorta 44 USD",
+    "basvuru": "Çevrim içi, visa.immigration.go.tz",
+    "en_erken_basvuru": "Seyahatten en az 2-3 hafta önce başvurman önerilir"
+  },
+  "surec": [
+    { "baslik": "Vize türünü seç", "metin": "Safari, Kilimanjaro tırmanışı ya da Zanzibar tatili için tek girişli 'Ordinary Visa' yeterli. Tanzanya'dan çıkıp (ör. Kenya'ya) geri dönecek gibi bir planın varsa çok girişli vizeye bak." },
+    { "baslik": "Resmi portalda başvur", "metin": "visa.immigration.go.tz üzerinden formu doldur; pasaport bilgi sayfanın taramasını, fotoğrafını ve dönüş biletini yükle. Benzer adlı aracı sitelerden kaçın." },
+    { "baslik": "Ücreti çevrim içi öde", "metin": "Tek giriş 50 USD, çok giriş 100 USD. Ücret iade edilmez." },
+    { "baslik": "Vize onay belgesini (Grant Notice) indir", "metin": "Başvuru genellikle 10 gün içinde sonuçlanıyor. Onay e-postası ve 'Visa Grant Notice' çıktısını yanına al; girişte gösteriyorsun." },
+    { "baslik": "Zorunlu sigortayı al", "metin": "Zanzibar'a gidiyorsan Zanzibar Sigorta Kurumu'nun (ZIC) poliçesini, anakaraya giriyorsan Ulusal Sigorta Kurumu'nun (NIC) poliçesini al. NIC'e göre iki taraftan birinden alınan geçerli poliçe, anakara ve Zanzibar'ı birlikte kapsıyor." },
+    { "baslik": "Girişte belgelerini göster", "metin": "Pasaport, vize onayı, dönüş bileti ve sigorta sertifikasıyla pasaport kontrolüne geç. Vize onayı girişi garanti etmez; son kararı sınırdaki görevli verir." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "En az 6 ay geçerli, en az bir boş vize sayfası olan pasaport",
+      "Pasaport bilgi sayfasının taraması",
+      "Yakın tarihli vesikalık fotoğraf",
+      "Dönüş ya da devam bileti",
+      "Çevrim içi başvuru formu ve beyan",
+      "Zorunlu seyahat sigortası sertifikası (Zanzibar: ZIC, anakara: NIC)"
+    ] },
+    { "grup": "Çok girişli vize için ek", "liste": [
+      "Seyahat amacına göre davet ya da kurum yazısı istenebilir"
+    ] },
+    { "grup": "Sağlık", "liste": [
+      "Türkiye'den doğrudan gelenlerden sarıhumma aşı kartı istenmiyor; sarıhumma riski olan bir ülkeden (ör. Kenya, Uganda) geçerek geliyorsan sertifika istenebilir"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Tanzanya Göç İdaresi e-vize portalı",
+    "url": "https://visa.immigration.go.tz/guidelines",
+    "merkezler": ["Çevrim içi", "Sınır kapıları (kapıda vize)"],
+    "not": "Randevu gerekmez. Kapıda vize mümkün ama kuyruk ve nakit dolar derdi olmasın diye e-vizeyi önceden almak daha rahat. Zanzibar sigortası inbound.visitzanzibar.go.tz, anakara sigortası NIC üzerinden ya da giriş noktasında alınabiliyor."
+  },
+  "ucretler": [
+    { "kalem": "Tek girişli turistik vize (Ordinary)", "tutar": "50 USD", "not": "90 güne kadar; iade edilmez" },
+    { "kalem": "Çok girişli vize", "tutar": "100 USD", "not": "1 yıla kadar geçerli, her girişte en fazla 90 gün" },
+    { "kalem": "Transit vize", "tutar": "30 USD", "not": "7 güne kadar" },
+    { "kalem": "Zanzibar zorunlu seyahat sigortası", "tutar": "44 USD (yetişkin), 22 USD (çocuk)", "not": "1 Ekim 2024'ten beri" },
+    { "kalem": "Anakara Tanzanya zorunlu seyahat sigortası (NIC)", "tutar": "44 USD", "not": "1 Ekim 2026'dan beri; 92 güne kadar, çok girişli" }
+  ],
+  "vize_turleri": [
+    { "ad": "Ordinary (tek girişli turistik)", "aciklama": "Turizm, safari, arkadaş ziyareti, toplantı ve fuar için. Çalışma ya da ticari faaliyet yapılamaz." },
+    { "ad": "Çok girişli", "aciklama": "1 yıla kadar geçerli, her girişte en fazla 90 gün kalış. Tanzanya'ya sık gidip gelenler ya da Kenya-Tanzanya arasında birkaç kez geçecekler için." },
+    { "ad": "Transit", "aciklama": "Tanzanya üzerinden başka ülkeye geçerken 7 güne kadar. Gideceğin ülkenin vizesi ya da devam bileti istenir." },
+    { "ad": "İş vizesi", "aciklama": "Kısa süreli iş amaçlı ziyaretler için ayrı kategori; şartlar portalda yazıyor." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Mümkün",
+    "metin": "100 USD'lik çok girişli vize 1 yıla kadar geçerli olabiliyor; her girişte en fazla 90 gün kalabilirsin. Kararı göç idaresi veriyor, istenen ek belgeler başvuru amacına göre değişiyor."
+  },
+  "ipuclari": [
+    "Zanzibar sigortası için kendi seyahat sigortan geçerli sayılmıyor; ZIC poliçesini yola çıkmadan al, havalimanında kuyrukta beklemezsin.",
+    "Serengeti ve Ngorongoro için Büyük Göç'ü görmek istiyorsan Haziran-Ekim arası en yoğun dönem; e-vizeyi en az 2-3 hafta önce başvur.",
+    "Kenya'dan karayoluyla (Namanga) geçeceksen tek girişli vize yeterli; ama Tanzanya'dan Kenya'ya çıkıp geri döneceksen çok girişli vize alman gerekir.",
+    "Kapıda vize ücretini nakit dolarla ödemen gerekebilir; yeni basılmış, yıpranmamış banknot götür."
+  ],
+  "sss": [
+    { "soru": "Tanzanya vizesi kapıda alınır mı?", "cevap": "Evet, Türk vatandaşları sınır kapılarında vize alabiliyor. Ancak resmi portal önceden e-vize almanı tavsiye ediyor; kuyruk ve nakit ödeme derdinden kurtulursun." },
+    { "soru": "Tanzanya e-vize ücreti ne kadar?", "cevap": "Tek girişli turistik vize 50 USD, çok girişli 100 USD, transit 30 USD. Ücretler iade edilmez." },
+    { "soru": "Tanzanya e-vizesi kaç günde çıkar?", "cevap": "Resmi portala göre başvurular genellikle 10 gün içinde sonuçlanıyor. Yoğun dönemde daha erken başvurmak iyi olur." },
+    { "soru": "Zanzibar sigortası zorunlu mu, ne kadar?", "cevap": "Evet. Zanzibar 1 Ekim 2024'ten beri yetişkinlerden 44 USD, çocuklardan 22 USD'lik devlet sigortası istiyor. Anakara Tanzanya da 1 Ekim 2026'dan beri 44 USD'lik NIC sigortası istiyor; geçerli bir poliçe iki tarafı birlikte kapsıyor." },
+    { "soru": "Tanzanya'ya giderken sarıhumma aşısı gerekli mi?", "cevap": "Türkiye'den doğrudan gidiyorsan istenmiyor. Kenya ya da Uganda gibi sarıhumma riski olan bir ülkeden geliyorsan aşı sertifikası istenebilir." }
+  ],
+  "kaynaklar": [
+    { "ad": "Tanzanya Göç İdaresi e-vize portalı: Başvuru rehberi (resmi)", "url": "https://visa.immigration.go.tz/guidelines" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" },
+    { "ad": "Tanzanya Tokyo Büyükelçiliği: Zanzibar zorunlu sigorta duyurusu", "url": "https://www.jp.tzembassy.go.tz/resources/view/mandatory-inbound-travel-insurance-to-enter-zanzibar" },
+    { "ad": "TanzaniaInvest: Anakara için 44 USD NIC sigortası (1 Ekim 2026)", "url": "https://www.tanzaniainvest.com/tourism/mainland-mandatory-travel-insurance" },
+    { "ad": "Wego: Tanzanya zorunlu seyahat sigortası rehberi", "url": "https://blog.wego.com/tanzania-travel-insurance/" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

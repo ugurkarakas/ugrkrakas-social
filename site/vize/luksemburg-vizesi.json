@@ -1,0 +1,174 @@
+{
+  "slug": "luksemburg-vizesi",
+  "ulke": "Lüksemburg",
+  "ulke_en": "Luxembourg",
+  "iso": "LU",
+  "bolge": "Avrupa",
+  "grup": "Schengen",
+  "populer": false,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Lüksemburg Vizesi 2026: Evraklar, Randevu, Ücret, Süreç",
+  "seo_aciklama": "Lüksemburg Schengen vizesi nasıl alınır? VFS Global'in 5 şehirdeki merkezi, 90 € harç, 24,5 € hizmet bedeli, nakit ödeme, işlem süresi ve kaskad kuralı.",
+  "ozet": "Lüksemburg'a gitmek için Schengen vizesi (C tipi) gerekiyor. Başvuru VFS Global'in İstanbul, Ankara, İzmir, Gaziantep ve Antalya ofislerinden yapılıyor; kararı Lüksemburg'un Ankara Büyükelçiliği veriyor.",
+  "hizli": {
+    "vize_tipi": "Schengen C tipi (kısa süreli)",
+    "kalis": "180 günde en fazla 90 gün",
+    "islem_suresi": "Genellikle 15 gün, gerekirse 45 güne kadar",
+    "ucret": "90 € harç + 24,5 € VFS hizmet bedeli",
+    "basvuru": "VFS Global (İstanbul, Ankara, İzmir, Gaziantep, Antalya)",
+    "en_erken_basvuru": "Seyahatten 6 ay önce, en geç 15 gün önce"
+  },
+  "surec": [
+    {
+      "baslik": "Ana varış noktasını kontrol et",
+      "metin": "Schengen'de en uzun Lüksemburg'da kalacaksan başvuruyu Lüksemburg'a yaparsın. Benelüks turunda en çok Belçika ya da Hollanda'da kalıyorsan o ülkeye başvurman gerekir."
+    },
+    {
+      "baslik": "VFS ile randevu ayarla",
+      "metin": "Büyükelçilik randevu ve başvuru süreci için VFS Global çağrı merkezini aramanı istiyor (+90 212 373 58 09, hafta içi 8.30-17.00)."
+    },
+    {
+      "baslik": "Evrakları hazırla",
+      "metin": "VFS'nin Lüksemburg kontrol listesine göre dosyanı hazırla."
+    },
+    {
+      "baslik": "Başvurunu teslim et",
+      "metin": "Evrakını ver, parmak izi ve fotoğrafın alınsın. Harç ve VFS hizmet bedeli nakit euro ile ödenir."
+    },
+    {
+      "baslik": "Kararı bekle",
+      "metin": "Kararı Ankara Büyükelçiliği verir; ret halinde harç ve hizmet bedeli iade edilmez."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "Herkes için",
+      "liste": [
+        "Pasaport: son 10 yıl içinde verilmiş, dönüşten sonra en az 3 ay geçerli, en az 2 boş sayfa",
+        "Eski pasaportlar ve önceki vizelerin fotokopileri",
+        "Başvuru formunun imzalı çıktısı",
+        "1 adet biyometrik fotoğraf (35x45 mm, beyaz fon, son 6 ay)",
+        "En az 30.000 € teminatlı, tüm Schengen'i ve seyahat süresini kapsayan seyahat sağlık sigortası",
+        "Gidiş-dönüş uçak rezervasyonu ve otel rezervasyonu (ya da davet mektubu)",
+        "Son 3 aya ait kaşeli/onaylı banka hesap dökümü",
+        "Tam vukuatlı nüfus kayıt örneği (e-Devlet'ten)"
+      ]
+    },
+    {
+      "grup": "Çalışan, işveren ve emekliler",
+      "liste": [
+        "Çalışanlar: işveren yazısı (görev, maaş, izin tarihleri), SGK hizmet dökümü, son 3 aylık maaş bordrosu",
+        "İşverenler: vergi levhası, faaliyet belgesi, ticaret sicil gazetesi, imza sirküleri",
+        "Emekliler: emekli maaş dökümü (son 3 ay)"
+      ]
+    },
+    {
+      "grup": "Öğrenciler ve 18 yaş altı",
+      "liste": [
+        "Öğrenci belgesi (e-Devlet barkodlu)",
+        "18 yaş altı: anne-babadan noter onaylı muvafakatname ve kimlik fotokopileri",
+        "Masrafları ailen karşılıyorsa sponsor dilekçesi ve sponsorun gelir belgeleri"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "VFS Global",
+    "url": "https://www.vfsglobal.com/one-pager/luxembourg/turkey/turkish/",
+    "merkezler": [
+      "İstanbul",
+      "Ankara",
+      "İzmir",
+      "Gaziantep",
+      "Antalya"
+    ],
+    "not": "Randevu ve süreç bilgisi için VFS çağrı merkezi: +90 212 373 58 09. VFS sayfası Antalya'yı listelemiyor; Antalya'dan başvuracaksan önce teyit et."
+  },
+  "ucretler": [
+    {
+      "kalem": "Vize harcı (12 yaş ve üstü)",
+      "tutar": "90 €",
+      "not": "Ret durumunda iade edilmez"
+    },
+    {
+      "kalem": "Vize harcı (6-11 yaş)",
+      "tutar": "45 €",
+      "not": "Büyükelçilik sayfasında 6-12 yaş için 33,75 € yazıyor; güncel tutarı teyit et"
+    },
+    {
+      "kalem": "Vize harcı (0-5 yaş)",
+      "tutar": "Ücretsiz",
+      "not": ""
+    },
+    {
+      "kalem": "VFS hizmet bedeli",
+      "tutar": "24,5 €",
+      "not": "KDV dahil, nakit euro"
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "Turistik",
+      "aciklama": "Lüksemburg ana varış noktan olan gezi amaçlı kısa süreli Schengen vizesi."
+    },
+    {
+      "ad": "Aile / arkadaş ziyareti",
+      "aciklama": "Lüksemburg'da yaşayan bir yakının davetiyle; davet mektubu ve davet edenin kimlik/oturum belgesi istenir."
+    },
+    {
+      "ad": "Ticari",
+      "aciklama": "Fuar, toplantı, iş görüşmesi; davet eden şirketin yazısı ve şirket evrakı gerekir."
+    },
+    {
+      "ad": "Uzun süreli (D tipi)",
+      "aciklama": "Öğrenim, çalışma, aile birleşimi gibi 90 günü aşan kalışlar için ayrı süreç ve evrak listesi var."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Evet",
+    "metin": "Evet. AB'nin Temmuz 2025'te Türk vatandaşları için kabul ettiği kaskad kuralı Lüksemburg başvurularında da geçerli: son 3 yıl içinde iki Schengen vizesi alıp kurallara uygun kullandıysan 1 yıl geçerli çok girişli vize verilebiliyor; bunu da düzgün kullanırsan sırasıyla 3 ve 5 yıllık çok girişli vizeye geçilebiliyor (pasaportunun süresi yetiyorsa). Her durumda 180 günde 90 gün kuralı geçerli ve son karar temsilciliğindir."
+  },
+  "ipuclari": [
+    "Lüksemburg genelde Benelüks turunun bir parçası; en uzun kalacağın ülkeyi doğru belirle, yanlış ülkeye başvuru ret sebebi olabilir.",
+    "Formdaki tarihlerle uçak ve otel rezervasyonları birebir aynı olsun; tutarsızlık en sık ret sebeplerinden.",
+    "Harcı ve hizmet bedelini nakit euro olarak hazır tut.",
+    "Schengen'e girişte artık Giriş/Çıkış Sistemi (EES) ile parmak izi ve yüz fotoğrafın alınıyor; ilk girişte sırada biraz daha uzun bekleyebilirsin."
+  ],
+  "sss": [
+    {
+      "soru": "Lüksemburg vizesi kaç günde çıkar?",
+      "cevap": "Kural olarak 15 takvim günü içinde karar verilir; ek inceleme gerekirse 45 güne kadar uzayabilir. Başvuruyu seyahatten en az 15 gün önce yapman gerekiyor."
+    },
+    {
+      "soru": "Lüksemburg vize ücreti ne kadar?",
+      "cevap": "12 yaş ve üstü için harç 90 €, 6 yaş altı ücretsiz. Üstüne 24,5 € VFS hizmet bedeli eklenir; ödemeler nakit euro."
+    },
+    {
+      "soru": "Lüksemburg vizesiyle diğer Schengen ülkelerine gidebilir miyim?",
+      "cevap": "Evet. Lüksemburg için verilen Schengen vizesiyle geçerlilik süresi içinde tüm Schengen ülkelerine gidebilirsin; ancak ana varış noktan Lüksemburg olmalı."
+    },
+    {
+      "soru": "Lüksemburg vizesi randevusu nasıl alınır?",
+      "cevap": "Büyükelçilik VFS Global çağrı merkezini (+90 212 373 58 09) aramanı öneriyor; başvurular VFS'nin İstanbul, Ankara, İzmir, Gaziantep ve Antalya ofislerinde alınıyor."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Lüksemburg Ankara Büyükelçiliği: Lüksemburg vizesi",
+      "url": "https://ankara.mae.lu/en/service_citoyens/visa-to-luxembourg.html"
+    },
+    {
+      "ad": "VFS Global Lüksemburg Türkiye",
+      "url": "https://www.vfsglobal.com/one-pager/luxembourg/turkey/turkish/"
+    },
+    {
+      "ad": "AB Türkiye Delegasyonu: Türk vatandaşları için daha elverişli Schengen vize kuralları",
+      "url": "https://www.eeas.europa.eu/delegations/t%C3%BCrkiye/schengen-vizesine-ba%C5%9Fvuran-t%C3%BCrk-vatanda%C5%9Flar%C4%B1-i%C3%A7in-daha-elveri%C5%9Fli-vize-kurallar%C4%B1_tr"
+    },
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

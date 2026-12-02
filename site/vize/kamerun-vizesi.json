@@ -1,0 +1,81 @@
+{
+  "slug": "kamerun-vizesi",
+  "ulke": "Kamerun",
+  "ulke_en": "Cameroon",
+  "iso": "CM",
+  "bolge": "Afrika",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "e-vize",
+  "seyahat_uyarisi": "Dışişleri, Boko Haram tehdidi olan kuzey sınır bölgeleri ile İngilizce konuşulan batı bölgelerine gidecek vatandaşların dikkatli olmasını ve karayolunda gece yola çıkmamasını tavsiye ediyor.",
+  "seo_baslik": "Kamerun Vizesi 2026: evisacam Başvurusu, Ücret ve Belgeler",
+  "seo_aciklama": "Kamerun vizesi nasıl alınır? evisacam.cm üzerinden çevrim içi ön kayıt, 72 saatte onay, biyometri ve sarıhumma aşı şartı. Ankara büyükelçiliği bilgisi.",
+  "ozet": "Kamerun vizesi için başvuru evisacam.cm portalından çevrim içi ön kayıtla başlıyor; ücret kartla ödeniyor ve karar normalde 72 saatte çıkıyor. Onaydan sonra biyometri (parmak izi, fotoğraf) Ankara'daki büyükelçilikte ya da giriş noktasında alınıp vize pasaporta işleniyor. Sarıhumma aşı sertifikası zorunlu.",
+  "hizli": {
+    "vize_tipi": "Kısa süreli e-vize (tek ya da çok girişli)",
+    "kalis": "Talebe göre 1-180 gün",
+    "islem_suresi": "Normal 72 saat, ekspres 24 saat",
+    "ucret": "Başvurulan temsilciliğe göre değişir; Kamerun Dışişleri'ne göre normal işlem 100.000 FCFA civarı",
+    "basvuru": "Çevrim içi evisacam.cm + Ankara Büyükelçiliği ya da giriş noktası",
+    "en_erken_basvuru": "En erken 6 ay, en geç 10 gün önce"
+  },
+  "surec": [
+    { "baslik": "evisacam.cm'de hesap aç", "metin": "Kamerun'un resmi e-vize portalında hesap oluştur, kısa süreli vize formunu doldur ve başvuracağın temsilcilik olarak Türkiye'yi (Ankara) seç." },
+    { "baslik": "Belgeleri yükle", "metin": "Pasaport, davet ya da otel belgesi, uçak rezervasyonu ve sarıhumma aşı kartının taramalarını PDF ya da JPG olarak yükle." },
+    { "baslik": "Ücreti çevrim içi öde", "metin": "Visa ya da MasterCard ile öde; başvuru ancak ödemeden sonra işleme girer. Ücret ret halinde iade edilmez." },
+    { "baslik": "Onay ya da biyometri çağrısını bekle", "metin": "Temsilciliğe yakınsan biyometri için çağrılırsın ve vize pasaportuna orada yapıştırılır. Bazı başvurulara QR kodlu çevrim içi onay gönderiliyor; bu durumda biyometri ve vize giriş noktasında yapılır." },
+    { "baslik": "Girişte belgeleri göster", "metin": "Pasaportun, onay belgen ve sarıhumma aşı kartınla Douala ya da Yaoundé havalimanına in." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "Kamerun'dan çıkış tarihinden sonra en az 6 ay geçerli pasaport",
+      "Davet mektubu, konaklama belgesi ya da görev emri",
+      "Uçak bileti ya da rezervasyonu",
+      "Sarıhumma aşı kartı (fotokopisi başvuruda, aslı girişte)"
+    ] },
+    { "grup": "Çalışanlar ve iş seyahati", "liste": [
+      "Şirket antetli kağıdına imzalı, kaşeli vize talep yazısı",
+      "Son 3 aylık maaş bordrosu ve banka hesap dökümü (Ankara büyükelçiliği isteyebiliyor)"
+    ] },
+    { "grup": "18 yaş altı", "liste": [
+      "Doğum belgesi, anne-babadan imzalı izin yazısı ve ebeveynlerin kimlik fotokopileri"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "eVisaCam (Kamerun Dışişleri resmi e-vize portalı)",
+    "url": "https://www.evisacam.cm/ords/dl_portal/r/public_portal/home",
+    "merkezler": ["Çevrim içi", "Ankara (Kamerun Büyükelçiliği)", "Giriş noktaları"],
+    "not": "Biyometri için büyükelçilik seni çağırır; ayrıca randevu sistemi yok. İstanbul'da fahri konsolosluk bulunduğu bildiriliyor, ancak vize kararını büyükelçilik veriyor."
+  },
+  "ucretler": [
+    { "kalem": "Kısa süreli vize, normal işlem", "tutar": "Yaklaşık 100.000 FCFA", "not": "Kamerun Dışişleri'nin e-vize prosedürüne göre; bazı temsilciliklerde euro karşılığı farklı (ör. Londra'da 153 €). Kesin tutar portalda gösterilir" },
+    { "kalem": "Ekspres işlem (24 saat)", "tutar": "Yaklaşık 150.000 FCFA", "not": "" }
+  ],
+  "vize_turleri": [
+    { "ad": "Kısa süreli (turistik / iş / ziyaret)", "aciklama": "1-180 gün, tek ya da çok girişli." },
+    { "ad": "Uzun süreli", "aciklama": "181-360 gün; ücreti daha yüksek." },
+    { "ad": "Transit", "aciklama": "4-30 gün arası geçişler için." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Mümkün",
+    "metin": "Kısa süreli e-vize 180 güne kadar çok girişli verilebiliyor; 181-360 gün için uzun süreli vize kategorisi var. Süreye temsilcilik karar veriyor; davet mektubu ve seyahat gerekçesi güçlü olmalı."
+  },
+  "ipuclari": [
+    "Sarıhumma aşısı olmadan hem başvuru hem giriş sorun olur; aşıyı Hudut ve Sahiller Sağlık Merkezi'nde en az 10 gün önce yaptır.",
+    "Formda hata yaparsan yeni başvuru açma; görevli dosyayı düzeltmen için sana geri gönderiyor.",
+    "Kuzey ve Kuzeybatı/Güneybatı bölgelerine karayoluyla gidecek olursan gece yolculuğundan kaçın."
+  ],
+  "sss": [
+    { "soru": "Kamerun vizesi kapıda alınır mı?", "cevap": "Hayır, önce evisacam.cm üzerinden başvurup onay alman gerekiyor. QR kodlu onay aldıysan vize girişte pasaportuna işleniyor." },
+    { "soru": "Kamerun vizesi kaç günde çıkar?", "cevap": "Ödeme ve ön kayıttan sonra normal işlem 72 saat, ekspres işlem 24 saat sürüyor. En geç 10 gün önce başvurman öneriliyor." },
+    { "soru": "Kamerun'a sarıhumma aşısı zorunlu mu?", "cevap": "Evet. Aşı kartının fotokopisi başvuruda istenir, aslı girişte kontrol edilir." }
+  ],
+  "kaynaklar": [
+    { "ad": "eVisaCam resmi portal", "url": "https://www.evisacam.cm/ords/dl_portal/r/public_portal/home" },
+    { "ad": "Kamerun Dışişleri (MINREX): e-vize prosedürü", "url": "https://www.diplocam.cm/e-visa/" },
+    { "ad": "Kamerun Berlin Büyükelçiliği: Vize şartları", "url": "https://www.ambacam.de/en/visa-required-formalities-for-entering-cameroon/" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Kamerun'a seyahat edecek Türk vatandaşlarının dikkatine", "url": "https://www.mfa.gov.tr/kamerun-seyahat-edecek-turk-vatandaslarinin-dikkatine.tr.mfa" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "kongo-vizesi",
+  "ulke": "Kongo",
+  "ulke_en": "Republic of the Congo",
+  "iso": "CG",
+  "bolge": "Afrika",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "Dışişleri, Pool vilayetinin batısındaki olası güvenlik sorunu nedeniyle Brazzaville ile Pointe-Noire arasında karayolu yerine uçakla seyahati öneriyor.",
+  "seo_baslik": "Kongo Vizesi 2026: Brazzaville Vizesi Nasıl Alınır, Belgeler",
+  "seo_aciklama": "Kongo Cumhuriyeti (Brazzaville) vizesi için Türk vatandaşları önceden başvurmalı. Ankara büyükelçiliği, evraklar, sarıhumma aşı şartı ve güvenlik notları.",
+  "ozet": "Kongo Cumhuriyeti (Brazzaville) umuma mahsus pasaportlu Türk vatandaşlarından vize istiyor ve kapıda vize seçeneği yok; vizeyi yola çıkmadan Kongo'nun Ankara Büyükelçiliği'nden almalısın. Girişte sarıhumma aşı sertifikası zorunlu. Ücret ve işlem süresi için büyükelçilikle önceden iletişime geç.",
+  "hizli": {
+    "vize_tipi": "Konsolosluk vizesi (turistik ya da iş)",
+    "kalis": "Vizede yazan süre kadar",
+    "islem_suresi": "Birkaç günden birkaç haftaya; büyükelçiliğe sor",
+    "ucret": "Büyükelçilikte öğren (tutar değişkenlik gösteriyor)",
+    "basvuru": "Kongo Cumhuriyeti Ankara Büyükelçiliği",
+    "en_erken_basvuru": "Seyahatten en az 3-4 hafta önce"
+  },
+  "surec": [
+    { "baslik": "Büyükelçilikle iletişime geç", "metin": "Kongo Cumhuriyeti'nin Ankara Büyükelçiliği'ni arayıp güncel form, ücret ve başvuru günlerini öğren. Kongo Demokratik Cumhuriyeti (Kinşasa) ile karıştırma; ikisi ayrı ülke, ayrı vize." },
+    { "baslik": "Formu ve belgeleri hazırla", "metin": "Başvuru formu, iki fotoğraf, uçak ve otel rezervasyonu ya da davet mektubu, sarıhumma aşı kartı ve fotokopilerini hazırla." },
+    { "baslik": "Başvurunu teslim et", "metin": "Belgeleri büyükelçiliğe ver ve ücreti öde. İş seyahatindeysen Kongo'daki firmanın davet yazısını ekle." },
+    { "baslik": "Pasaportunu al ve sarıhumma kartıyla uç", "metin": "Vize çıktıktan sonra Brazzaville ya da Pointe-Noire girişinde aşı kartının aslını göstermen zorunlu." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "Girişten itibaren en az 6 ay geçerli, en az bir boş sayfası olan pasaport",
+      "Doldurulmuş başvuru formu ve 2 fotoğraf",
+      "Uçak rezervasyonu",
+      "Otel rezervasyonu ya da davet mektubu",
+      "Uluslararası sarıhumma aşı sertifikası",
+      "Tüm belgelerin fotokopileri"
+    ] },
+    { "grup": "Önerilen", "liste": [
+      "Banka hesap dökümü (yeterli maddi imkân kanıtı)",
+      "İş seyahatinde Kongo'daki şirketin davet yazısı"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Kongo Cumhuriyeti Ankara Büyükelçiliği",
+    "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+    "merkezler": ["Ankara"],
+    "not": "Resmi bir çevrim içi randevu sistemi bulunamadı; başvuru öncesi büyükelçiliği telefonla ara. Kapıda vize verilmiyor."
+  },
+  "ucretler": [
+    { "kalem": "Vize harcı", "tutar": "Büyükelçilikten öğren", "not": "Kaynaklarda tutar türüne ve süreye göre farklı veriliyor; resmi bir tarife bulunamadı" }
+  ],
+  "vize_turleri": [
+    { "ad": "Turistik", "aciklama": "Otel rezervasyonu ya da davetle kısa ziyaret." },
+    { "ad": "İş", "aciklama": "Kongo'daki şirketten davet yazısıyla." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Nadiren",
+    "metin": "Çok girişli vizeler genellikle iş amaçlı ve gerekçeli başvurularda veriliyor. Turistik başvurularda kısa süreli tek girişli vize beklemelisin."
+  },
+  "ipuclari": [
+    "Sarıhumma aşı kartı olmadan girişte geri çevrilebilirsin; aşıyı en az 10 gün önce yaptır.",
+    "Brazzaville ile Pointe-Noire arasını uçakla geç; Dışişleri Pool bölgesindeki güvenlik riskine dikkat çekiyor.",
+    "Brazzaville'den nehrin karşısındaki Kinşasa'ya (Kongo DC) geçmek istersen ayrıca Kongo DC vizesi gerekiyor."
+  ],
+  "sss": [
+    { "soru": "Kongo vizesi kapıda alınır mı?", "cevap": "Hayır. Türk vatandaşlarının yola çıkmadan önce vize alması gerekiyor." },
+    { "soru": "Kongo vizesi nereden alınır?", "cevap": "Kongo Cumhuriyeti'nin Ankara Büyükelçiliği'nden. Başvuru öncesi güncel ücret ve belgeleri telefonla teyit et." },
+    { "soru": "Kongo'ya sarıhumma aşısı zorunlu mu?", "cevap": "Evet, Dışişleri'ne göre girişte uluslararası aşı sertifikasını göstermek zorunlu." }
+  ],
+  "kaynaklar": [
+    { "ad": "T.C. Dışişleri Bakanlığı: Kongo Cumhuriyeti'ne seyahat edecek Türk vatandaşlarının dikkatine", "url": "https://www.mfa.gov.tr/kongo-seyahat.tr.mfa" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" },
+    { "ad": "EntryBrief: Türk pasaportuyla Kongo Cumhuriyeti", "url": "https://entrybrief.com/tr-passport/cg/" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

@@ -1,0 +1,219 @@
+{
+  "slug": "abd-vizesi",
+  "ulke": "ABD",
+  "ulke_en": "United States",
+  "iso": "US",
+  "bolge": "Kuzey Amerika",
+  "grup": "yok",
+  "populer": true,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "ABD Vizesi 2026: DS-160, Randevu, Ücret ve Mülakat Süreci",
+  "seo_aciklama": "Amerika B1/B2 vizesi nasıl alınır? DS-160, 185 USD harç, Ankara ve İstanbul randevu bekleme süreleri, 2025-2026 mülakat muafiyeti kuralları, 10 yıllık vize.",
+  "ozet": "ABD'ye turistik ya da kısa iş seyahati için B1/B2 vizesi gerekiyor. DS-160 formunu doldurup harcı ödüyor, ardından Ankara Büyükelçiliği ya da İstanbul Başkonsolosluğu'nda mülakata giriyorsun. Türk vatandaşlarına genellikle 10 yıl geçerli çok girişli vize veriliyor; Kasım 2026 sonu itibarıyla Ankara'da randevu 15 günün altında, İstanbul'da yaklaşık 6 ay.",
+  "hizli": {
+    "vize_tipi": "B1/B2 (iş ve turistik ziyaret)",
+    "kalis": "Her girişte süreyi sınır görevlisi belirler (genellikle 6 aya kadar)",
+    "islem_suresi": "Mülakattan sonra genellikle birkaç iş günü; ek inceleme olursa haftalar",
+    "ucret": "185 USD başvuru harcı",
+    "basvuru": "Ankara Büyükelçiliği, İstanbul Başkonsolosluğu (randevu: ustraveldocs)",
+    "en_erken_basvuru": "Randevu bekleme süresine göre aylar önce"
+  },
+  "surec": [
+    {
+      "baslik": "DS-160 formunu doldur",
+      "metin": "ceac.state.gov üzerinden DS-160 formunu İngilizce doldur ve 5x5 cm fotoğrafını yükle. Son 5 yılın sosyal medya hesapları, seyahat ve iş geçmişi sorulur; eksiksiz ve doğru yaz. Onay sayfasındaki barkodu sakla."
+    },
+    {
+      "baslik": "ustraveldocs'ta hesap aç ve harcı öde",
+      "metin": "ustraveldocs.com/tr üzerinden profil oluştur, DS-160 barkod numaranı gir ve 185 USD başvuru harcını öde. Makbuz bir yıl geçerlidir ve iade edilmez."
+    },
+    {
+      "baslik": "Mülakat muafiyetine uyup uymadığını kontrol et",
+      "metin": "Eylül 2025'ten beri neredeyse herkes mülakata giriyor; 14 yaş altı ve 79 yaş üstü için eski muafiyet kaldırıldı. Yalnızca bazı yenilemeler mülakatsız (evrak teslimiyle) yapılabiliyor: önceki B1/B2 vizen en fazla 12 ay önce bitmiş, tam süreyle ve 18 yaşından sonra verilmiş olmalı, ret geçmişin olmamalı."
+    },
+    {
+      "baslik": "Randevu al",
+      "metin": "Ankara ya da İstanbul'u seçip tarih al. Bekleme süreleri iki şehir arasında çok farklı olabiliyor; güncel süreleri Dışişleri'nin bekleme süresi sayfasından karşılaştır. Daha erken tarih çıkarsa randevunu değiştirebilirsin."
+    },
+    {
+      "baslik": "Evraklarını hazırla",
+      "metin": "Mülakatta asıl belirleyici olan sözlü cevapların, ama gelir, iş ve Türkiye'ye bağlarını gösteren belgeleri yanında bulundur. Belgeler istenmezse teslim etmen gerekmez."
+    },
+    {
+      "baslik": "Mülakata gir",
+      "metin": "Randevu saatinde pasaportun, DS-160 onay sayfan ve randevu belgenle konsoloslukta ol. Parmak izin alınır, konsolosluk memuru seyahatinin amacını ve Türkiye'ye dönüş bağlarını sorar."
+    },
+    {
+      "baslik": "Pasaportunu teslim al",
+      "metin": "Vize onaylanırsa pasaportun alınır; ustraveldocs'ta seçtiğin teslim noktasından ya da kuryeyle geri alırsın. 'Administrative processing' (221g) verilirse ek inceleme haftalar sürebilir."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "Herkes için",
+      "liste": [
+        "Pasaport: ABD'deki kalış süresinden sonra en az 6 ay geçerli",
+        "Eski pasaportlar ve önceki ABD vizeleri",
+        "DS-160 onay sayfası (barkodlu)",
+        "Randevu onay belgesi ve harç makbuzu",
+        "1 adet 5x5 cm fotoğraf (DS-160'a yüklenen fotoğraf kabul edilmezse)",
+        "Banka hesap dökümü",
+        "Seyahat planı (otel, davet eden kişi bilgisi)"
+      ]
+    },
+    {
+      "grup": "Çalışanlar",
+      "liste": [
+        "İşveren yazısı (görev, maaş, izin tarihleri)",
+        "SGK hizmet dökümü",
+        "Son 3 aylık maaş bordrosu"
+      ]
+    },
+    {
+      "grup": "İşverenler ve serbest meslek",
+      "liste": [
+        "Vergi levhası, faaliyet belgesi, ticaret sicil gazetesi"
+      ]
+    },
+    {
+      "grup": "Öğrenciler ve 18 yaş altı",
+      "liste": [
+        "Öğrenci belgesi ve transkript",
+        "18 yaş altı: ebeveynlerin muvafakati ve kimlik fotokopileri, ebeveynlerin gelir belgeleri"
+      ]
+    },
+    {
+      "grup": "Ticari ziyaret (B1)",
+      "liste": [
+        "ABD'deki şirketin davet mektubu",
+        "Türkiye'deki şirketin görevlendirme yazısı"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "ABD Dışişleri Bakanlığı (ustraveldocs)",
+    "url": "https://www.ustraveldocs.com/tr/tr/",
+    "merkezler": [
+      "Ankara",
+      "İstanbul"
+    ],
+    "not": "24 Kasım 2026 tarihli tabloya göre B1/B2 için ilk uygun randevu Ankara'da 15 günden kısa, İstanbul'da yaklaşık 6 ay. Süreler her ay değişiyor. Eylül 2025'ten beri başvurunu vatandaşı ya da yasal sakini olduğun ülkede yapman bekleniyor; Türkiye'de yaşıyorsan Ankara ve İstanbul dışında başvurmak işini zorlaştırabilir."
+  },
+  "ucretler": [
+    {
+      "kalem": "B1/B2 başvuru harcı (MRV)",
+      "tutar": "185 USD",
+      "not": "Ret durumunda iade edilmez; makbuz ödeme tarihinden itibaren 1 yıl geçerli"
+    },
+    {
+      "kalem": "Karşılıklılık (reciprocity) harcı",
+      "tutar": "Yok",
+      "not": "Türk vatandaşlarına B1/B2 için ek harç uygulanmıyor"
+    },
+    {
+      "kalem": "Visa integrity fee",
+      "tutar": "250 USD (yasayla öngörüldü)",
+      "not": "2025'te çıkarılan yasayla vize verildiğinde alınacak ek ücret olarak getirildi. Uygulamaya girip girmediğini ödeme aşamasında ustraveldocs'tan kontrol et"
+    },
+    {
+      "kalem": "Kurye ile pasaport teslimi",
+      "tutar": "İsteğe bağlı, ayrıca ücretli",
+      "not": ""
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "B2 (turistik)",
+      "aciklama": "Gezi, aile ve arkadaş ziyareti, tedavi. Genellikle B1/B2 birlikte verilir."
+    },
+    {
+      "ad": "B1 (ticari)",
+      "aciklama": "Toplantı, fuar, konferans, sözleşme görüşmesi. ABD'de ücretli çalışmaya izin vermez."
+    },
+    {
+      "ad": "C1/D (transit, mürettebat)",
+      "aciklama": "ABD üzerinden aktarma yapacaksan ve B1/B2 vizen yoksa transit vizesi gerekir; ABD'de havalimanı içi transit imkânı yok."
+    },
+    {
+      "ad": "F, J, M (öğrenci ve değişim)",
+      "aciklama": "Öğrenim ve değişim programları için; ayrı belgeler ve SEVIS ücreti gerekir."
+    },
+    {
+      "ad": "H, L, O (çalışma)",
+      "aciklama": "İşveren dilekçesine dayalı çalışma vizeleri."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Evet",
+    "metin": "ABD'nin karşılıklılık tablosuna göre Türk vatandaşlarına B1/B2 vizesi 10 yıla (120 ay) kadar, çok girişli olarak verilebiliyor ve ek karşılıklılık harcı yok. Uygulamada çoğu onaylı başvuruda 10 yıllık vize basılıyor, ama süreyi konsolosluk memuru belirler. Vizenin 10 yıl geçerli olması ABD'de istediğin kadar kalabileceğin anlamına gelmez: her girişte kalış süresini sınırdaki görevli belirler, genellikle en fazla 6 ay."
+  },
+  "ipuclari": [
+    "İstanbul'da randevu uzunsa Ankara'yı seç; bekleme süreleri iki şehir arasında aylarca fark edebiliyor.",
+    "Mülakatta kısa, net ve tutarlı cevap ver; DS-160'ta yazdıklarınla çelişme. Türkiye'deki işin, ailen ve düzenli gelirin dönüş niyetinin en önemli göstergeleri.",
+    "Vizen 12 aydan kısa süre önce bittiyse ve tam süreli verildiyse mülakatsız yenilemeye uygun olabilirsin; bu süreyi kaçırma.",
+    "Randevu satan aracılara ve randevu botu vaat edenlere itibar etme; resmi kanal yalnızca ustraveldocs.",
+    "Vize onayı ABD'ye girişi garanti etmez; dönüş biletin, konaklama bilgin ve yeterli paran yanında olsun."
+  ],
+  "sss": [
+    {
+      "soru": "ABD vizesi randevusu ne kadar sürede çıkıyor?",
+      "cevap": "Kasım 2026 sonu itibarıyla B1/B2 için ilk uygun randevu Ankara'da 15 günden kısa, İstanbul'da yaklaşık 6 ay görünüyor. Bekleme süreleri her ay değiştiği için ABD Dışişleri'nin bekleme süresi sayfasını kontrol et."
+    },
+    {
+      "soru": "Amerika vize ücreti ne kadar?",
+      "cevap": "B1/B2 başvuru harcı 185 USD. Türk vatandaşlarına ek karşılıklılık harcı yok. Yasayla getirilen 250 USD'lik visa integrity fee'nin uygulama durumunu ödeme sırasında kontrol et."
+    },
+    {
+      "soru": "Amerika vizesi kaç yıllık veriliyor?",
+      "cevap": "Türk vatandaşlarına B1/B2 vizesi 10 yıla kadar çok girişli verilebiliyor ve çoğu onayda 10 yıllık vize basılıyor; süreyi memur belirler."
+    },
+    {
+      "soru": "Mülakatsız ABD vizesi alınabilir mi?",
+      "cevap": "Eylül 2025'ten beri çok sınırlı. Çocuklar ve 79 yaş üstü için muafiyet kaldırıldı. Önceki B1/B2 vizen son 12 ay içinde bitmişse, tam süreli verilmişse ve 18 yaşından sonra alınmışsa mülakatsız yenilemeye uygun olabilirsin; memur yine de mülakat isteyebilir."
+    },
+    {
+      "soru": "Mülakattan sonra vize kaç günde çıkar?",
+      "cevap": "Onaylanırsa pasaport genellikle birkaç iş günü içinde teslim noktasına gelir. Ek inceleme (221g) verilirse süre haftalar ya da aylar sürebilir."
+    },
+    {
+      "soru": "Başka bir ülkede ABD vizesine başvurabilir miyim?",
+      "cevap": "Eylül 2025'ten beri göçmen olmayan vize başvurularını vatandaşı ya da yasal sakini olduğun ülkede yapman bekleniyor. Başka ülkede başvurmak onay şansını düşürebilir ve ödenen harç devredilmez."
+    },
+    {
+      "soru": "ABD vizesi reddedilirse ne yapabilirim?",
+      "cevap": "Ret genellikle 214(b) gerekçesiyle, yani Türkiye'ye bağların yeterince gösterilemediği için verilir. İtiraz yolu yok; durumun değiştiğinde yeni DS-160 ve harçla yeniden başvurursun."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "ustraveldocs: ABD vize başvurusu ve randevu (Türkiye)",
+      "url": "https://www.ustraveldocs.com/tr/tr/"
+    },
+    {
+      "ad": "ABD Dışişleri Bakanlığı: DS-160 (CEAC)",
+      "url": "https://ceac.state.gov/GenNIV/Default.aspx"
+    },
+    {
+      "ad": "ABD Ankara Büyükelçiliği",
+      "url": "https://tr.usembassy.gov/tr/"
+    },
+    {
+      "ad": "ABD Dışişleri Bakanlığı: Seyahat ve vize",
+      "url": "https://travel.state.gov/content/travel.html"
+    },
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"
+    },
+    {
+      "ad": "Grape Law: Amerika vizesi kaç günde çıkar (bekleme tablosu 24 Kasım 2026, destek kaynağı)",
+      "url": "https://www.grapelaw.com/tr/blog/abd-gocmenlik/amerika-vizesi-kac-gunde-cikar"
+    },
+    {
+      "ad": "Sözcü: Visa integrity fee haberi (destek kaynağı)",
+      "url": "https://www.sozcu.com.tr/abd-vize-ucretlerine-zam-1-ekim-den-itibaren-gecerli-olacak-p216699"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

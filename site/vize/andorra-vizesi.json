@@ -1,0 +1,151 @@
+{
+  "slug": "andorra-vizesi",
+  "ulke": "Andorra",
+  "ulke_en": "Andorra",
+  "iso": "AD",
+  "bolge": "Avrupa",
+  "grup": "Schengen",
+  "populer": false,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Andorra Vizesi 2026: Çift Girişli Schengen Vizesi Rehberi",
+  "seo_aciklama": "Andorra kendi vizesini istemiyor ama Schengen üyesi değil; İspanya ya da Fransa üzerinden girdiğin için çift ya da çok girişli Schengen vizesi gerekir.",
+  "ozet": "Andorra kendi vizesini istemiyor ve Schengen üyesi değil; ama havalimanı olmadığı için ancak İspanya ya da Fransa üzerinden girilebiliyor. Bu yüzden Türk vatandaşlarının çift ya da çok girişli bir Schengen vizesine ihtiyacı var; başvuru İspanya ya da Fransa'ya yapılıyor.",
+  "hizli": {
+    "vize_tipi": "Çift ya da çok girişli Schengen C vizesi",
+    "kalis": "Andorra'da turist olarak 90 güne kadar; Schengen'de 180 günde 90 gün",
+    "islem_suresi": "Başvurduğun ülkeye göre, genellikle 15 gün",
+    "ucret": "90 € Schengen harcı + aracı kurum hizmet bedeli",
+    "basvuru": "İspanya (BLS International) ya da Fransa (VFS Global)",
+    "en_erken_basvuru": "Seyahatten 6 ay önce, en geç 15 gün önce"
+  },
+  "surec": [
+    {
+      "baslik": "Rotanı belirle",
+      "metin": "Andorra'ya ya Barselona üzerinden İspanya'dan ya da Toulouse üzerinden Fransa'dan girilir. Schengen'de en uzun kalacağın ülke hangisiyse (eşitse ilk giriş yapacağın ülke) başvuruyu oraya yaparsın."
+    },
+    {
+      "baslik": "Çift ya da çok girişli vize iste",
+      "metin": "Schengen'den Andorra'ya çıkıp tekrar Schengen'e döneceğin için formda en az çift giriş talep et. Tek girişli vizeyle Andorra'dan Schengen'e geri dönemezsin."
+    },
+    {
+      "baslik": "İspanya ya da Fransa'ya başvur",
+      "metin": "İspanya için BLS International, Fransa için France-Visas formu ve VFS Global randevusu kullanılır. Andorra'daki otel rezervasyonunu ve rotanı dosyaya ekle."
+    },
+    {
+      "baslik": "Evrakları teslim et ve kararı bekle",
+      "metin": "Başvurduğun ülkenin kontrol listesine göre dosyanı ver, parmak izi ve fotoğrafın alınsın. Vizen geldiğinde giriş sayısının 2 ya da MULT yazdığını kontrol et."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "Herkes için",
+      "liste": [
+        "Pasaport: son 10 yıl içinde verilmiş, dönüşten sonra en az 3 ay geçerli, en az 2 boş sayfa",
+        "Eski pasaportlar ve önceki vizelerin fotokopileri",
+        "Başvurduğun ülkenin (İspanya ya da Fransa) başvuru formu, çift ya da çok giriş talebiyle",
+        "1 adet biyometrik fotoğraf (35x45 mm, beyaz fon, son 6 ay)",
+        "En az 30.000 € teminatlı, tüm Schengen'i ve seyahat süresini kapsayan seyahat sağlık sigortası",
+        "Gidiş-dönüş uçak rezervasyonu ve otel rezervasyonu (ya da davet mektubu)",
+        "Son 3 aya ait kaşeli/onaylı banka hesap dökümü",
+        "Tam vukuatlı nüfus kayıt örneği (e-Devlet'ten)",
+        "Andorra dahil tüm rotayı gösteren otel rezervasyonları ve seyahat planı"
+      ]
+    },
+    {
+      "grup": "Çalışan, işveren ve emekliler",
+      "liste": [
+        "Çalışanlar: işveren yazısı (görev, maaş, izin tarihleri), SGK hizmet dökümü, son 3 aylık maaş bordrosu",
+        "İşverenler: vergi levhası, faaliyet belgesi, ticaret sicil gazetesi, imza sirküleri",
+        "Emekliler: emekli maaş dökümü (son 3 ay)"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "BLS International (İspanya) / VFS Global (Fransa)",
+    "url": "https://turkey.blsspainvisa.com/istanbul/english/",
+    "merkezler": [
+      "İspanya için BLS International merkezleri",
+      "Fransa için VFS Global (İstanbul, Ankara, İzmir, Gaziantep)"
+    ],
+    "not": "Fransa'da turistik başvurular için randevu bekleme listesiyle veriliyor. Andorra'nın kendine ait bir vize başvuru merkezi yok."
+  },
+  "ucretler": [
+    {
+      "kalem": "Schengen vize harcı (12 yaş ve üstü)",
+      "tutar": "90 €",
+      "not": "İspanya ya da Fransa'ya ödenir"
+    },
+    {
+      "kalem": "Schengen vize harcı (6-11 yaş)",
+      "tutar": "45 €",
+      "not": ""
+    },
+    {
+      "kalem": "Andorra vizesi",
+      "tutar": "Yok",
+      "not": "Andorra ayrı vize istemiyor"
+    },
+    {
+      "kalem": "Aracı kurum hizmet bedeli",
+      "tutar": "BLS ya da VFS'ye göre değişir",
+      "not": "Güncel tutar ilgili sitede"
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "Çift girişli Schengen",
+      "aciklama": "Schengen'e gir, Andorra'ya geç, Schengen'e geri dön ve ülkeden çık: en az iki giriş gerekir."
+    },
+    {
+      "ad": "Çok girişli Schengen",
+      "aciklama": "Andorra'ya birden çok kez gidip geleceksen ya da başka Schengen dışı yerlere de uğrayacaksan en uygun seçenek."
+    },
+    {
+      "ad": "Uzun süreli kalış",
+      "aciklama": "Andorra'da 90 günü aşan kalış ya da çalışma için Andorra'nın kendi göç izinleri gerekir; ayrı bir süreçtir."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Evet",
+    "metin": "Evet. AB'nin Temmuz 2025'te Türk vatandaşları için kabul ettiği kaskad kuralı İspanya ve Fransa başvurularında da geçerli: son 3 yıl içinde iki Schengen vizesi alıp kurallara uygun kullandıysan 1 yıl geçerli çok girişli vize verilebiliyor; bunu da düzgün kullanırsan sırasıyla 3 ve 5 yıllık çok girişli vizeye geçilebiliyor (pasaportunun süresi yetiyorsa). Her durumda 180 günde 90 gün kuralı geçerli ve son karar temsilciliğindir. Bu yolla aldığın 1, 3 ya da 5 yıllık çok girişli Schengen vizesi Andorra seyahatleri için de en rahat seçenek."
+  },
+  "ipuclari": [
+    "Formda giriş sayısını 'çift' ya da 'çok' seçmeyi unutma; tek girişli vizeyle Andorra dönüşünde Schengen'e giremezsin.",
+    "Andorra'da geçirdiğin günler Schengen'in 90 gün hesabına girmez ama Andorra'nın kendi 90 günlük turist sınırı var.",
+    "Andorra Schengen'de olmadığı için çıkış ve girişlerde EES kaydı yapılır; ilk girişte biraz bekleyebilirsin."
+  ],
+  "sss": [
+    {
+      "soru": "Andorra vizesi var mı?",
+      "cevap": "Hayır. Andorra hükümetine göre Andorra hiçbir türde vize istemiyor. Ama ülkeye yalnızca İspanya ya da Fransa üzerinden girilebildiği için Schengen vizesi gerekir."
+    },
+    {
+      "soru": "Andorra için tek girişli Schengen vizesi yeterli mi?",
+      "cevap": "Hayır. Andorra'ya geçip yeniden Schengen'e döneceğin için çift ya da çok girişli vize gerekir; Dışişleri de bunu belirtiyor."
+    },
+    {
+      "soru": "Andorra için hangi ülkeye başvurmalıyım?",
+      "cevap": "Schengen'de en uzun kalacağın ülkeye; süreler eşitse ilk giriş yapacağın ülkeye. Çoğu rota için bu İspanya ya da Fransa olur."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Andorra Hükümeti: Andorra'ya seyahat",
+      "url": "https://www.govern.ad/en/travel-to-andorra"
+    },
+    {
+      "ad": "BLS International İspanya Türkiye",
+      "url": "https://turkey.blsspainvisa.com/istanbul/english/"
+    },
+    {
+      "ad": "France-Visas: Türkiye",
+      "url": "https://france-visas.gouv.fr/turquie"
+    },
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

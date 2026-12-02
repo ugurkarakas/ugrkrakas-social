@@ -1,0 +1,137 @@
+{
+  "slug": "pakistan-vizesi",
+  "ulke": "Pakistan",
+  "ulke_en": "Pakistan",
+  "iso": "PK",
+  "bolge": "Asya",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "e-vize",
+  "seyahat_uyarisi": "Dışişleri, güvenlik durumu nedeniyle büyük şehirler dışındaki bölgelere gitmeden önce İslamabad Büyükelçiliği ya da Karaçi Başkonsolosluğu ile irtibata geçilmesini öneriyor.",
+  "seo_baslik": "Pakistan Vizesi 2026: Online Vize, Ücret, Süre ve Uyarılar",
+  "seo_aciklama": "Pakistan vizesi nasıl alınır? visa.nadra.gov.pk üzerinden online turist vizesi, işlem süresi, ücretsiz vizenin 2026'da askıya alınması ve güvenlik uyarısı.",
+  "ozet": "Pakistan umuma mahsus pasaport sahiplerinden vize istiyor; turistik ve ticari vizeler resmi Pakistan Online Vize Sistemi (visa.nadra.gov.pk) üzerinden alınıyor. 126 ülkeye tanınan ücretsiz vize (VPA) uygulaması 1 Ocak 2026'da askıya alındı; artık ücretli e-vize gerekiyor. Dışişleri, büyük şehirler dışına gitmeden önce temsilciliklerle irtibat kurulmasını öneriyor.",
+  "hizli": {
+    "vize_tipi": "Online turist ya da ticari vize",
+    "kalis": "Vizede yazan süre; turistik tek giriş 3 ay geçerli",
+    "islem_suresi": "Turistikte resmi olarak 7 ila 10 iş günü",
+    "ucret": "Uyruğa göre; güncel tutar resmi portalda",
+    "basvuru": "Çevrim içi, visa.nadra.gov.pk",
+    "en_erken_basvuru": "Seyahatten 4 ila 6 hafta önce"
+  },
+  "surec": [
+    {
+      "baslik": "Resmi portalda hesap aç",
+      "metin": "Pakistan Online Vize Sistemi'ne (visa.nadra.gov.pk) kaydol; aracı sitelerden başvurma."
+    },
+    {
+      "baslik": "Formu doldur ve belgeleri yükle",
+      "metin": "Vize türünü seç, pasaport, fotoğraf, seyahat planı ve konaklama ya da davet belgesini yükle."
+    },
+    {
+      "baslik": "Ücreti öde",
+      "metin": "Ücret uyruğa ve vize türüne göre değişiyor; ödeme sırasında görürsün."
+    },
+    {
+      "baslik": "Sonucu bekle",
+      "metin": "Turistik vizede resmi süre 7 ila 10 iş günü; Pakistan resmi tatilleri ve hafta sonları sayılmaz."
+    },
+    {
+      "baslik": "Onay belgesini yazdır",
+      "metin": "Elektronik vize onayını yazdırıp girişte pasaportunla göster. Varıştan sonra İslamabad Büyükelçiliği ya da Karaçi Başkonsolosluğu'na bilgi ver."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "Herkes için",
+      "liste": [
+        "Pasaport: en az 6 ay geçerli",
+        "Dijital vesikalık fotoğraf",
+        "Seyahat planı ve otel rezervasyonu ya da Pakistan'dan davet mektubu",
+        "Gidiş-dönüş bileti"
+      ]
+    },
+    {
+      "grup": "Ticari vize",
+      "liste": [
+        "Pakistan'daki şirketten davet mektubu",
+        "Çalıştığın şirketin görevlendirme yazısı"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "Pakistan Online Vize Sistemi (NADRA)",
+    "url": "https://visa.nadra.gov.pk",
+    "merkezler": [
+      "Çevrim içi"
+    ],
+    "not": "Dışişleri sayfasında geçerli Schengen, ABD ya da İngiltere vizesi veya OECD/Schengen oturumu olanlara 32 USD karşılığı kapıda vize verildiği yazıyor; ancak 2026'da kapıda vizenin de askıya alındığı bildiriliyor, buna güvenme. Ücretli aracı sitelere dikkat; resmi portal visa.nadra.gov.pk."
+  },
+  "ucretler": [
+    {
+      "kalem": "Turistik e-vize",
+      "tutar": "Resmi portalda",
+      "not": "Ücretsiz VPA 1 Ocak 2026'dan beri askıda"
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "Turistik",
+      "aciklama": "Tek girişli turistik vize 3 ay geçerli."
+    },
+    {
+      "ad": "Ticari",
+      "aciklama": "Pakistan'daki şirketten davetle; çok girişli seçenekleri olabilir."
+    },
+    {
+      "ad": "Aile ziyareti",
+      "aciklama": "Pakistan'da yaşayan yakınının davetiyle."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Mümkün",
+    "metin": "Online sistemde ticari vizelerde daha uzun ve çok girişli seçenekler bulunuyor; turistik vizede yaygın seçenek tek giriş ve 3 ay geçerlilik. Uzun vize için gerekçeni belgeyle desteklemen gerekir; karar Pakistan makamlarının."
+  },
+  "ipuclari": [
+    "Kuzey bölgelere (Gilgit-Baltistan, Hunza) ya da sınır bölgelerine gideceksen önce Türk temsilciliklerine danış; bazı bölgeler ayrı izin gerektirebilir.",
+    "Seyahat öncesi tifo, hepatit ve kuduz gibi aşılar için doktora danış; Dışişleri de bunu öneriyor.",
+    "Başvuruyu erken yap; Pakistan tatilleri ve yoğunlukta süre 20 iş gününe kadar uzayabiliyor."
+  ],
+  "sss": [
+    {
+      "soru": "Pakistan vizesi Türk vatandaşlarına ücretsiz mi?",
+      "cevap": "Hayır. 126 ülkeye tanınan ücretsiz vize (VPA) uygulaması 1 Ocak 2026'da askıya alındı; ücret resmi portalda uyruğa göre gösteriliyor."
+    },
+    {
+      "soru": "Pakistan kapıda vize veriyor mu?",
+      "cevap": "Dışişleri'ne göre Schengen, ABD ya da İngiltere vizesi olanlar 32 USD karşılığında kapıda vize alabiliyordu; ancak 2026'da bu uygulamanın askıya alındığı bildiriliyor. Vizeni önceden online sistemden alman en güvenli yol."
+    },
+    {
+      "soru": "Pakistan vizesi kaç günde çıkar?",
+      "cevap": "Turistik vizede resmi süre 7 ila 10 iş günü; yoğun dönemlerde daha uzun sürebiliyor."
+    },
+    {
+      "soru": "Pakistan'a gitmek güvenli mi?",
+      "cevap": "Dışişleri, büyük şehirler dışına gitmeden önce İslamabad Büyükelçiliği ya da Karaçi Başkonsolosluğu ile irtibata geçilmesini öneriyor."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "T.C. Dışişleri: Pakistan'a seyahat edecek vatandaşlarımızın dikkatine",
+      "url": "https://www.mfa.gov.tr/pakistan_a-seyahat-edecek-vatandaslarimizin-dikkatine.tr.mfa"
+    },
+    {
+      "ad": "Pakistan Online Vize Sistemi (resmi)",
+      "url": "https://visa.nadra.gov.pk"
+    },
+    {
+      "ad": "Passport Index: Pakistan ücretsiz VPA'yı askıya aldı (2026)",
+      "url": "https://discover.passportindex.org/policy-and-regulations/pakistan-suspends-free-visa-prior-to-arrival-for-126-nationalities/"
+    },
+    {
+      "ad": "Wego: Pakistan e-vize rehberi 2026",
+      "url": "https://blog.wego.com/pakistan-evisa/"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

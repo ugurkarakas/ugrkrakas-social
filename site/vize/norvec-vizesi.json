@@ -1,0 +1,195 @@
+{
+  "slug": "norvec-vizesi",
+  "ulke": "Norveç",
+  "ulke_en": "Norway",
+  "iso": "NO",
+  "bolge": "Avrupa",
+  "grup": "Schengen",
+  "populer": false,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Norveç Vizesi 2026: Evraklar, Randevu, Ücret ve Süreç",
+  "seo_aciklama": "Norveç Schengen vizesi nasıl alınır? Application Portal Norway kaydı, VFS Global randevusu, 90 € harç, işlem süresi ve 1-5 yıllık vize için kaskad kuralı.",
+  "ozet": "Norveç AB üyesi değil ama Schengen'de; bu yüzden Schengen vizesi (C tipi) gerekiyor. Başvuruyu Application Portal Norway'de kaydedip harcı orada ödüyor, ardından VFS Global merkezinde parmak izi veriyorsun. Kararı Norveç'in Ankara Büyükelçiliği veriyor.",
+  "hizli": {
+    "vize_tipi": "Schengen C tipi (kısa süreli)",
+    "kalis": "180 günde en fazla 90 gün",
+    "islem_suresi": "Genellikle 15 gün, gerekirse 45 güne kadar",
+    "ucret": "90 € harç + VFS hizmet bedeli",
+    "basvuru": "VFS Global (Ankara, İstanbul, İzmir, Antalya)",
+    "en_erken_basvuru": "Seyahatten 6 ay önce, en geç 15 gün önce"
+  },
+  "surec": [
+    {
+      "baslik": "Ana varış noktasını kontrol et",
+      "metin": "Schengen'de en uzun Norveç'te kalacaksan (ya da süreler eşitse ilk giriş Norveç'ten ise) başvuruyu Norveç'e yaparsın."
+    },
+    {
+      "baslik": "Application Portal Norway'de kayıt ol",
+      "metin": "Başvurunu UDI'nin Application Portal Norway sisteminde oluştur ve vize harcını burada kredi kartıyla öde."
+    },
+    {
+      "baslik": "VFS randevusu al",
+      "metin": "Kayıttan sonra VFS Global'in Türkiye'deki merkezlerinden birinden randevu al. Randevu satan aracılara itibar etme; büyükelçilik yalnızca resmi VFS bağlantısını kullanmanı istiyor."
+    },
+    {
+      "baslik": "Evrakları hazırla ve teslim et",
+      "metin": "Büyükelçiliğin Türkiye kontrol listesine göre dosyanı hazırla. Randevu günü evrakını ver, parmak izi ve fotoğrafın alınsın."
+    },
+    {
+      "baslik": "Kararı bekle",
+      "metin": "Dosya Ankara Büyükelçiliği'ne gönderilir. Pasaportunu VFS'den alabilir ya da kurye seçebilirsin."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "Herkes için",
+      "liste": [
+        "Pasaport: son 10 yıl içinde verilmiş, dönüşten sonra en az 3 ay geçerli, en az 2 boş sayfa",
+        "Eski pasaportlar ve önceki vizelerin fotokopileri",
+        "Application Portal Norway başvuru özeti ve ödeme dekontu",
+        "1 adet biyometrik fotoğraf (35x45 mm, beyaz fon, son 6 ay)",
+        "En az 30.000 € teminatlı, tüm Schengen'i ve seyahat süresini kapsayan seyahat sağlık sigortası",
+        "Gidiş-dönüş uçak rezervasyonu ve otel rezervasyonu (ya da davet mektubu)",
+        "Son 3 aya ait kaşeli/onaylı banka hesap dökümü",
+        "Tam vukuatlı nüfus kayıt örneği (e-Devlet'ten)"
+      ]
+    },
+    {
+      "grup": "Çalışan, işveren ve emekliler",
+      "liste": [
+        "Çalışanlar: işveren yazısı (görev, maaş, izin tarihleri), SGK hizmet dökümü, son 3 aylık maaş bordrosu",
+        "İşverenler: vergi levhası, faaliyet belgesi, ticaret sicil gazetesi, imza sirküleri",
+        "Emekliler: emekli maaş dökümü (son 3 ay)"
+      ]
+    },
+    {
+      "grup": "Öğrenciler ve 18 yaş altı",
+      "liste": [
+        "Öğrenci belgesi (e-Devlet barkodlu)",
+        "18 yaş altı: anne-babadan noter onaylı muvafakatname ve kimlik fotokopileri",
+        "Masrafları ailen karşılıyorsa sponsor dilekçesi ve sponsorun gelir belgeleri"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "VFS Global",
+    "url": "https://visa.vfsglobal.com/one-pager/norway/turkey/english/",
+    "merkezler": [
+      "Ankara",
+      "İstanbul",
+      "İzmir",
+      "Antalya"
+    ],
+    "not": "Önce Application Portal Norway'de kayıt ve ödeme, sonra VFS randevusu. Büyükelçilik VFS ile çalıştığını iddia eden ya da randevu satan şirketlere karşı uyarıyor."
+  },
+  "ucretler": [
+    {
+      "kalem": "Vize harcı (12 yaş ve üstü)",
+      "tutar": "90 €",
+      "not": "Ret durumunda iade edilmez"
+    },
+    {
+      "kalem": "Vize harcı (6-11 yaş)",
+      "tutar": "45 €",
+      "not": ""
+    },
+    {
+      "kalem": "Vize harcı (0-5 yaş)",
+      "tutar": "Ücretsiz",
+      "not": ""
+    },
+    {
+      "kalem": "VFS hizmet bedeli",
+      "tutar": "VFS sayfasında 10 € olarak belirtiliyor",
+      "not": "Güncel tutarı randevu alırken kontrol et"
+    },
+    {
+      "kalem": "İsteğe bağlı: kurye",
+      "tutar": "Ayrıca ücretli",
+      "not": "Zorunlu değil"
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "Turistik",
+      "aciklama": "Norveç ana varış noktan olan gezi amaçlı kısa süreli Schengen vizesi."
+    },
+    {
+      "ad": "Aile / arkadaş ziyareti",
+      "aciklama": "Norveç'te yaşayan bir yakının davetiyle; davet mektubu ve davet edenin kimlik/oturum belgesi istenir."
+    },
+    {
+      "ad": "Ticari",
+      "aciklama": "Fuar, toplantı, iş görüşmesi; davet eden şirketin yazısı ve şirket evrakı gerekir."
+    },
+    {
+      "ad": "Havalimanı transit (A tipi)",
+      "aciklama": "Dışişleri'ne göre Oslo Gardermoen üzerinden üçüncü ülkeye aktarma yapacak bordo pasaport sahiplerinin Norveç temsilciliğinden transit vize alması gerekiyor."
+    },
+    {
+      "ad": "Uzun süreli (D tipi)",
+      "aciklama": "Öğrenim, çalışma, aile birleşimi gibi 90 günü aşan kalışlar için ayrı süreç ve evrak listesi var."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Evet",
+    "metin": "Evet. AB'nin Temmuz 2025'te Türk vatandaşları için kabul ettiği kaskad kuralı Norveç başvurularında da geçerli: son 3 yıl içinde iki Schengen vizesi alıp kurallara uygun kullandıysan 1 yıl geçerli çok girişli vize verilebiliyor; bunu da düzgün kullanırsan sırasıyla 3 ve 5 yıllık çok girişli vizeye geçilebiliyor (pasaportunun süresi yetiyorsa). Her durumda 180 günde 90 gün kuralı geçerli ve son karar temsilciliğindir."
+  },
+  "ipuclari": [
+    "Formdaki tarihlerle uçak ve otel rezervasyonları birebir aynı olsun; tutarsızlık en sık ret sebeplerinden.",
+    "Harcı portalda kartla ödediğin için dekontu kaybetme; VFS'de soruluyor.",
+    "Kuzey ışıkları sezonu (Eylül-Mart) ve yaz ayları için randevuyu en az 1-2 ay önceden planla.",
+    "Oslo üzerinden Schengen dışına aktarma yapacaksan transit vize gerekip gerekmediğini önceden kontrol et.",
+    "Schengen'e girişte artık Giriş/Çıkış Sistemi (EES) ile parmak izi ve yüz fotoğrafın alınıyor; ilk girişte sırada biraz daha uzun bekleyebilirsin."
+  ],
+  "sss": [
+    {
+      "soru": "Norveç vizesi kaç günde çıkar?",
+      "cevap": "Kural olarak başvurudan sonra 15 takvim günü içinde karar verilir; ek inceleme gerekirse 45 güne kadar uzayabilir."
+    },
+    {
+      "soru": "Norveç vize ücreti ne kadar?",
+      "cevap": "12 yaş ve üstü için harç 90 €, 6-11 yaş için 45 €, 6 yaş altı ücretsiz. Harç Application Portal Norway'de ödenir; VFS hizmet bedeli ayrıca alınır."
+    },
+    {
+      "soru": "Norveç vizesiyle diğer Schengen ülkelerine gidebilir miyim?",
+      "cevap": "Evet. Norveç için verilen Schengen vizesiyle geçerlilik süresi içinde tüm Schengen ülkelerine gidebilirsin; ancak ana varış noktan Norveç olmalı."
+    },
+    {
+      "soru": "Norveç AB üyesi değilken neden Schengen vizesi gerekiyor?",
+      "cevap": "Norveç AB'de değil ama Schengen bölgesinin parçası. Bu yüzden Türk vatandaşları Norveç'e Schengen vizesiyle girer."
+    },
+    {
+      "soru": "Norveç 1 yıllık vize veriyor mu?",
+      "cevap": "Kaskad kuralı Norveç başvurularında da geçerli; son 3 yılda iki Schengen vizesini düzgün kullandıysan 1 yıllık çok girişli vize verilebilir."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Norveç Ankara Büyükelçiliği: ziyaretçi vizesi",
+      "url": "https://www.norway.no/en/turkiye/services-info/visitors-visa-res-permit/visitors-visa"
+    },
+    {
+      "ad": "UDI: ziyaretçi vizesi harçları",
+      "url": "https://www.udi.no/en/word-definitions/fees/visitors-visa/"
+    },
+    {
+      "ad": "UDI: Türkiye'de başvuru yapılabilecek VFS merkezleri",
+      "url": "https://www.udi.no/en/important-messages/information-for-applicants-currently-in-turkiye-and-syria-who-have-been-affected-by-the-earthquake/i-am-currently-in-turkiye-or-syria.-where-can-submit-my-application-for-a-norwegian-visa-or-residence-permit/"
+    },
+    {
+      "ad": "VFS Global Norveç Türkiye",
+      "url": "https://visa.vfsglobal.com/one-pager/norway/turkey/english/"
+    },
+    {
+      "ad": "AB Türkiye Delegasyonu: Türk vatandaşları için daha elverişli Schengen vize kuralları",
+      "url": "https://www.eeas.europa.eu/delegations/t%C3%BCrkiye/schengen-vizesine-ba%C5%9Fvuran-t%C3%BCrk-vatanda%C5%9Flar%C4%B1-i%C3%A7in-daha-elveri%C5%9Fli-vize-kurallar%C4%B1_tr"
+    },
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

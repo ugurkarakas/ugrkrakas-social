@@ -1,0 +1,120 @@
+{
+  "slug": "butan-vizesi",
+  "ulke": "Butan",
+  "ulke_en": "Bhutan",
+  "iso": "BT",
+  "bolge": "Asya",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "e-vize",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Butan Vizesi 2026: Başvuru, 40 USD Harç ve SDF Ücreti",
+  "seo_aciklama": "Butan vizesi nasıl alınır? Çevrim içi başvuru, 40 USD vize harcı, gecelik 100 USD Sürdürülebilir Kalkınma Ücreti (SDF) ve 5 iş günü değerlendirme.",
+  "ozet": "Butan'a vizeyle giriliyor ve vize seyahatten önce çevrim içi alınıyor. Bir kerelik 40 USD harca ek olarak kalacağın her gece için yetişkin başı 100 USD Sürdürülebilir Kalkınma Ücreti (SDF) ödüyorsun. Başvuruyu kendin yapabilir ya da bir tur şirketi veya otele yaptırabilirsin.",
+  "hizli": {
+    "vize_tipi": "Turist vizesi (çevrim içi)",
+    "kalis": "Başvuruda bildirdiğin tarihler kadar",
+    "islem_suresi": "5 iş günü içinde",
+    "ucret": "40 USD harç + gecelik 100 USD SDF",
+    "basvuru": "Çevrim içi, Butan resmi vize portalı",
+    "en_erken_basvuru": "Uçuş ve konaklama netleşince"
+  },
+  "surec": [
+    {
+      "baslik": "Tarihlerini ve uçuşunu netleştir",
+      "metin": "Butan'a uçuşlar Delhi, Katmandu, Bangkok gibi aktarma noktalarından yapılıyor. SDF gece sayısına göre ödendiği için tarihleri baştan belirle."
+    },
+    {
+      "baslik": "Çevrim içi hesap aç",
+      "metin": "Butan Turizm Dairesi'nin vize portalında hesap oluştur; pasaport taraması ve dijital fotoğrafını hazırla."
+    },
+    {
+      "baslik": "Dostluk taahhüdünü imzala ve formu doldur",
+      "metin": "Başvuruda 'Pledge of Friendship' metnini onaylarsın; varış ve çıkış tarihlerini girersin. Başvuruyu kaydedip sonra tamamlayabilirsin."
+    },
+    {
+      "baslik": "Harcı ve SDF'yi öde",
+      "metin": "40 USD vize harcını ve kalacağın gece sayısı kadar SDF'yi çevrim içi öde."
+    },
+    {
+      "baslik": "Onayı bekle ve yazdır",
+      "metin": "Başvurular 5 iş günü içinde değerlendiriliyor. Onay belgesini uçuşta ve girişte göstermek için yanında taşı."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "Herkes için",
+      "liste": [
+        "Geçerli pasaportun dijital kopyası",
+        "Güncel dijital vesikalık fotoğraf",
+        "Varış ve çıkış tarihleri, uçuş bilgileri",
+        "Ödeme için kart"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "Butan Turizm Dairesi",
+    "url": "https://bhutan.travel/visa",
+    "merkezler": [
+      "Çevrim içi"
+    ],
+    "not": "Randevu gerekmez. Başvuruyu kendin yapabilir ya da tur şirketine veya otele yaptırabilirsin. Vize harcı iade edilmez."
+  },
+  "ucretler": [
+    {
+      "kalem": "Vize başvuru harcı",
+      "tutar": "40 USD",
+      "not": "Bir kerelik, iade edilmez"
+    },
+    {
+      "kalem": "Sürdürülebilir Kalkınma Ücreti (SDF), yetişkin",
+      "tutar": "Gecelik 100 USD",
+      "not": "Çocuklar için indirimli tarife var"
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "Turist vizesi",
+      "aciklama": "Çevrim içi alınır; SDF gece sayısına göre ödenir."
+    },
+    {
+      "ad": "Diğer amaçlar",
+      "aciklama": "İş, eğitim ve resmi ziyaretler için Butan makamlarının ayrı süreçleri var."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Hayır",
+    "metin": "Butan vizesi seyahat tarihlerine göre veriliyor ve SDF gece başına ödendiği için uzun süreli ya da çok girişli turist vizesi pratikte söz konusu değil."
+  },
+  "ipuclari": [
+    "SDF bütçenin en büyük kalemi; kısa ve yoğun bir program düşün.",
+    "Butan'ın tek uluslararası havalimanı Paro; uçuş seçenekleri sınırlı olduğu için önce uçuşu ayarla.",
+    "Türkiye'de Butan temsilciliği yok; başvuru tamamen çevrim içi.",
+    "Tur şirketiyle gitmek zorunlu değil, ama rehber ve araç planlaması için çoğu gezgin yerel acente kullanıyor."
+  ],
+  "sss": [
+    {
+      "soru": "Butan vizesi ne kadar?",
+      "cevap": "40 USD başvuru harcı, ayrıca gecelik 100 USD SDF ödenir."
+    },
+    {
+      "soru": "Butan'a tur şirketi olmadan gidilebilir mi?",
+      "cevap": "Evet. Resmi bilgiye göre vize başvurusunu kendin yapabilirsin; tur şirketi ya da otel aracılığı zorunlu değil."
+    },
+    {
+      "soru": "Butan vizesi kaç günde çıkar?",
+      "cevap": "Başvurular 5 iş günü içinde değerlendiriliyor."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Butan Turizm Dairesi: vize (resmi)",
+      "url": "https://bhutan.travel/visa"
+    },
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

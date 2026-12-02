@@ -1,0 +1,77 @@
+{
+  "slug": "kuba-vizesi",
+  "ulke": "Küba",
+  "ulke_en": "Cuba",
+  "iso": "CU",
+  "bolge": "Karayipler",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "e-vize",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Küba Vizesi 2026: E-Vize, Turist Kartı ve D'Viajeros",
+  "seo_aciklama": "Küba'ya Türk vatandaşı olarak giriş: eski turist kartının yerini alan e-vize, Ankara Büyükelçiliği, D'Viajeros formu, sağlık sigortası şartı ve kalış süresi.",
+  "ozet": "Küba'ya gitmek için vize gerekiyor. Eskiden kâğıt turist kartı verilen bu vize artık Küba'nın konsolosluk portalı üzerinden elektronik olarak alınıyor; Türkiye'de başvuruyu Küba'nın Ankara Büyükelçiliği yönetiyor. Vizeye ek olarak uçuştan önce D'Viajeros giriş formunu doldurman ve sağlık sigortası taşıman zorunlu.",
+  "hizli": {
+    "vize_tipi": "Turistik e-vize (eski adıyla turist kartı), tek giriş",
+    "kalis": "Genellikle 90 güne kadar, ülke içinde uzatılabilir",
+    "islem_suresi": "Birkaç gün; en az 7 gün önceden başvur",
+    "ucret": "Başvurduğun temsilciliğe göre değişiyor, Ankara Büyükelçiliğine sor",
+    "basvuru": "Küba konsolosluk portalı (consular.cu) / Ankara Büyükelçiliği",
+    "en_erken_basvuru": "Seyahatten en az 7 gün önce"
+  },
+  "surec": [
+    { "baslik": "Başvuru yolunu öğren", "metin": "Küba'nın Ankara Büyükelçiliği ile iletişime geç ya da Küba konsolosluk portalı consular.cu üzerinden turistik vize başvurusunu başlat. Bazı yetkili seyahat acenteleri de bu başvuruyu senin adına yapabiliyor." },
+    { "baslik": "Ödemeyi yap", "metin": "Kasım 2026'da yenilenen portal doğrudan kredi kartı almıyor; ücreti temsilciliğin söylediği yöntemle ödeyip dekontu sisteme yüklüyorsun." },
+    { "baslik": "E-vizeni al", "metin": "Onaylanan e-vize e-postayla gelir. Çıktısını ve telefondaki kopyasını yanında taşı; havayolu check-in'de de isteyebilir." },
+    { "baslik": "D'Viajeros formunu doldur", "metin": "Uçuştan kısa süre önce dviajeros.mitrans.gob.cu adresinden giriş formunu doldur. Dışişleri'ne göre form seyahatten en fazla 48 saat önce doldurulmalı; oluşan QR kodu havayoluna ve sınır polisine gösterirsin." },
+    { "baslik": "Sağlık sigortanı hazırla", "metin": "Küba'da geçerli seyahat sağlık sigortası girişte zorunlu. Poliçenin Küba'yı kapsadığından emin ol ya da varışta yerel sigorta almaya hazır ol." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "En az 6 ay geçerli pasaport",
+      "Onaylı e-vize çıktısı",
+      "D'Viajeros QR kodu",
+      "Küba'yı kapsayan seyahat sağlık sigortası",
+      "Gidiş-dönüş uçak bileti",
+      "Otel ya da casa particular rezervasyonu",
+      "Ödeme dekontu (başvuru sırasında yüklenir)"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Küba Ankara Büyükelçiliği / Küba konsolosluk portalı",
+    "url": "https://www.consular.cu",
+    "merkezler": ["Ankara (Büyükelçilik)", "Çevrim içi"],
+    "not": "Küba e-vize sistemi Ekim-Kasım 2026'da yeni bir portala taşındı; geçişte birkaç gün kesinti yaşandı. Ücret ve ödeme yöntemi temsilciliğe göre değiştiği için başvurudan önce Ankara Büyükelçiliğine danış."
+  },
+  "ucretler": [
+    { "kalem": "Turistik e-vize", "tutar": "Temsilciliğe göre değişiyor", "not": "Ödeme portal dışında yapılıp dekont yükleniyor" },
+    { "kalem": "Kalış süresi uzatma (Küba'da)", "tutar": "Ayrıca ücretli", "not": "Küba'daki göç ofisinde yapılır" }
+  ],
+  "vize_turleri": [
+    { "ad": "Turistik e-vize", "aciklama": "Eski turist kartının elektronik hali. Tek girişlik; her yeni seyahat için yeniden alınır." },
+    { "ad": "Aile ziyareti vizesi", "aciklama": "Küba'daki bir yakını ziyaret için; yeni portalda ayrı kategori olarak var." },
+    { "ad": "İş keşif vizesi", "aciklama": "Kısa süreli iş görüşmeleri için; yeni portalda ayrı kategori olarak var." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Hayır",
+    "metin": "Turistik e-vize tek girişli; Küba'dan çıkıp tekrar girmek istersen yeni vize alman gerekir. Ülkedeyken göç ofisine başvurarak kalış süreni ücret karşılığında uzatabilirsin. Uzun süreli kalış (çalışma, eğitim) için temsilcilikten ayrı vize gerekiyor."
+  },
+  "ipuclari": [
+    "E-vize ile D'Viajeros formu farklı şeyler; ikisi de zorunlu.",
+    "Kâğıt turist kartı dönemi bitiyor; acentenin eski usulle turist kartı satıp satmadığını değil, e-vize verip vermediğini sor.",
+    "Küba'da yabancı kartlar her yerde çalışmayabiliyor; nakit euro ya da dolar götürmek işini kolaylaştırır.",
+    "Sağlık sigortası poliçeni İngilizce ya da İspanyolca olarak yanında taşı."
+  ],
+  "sss": [
+    { "soru": "Küba'ya vize gerekiyor mu?", "cevap": "Evet. Umuma mahsus pasaportlu Türk vatandaşları vizeye tabi; turistik seyahatte bu vize artık e-vize (eski adıyla turist kartı) olarak veriliyor." },
+    { "soru": "Küba turist kartı nereden alınır?", "cevap": "Türkiye'de Küba'nın Ankara Büyükelçiliği ve yetkili acenteler üzerinden, Küba'nın konsolosluk portalında elektronik olarak alınıyor." },
+    { "soru": "D'Viajeros formu nedir?", "cevap": "Küba'nın zorunlu dijital giriş formu. Uçuştan kısa süre önce doldurulur, oluşan QR kod havayolu ve sınır polisine gösterilir." },
+    { "soru": "Küba'da kaç gün kalabilirim?", "cevap": "Turistik e-vize genellikle 90 güne kadar kalış sağlıyor; Küba'da göç ofisinden ücret karşılığında uzatma istenebiliyor." }
+  ],
+  "kaynaklar": [
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" },
+    { "ad": "VisasNews: Küba yeni e-vize portalı (Kasım 2026)", "url": "https://visasnews.com/?p=40992" },
+    { "ad": "Pax News: Küba e-vize ve giriş şartları", "url": "https://www.paxnews.com/news/tourism-board/cuba-launches-new-e-visa-portal-outlines-entry-requirements" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

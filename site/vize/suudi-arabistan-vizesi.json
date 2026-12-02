@@ -1,0 +1,78 @@
+{
+  "slug": "suudi-arabistan-vizesi",
+  "ulke": "Suudi Arabistan",
+  "ulke_en": "Saudi Arabia",
+  "iso": "SA",
+  "bolge": "Orta Doğu",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "e-vize",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Suudi Arabistan Vizesi 2026: Turistik E-Vize, Ücret, Umre",
+  "seo_aciklama": "Suudi Arabistan turistik e-vizesi: visa.visitsaudi.com başvurusu, 1 yıl geçerli çok girişli vize, yaklaşık 535 SAR ücret, 90 gün kalış ve umre bilgisi.",
+  "ozet": "Türk vatandaşları Suudi Arabistan'a turistik e-vize ile gidebiliyor. Vize visa.visitsaudi.com üzerinden çevrim içi alınıyor, 1 yıl geçerli ve çok girişli; toplamda 90 güne kadar kalış sağlıyor. Turistik vizeyle hac dönemi dışında umre de yapılabiliyor; hac için ayrı vize gerekiyor.",
+  "hizli": {
+    "vize_tipi": "Turistik e-vize (1 yıl geçerli, çok girişli)",
+    "kalis": "1 yıl içinde toplam 90 güne kadar",
+    "islem_suresi": "Çoğunlukla kısa sürede; bazı başvurular ek kontrole takılabilir",
+    "ucret": "Yaklaşık 535 SAR (sağlık sigortası ve KDV dahil)",
+    "basvuru": "Çevrim içi: visa.visitsaudi.com; ayrıca havalimanı e-vize kabinleri ve Türkiye'deki temsilcilikler",
+    "en_erken_basvuru": "Seyahatten birkaç hafta önce başvurman önerilir"
+  },
+  "surec": [
+    { "baslik": "Resmi portala gir", "metin": "visa.visitsaudi.com üzerinden hesap aç. Türkiye uygun ülkeler listesinde (Asya başlığı altında)." },
+    { "baslik": "Formu doldur", "metin": "Pasaport bilgilerini ve dijital vesikalık fotoğrafını yükle. 18 yaş altındakiler için başvuruyu ebeveyn yapar; her yolcunun ayrı vizesi olmalı." },
+    { "baslik": "Ücreti öde", "metin": "Ücrete zorunlu sağlık sigortası dahil. Ret halinde de ücret iade edilmez." },
+    { "baslik": "Vizeyi indir ve yanında taşı", "metin": "Onaylanan vize e-postayla gelir. Başvurduğun pasaportla seyahat et ve vizenin bir kopyasını yanında bulundur." },
+    { "baslik": "Umre yapacaksan kuralları kontrol et", "metin": "Turistik vize hac dönemi dışında umreye izin veriyor; ancak umre için ayrıca Nusuk uygulaması üzerinden izin alman gerekebilir. Hac için ayrı vize gerekir." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "Giriş tarihinden itibaren en az 6 ay geçerli pasaport",
+      "Dijital vesikalık fotoğraf",
+      "Konaklama ve uçuş bilgileri",
+      "Kredi ya da banka kartı (ödeme için)"
+    ] },
+    { "grup": "18 yaş altı", "liste": [
+      "Başvuru ebeveyn ya da vasi tarafından yapılır",
+      "Çocuk için de ayrı vize alınır"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Visit Saudi resmi e-vize portalı",
+    "url": "https://visa.visitsaudi.com/",
+    "merkezler": ["Çevrim içi"],
+    "not": "Randevu gerekmez. Dışişleri'ne göre vize havalimanlarındaki e-vize kabinlerinden ve Türkiye'deki Suudi temsilciliklerinden de alınabiliyor."
+  },
+  "ucretler": [
+    { "kalem": "Turistik e-vize (çevrim içi)", "tutar": "Yaklaşık 535 SAR", "not": "Sağlık sigortası ve KDV dahil; ret halinde iade edilmez" }
+  ],
+  "vize_turleri": [
+    { "ad": "Turistik e-vize", "aciklama": "1 yıl geçerli, çok girişli; turizm, aile ziyareti, etkinlik ve hac dönemi dışında umre için." },
+    { "ad": "Hac vizesi", "aciklama": "Turistik vizeyle hac yapılamaz; hac için ayrı süreç ve kota sistemi var." },
+    { "ad": "Ticari ve çalışma vizeleri", "aciklama": "Suudi şirket davetiyle temsilcilik üzerinden alınır; turistik vizeyle çalışılamaz." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Evet",
+    "metin": "Turistik e-vize zaten 1 yıl geçerli ve çok girişli. Bu süre içinde toplam 90 güne kadar kalabilirsin. Vize ülke içinde uzatılamaz."
+  },
+  "ipuclari": [
+    "Ekim 2026'da Riyad, Abha ve Dammam havalimanları Husi saldırılarına hedef oldu ve bazı havayolları uçuşlarını askıya aldı; yola çıkmadan uçuşunun durumunu ve Riyad Büyükelçiliği'nin duyurularını kontrol et.",
+    "Sadece resmi portalı kullan; aracı siteler aynı vizeyi daha pahalıya satıyor.",
+    "Kalış süresini aşma: ülkede kalış süresini aşanlara yüksek para cezası ve sınır dışı etme uygulanıyor.",
+    "Umre için turistik vizeyle gideceksen hac dönemi tarihlerini kontrol et; bu dönemde turistik vizeyle Mekke'ye giriş kısıtlanıyor."
+  ],
+  "sss": [
+    { "soru": "Suudi Arabistan vizesi ne kadar?", "cevap": "Turistik e-vize, zorunlu sağlık sigortası ve KDV dahil yaklaşık 535 SAR. Ücret ret halinde iade edilmiyor." },
+    { "soru": "Turistik vizeyle umre yapılır mı?", "cevap": "Evet, Visit Saudi'ye göre turistik vize hac dönemi dışında umreyi kapsıyor. Hac için ayrı vize gerekiyor." },
+    { "soru": "Suudi Arabistan'da kaç gün kalabilirim?", "cevap": "1 yıl geçerli çok girişli turistik vizeyle bu süre içinde toplam 90 güne kadar kalabilirsin." },
+    { "soru": "Suudi Arabistan kapıda vize veriyor mu?", "cevap": "Dışişleri'ne göre Türk vatandaşları turistik e-vizeyi havalimanlarındaki e-vize kabinlerinden de alabiliyor; yine de yola çıkmadan çevrim içi almak daha güvenli." }
+  ],
+  "kaynaklar": [
+    { "ad": "Visit Saudi: resmi turistik e-vize portalı", "url": "https://visa.visitsaudi.com/" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Husilerin Kral Halid Havalimanı'na saldırısı hk. (11 Ekim 2026)", "url": "https://www.mfa.gov.tr/no_-195_-husilerin-suudi-arabistan-daki-kral-halid-uluslararasi-havalimani-na-yonelik-saldirisi-hk.tr.mfa" },
+    { "ad": "House of Saud: Suudi turist vizesi ücreti (destek kaynak)", "url": "https://houseofsaud.com/travel/saudi-tourist-visa-cost/" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

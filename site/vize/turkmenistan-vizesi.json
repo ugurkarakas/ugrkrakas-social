@@ -1,0 +1,143 @@
+{
+  "slug": "turkmenistan-vizesi",
+  "ulke": "Türkmenistan",
+  "ulke_en": "Turkmenistan",
+  "iso": "TM",
+  "bolge": "Asya",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Türkmenistan Vizesi 2026: Davetiye, E-Vize ve Kayıt",
+  "seo_aciklama": "Türkmenistan vizesi nasıl alınır? Davetiyeyle Ankara ve İstanbul'da konsolosluk başvurusu, Ekim 2026'da açılan e-vize sistemi ve 3 gün kayıt kuralı.",
+  "ozet": "Türkmenistan umuma mahsus pasaport sahiplerinden vize istiyor. Klasik yol, Türkmenistan Devlet Göç Servisi'nin onayladığı davet mektubuyla (LOI) Ankara Büyükelçiliği ya da İstanbul Başkonsolosluğu'na başvurmak. 1 Ekim 2026'da turistik vizede davetiye istemeyen bir e-vize sistemi de açıldı, ancak uygulama yeni. Ülkede 3 günden fazla kalacaksan kayıt yaptırman gerekiyor.",
+  "hizli": {
+    "vize_tipi": "Turistik (TU), ticari, transit; yeni e-vize (e-TU)",
+    "kalis": "Vizede yazan süre",
+    "islem_suresi": "Davetiye onayı haftalar sürebilir; e-vize standart 7 iş günü",
+    "ucret": "Kalış süresi ve vize türüne göre; e-vize ücreti başvuruda hesaplanır (USD)",
+    "basvuru": "Türkmenistan Ankara Büyükelçiliği, İstanbul Başkonsolosluğu ya da e-vize portalı",
+    "en_erken_basvuru": "Davetiye için en az 1 ay önceden başla"
+  },
+  "surec": [
+    {
+      "baslik": "Davetiye (LOI) ayarla",
+      "metin": "Turistik vize için Türkmenistan'da lisanslı bir tur şirketi, ticari vize için Türkmen şirketi senin adına Devlet Göç Servisi'nden davetiye alır."
+    },
+    {
+      "baslik": "Ya da e-vizeyi dene",
+      "metin": "1 Ekim 2026'da açılan e-vize portalında turistik (e-TU) başvuruda davetiye zorunlu belgeler arasında yer almıyor; iş (e-BS) ve insani (e-HM) vizelerde davet gerekiyor. Sistem yeni olduğu için hesap açma ve onay süreçlerini önceden kontrol et."
+    },
+    {
+      "baslik": "Temsilcilikten randevu al",
+      "metin": "Ankara Büyükelçiliği'nde başvuru kabulü Pazartesi, Salı, Perşembe ve Cuma 09.00 ile 12.00 arasında, randevuyla. İstanbul'da Başkonsolosluk da başvuru kabul ediyor."
+    },
+    {
+      "baslik": "Belgeleri teslim et ve ücreti öde",
+      "metin": "Davetiye, form, pasaport ve fotoğraflarla başvur; ücret kalış süresine ve vize türüne göre hesaplanır, iptalde iade edilmez."
+    },
+    {
+      "baslik": "Ülkede kayıt yaptır",
+      "metin": "Türkmenistan'da 3 günden fazla kalacaksan yetkili makamlara kayıt yaptırman zorunlu; otel ya da tur şirketin genelde yardımcı olur."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "Konsolosluk başvurusu",
+      "liste": [
+        "Devlet Göç Servisi onaylı davet mektubunun aslı ya da kopyası",
+        "Vize başvuru formu",
+        "Pasaportun aslı ve renkli fotokopisi",
+        "2 adet 3x4 renkli fotoğraf (ayrıca 5x6 fotoğraf istenebilir)",
+        "Tüm belgelerin A4 boyutunda birer renkli kopyası"
+      ]
+    },
+    {
+      "grup": "E-vize (e-TU)",
+      "liste": [
+        "Girişten itibaren en az 6 ay geçerli pasaportun taraması",
+        "Beyaz fonlu, ICAO standartlarında renkli fotoğraf",
+        "Geçerli e-posta adresi",
+        "İsteğe bağlı: seyahat planı, otel rezervasyonu, sağlık sigortası"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "Türkmenistan Ankara Büyükelçiliği konsolosluk bölümü",
+    "url": "https://turkey.tmembassy.gov.tm/en/consular-services/visa-requirements",
+    "merkezler": [
+      "Ankara",
+      "İstanbul"
+    ],
+    "not": "Ankara konsolosluk telefonu +90 312 441 71 24. E-vize portalı evisa.migration.gov.tm adresinde."
+  },
+  "ucretler": [
+    {
+      "kalem": "Konsolosluk vizesi",
+      "tutar": "Kalış süresine ve türe göre",
+      "not": "Başvuruda ödenir, iade edilmez"
+    },
+    {
+      "kalem": "E-vize",
+      "tutar": "Başvuruda hesaplanır (USD)",
+      "not": "Banka işlem masrafı hariç"
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "Turistik (TU)",
+      "aciklama": "Lisanslı tur şirketi aracılığıyla davetiyeyle; ya da Ekim 2026'dan beri e-TU olarak çevrim içi."
+    },
+    {
+      "ad": "Ticari",
+      "aciklama": "Türkmen şirketin davetiyle; e-vize olarak e-BS 30 güne kadar kalış."
+    },
+    {
+      "ad": "Transit",
+      "aciklama": "Türkmenistan üzerinden kara yoluyla geçiş için kısa süreli vize; temsilcilikten önceden alınır."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Nadiren",
+    "metin": "Turistik vizeler genellikle tur süresine göre kısa veriliyor. Uzun ya da çok girişli vize çoğunlukla iş ve çalışma amaçlı, Türkmen kurumunun daveti ve Göç Servisi'nin onayıyla düzenleniyor."
+  },
+  "ipuclari": [
+    "Türkmenistan'da bireysel gezi sınırlı; turistik vize için çoğu zaman tur şirketiyle program yapman gerekiyor.",
+    "Davetiye onayı uzun sürebiliyor; yaz aylarındaki seyahatler için erkenden başla.",
+    "E-vize sistemi yeni; başvurudan önce portalın çalıştığını ve Türk vatandaşlarına açık olduğunu kontrol et.",
+    "3 günü aşan kalışta kayıt zorunluluğunu atlama; çıkışta sorun yaşayabilirsin."
+  ],
+  "sss": [
+    {
+      "soru": "Türkmenistan'a vizesiz gidilebilir mi?",
+      "cevap": "Hayır. Dışişleri'ne göre umuma mahsus pasaport sahipleri vizeye tabi."
+    },
+    {
+      "soru": "Türkmenistan vizesi için davetiye şart mı?",
+      "cevap": "Konsolosluk başvurusunda evet. Ekim 2026'da açılan e-vize sisteminde turistik (e-TU) başvurularda davetiye zorunlu belge olarak istenmiyor."
+    },
+    {
+      "soru": "Türkmenistan'da kayıt zorunlu mu?",
+      "cevap": "Evet, 3 günden fazla kalacaksan yetkili makamlara kayıt yaptırman gerekiyor."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Türkmenistan Ankara Büyükelçiliği: vize için gerekli belgeler (resmi)",
+      "url": "https://turkey.tmembassy.gov.tm/en/consular-services/visa-requirements"
+    },
+    {
+      "ad": "Türkmenistan İstanbul Başkonsolosluğu: vize belgeleri (resmi)",
+      "url": "https://istanbul.tmconsulate.gov.tm/en/consular-services/consular/visa-requirements"
+    },
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"
+    },
+    {
+      "ad": "VisasNews: Türkmenistan e-vize portalı açıldı (Ekim 2026)",
+      "url": "https://visasnews.com/en/turkmenistan-unveils-its-e-visa-portal/"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

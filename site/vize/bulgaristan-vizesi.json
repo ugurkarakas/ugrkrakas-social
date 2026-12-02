@@ -1,0 +1,192 @@
+{
+  "slug": "bulgaristan-vizesi",
+  "ulke": "Bulgaristan",
+  "ulke_en": "Bulgaria",
+  "iso": "BG",
+  "bolge": "Avrupa",
+  "grup": "Schengen",
+  "populer": false,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Bulgaristan Vizesi 2026: Evraklar, Randevu, Ücret, Süreç",
+  "seo_aciklama": "Bulgaristan Schengen vizesi nasıl alınır? VFS Global merkezleri, 90 € harç, hizmet bedeli, randevu yoğunluğu ve 2027'de gelecek yeni dijital randevu sistemi.",
+  "ozet": "Bulgaristan 1 Ocak 2025'ten beri tam Schengen üyesi; bu yüzden Schengen vizesi (C tipi) gerekiyor. Başvurular VFS Global merkezlerinden yapılıyor ve Bulgaristan'ın Ankara Büyükelçiliği ile İstanbul, Edirne ve Bursa başkonsoloslukları karar veriyor. Talep çok yüksek olduğu için randevu bulmak zor olabiliyor.",
+  "hizli": {
+    "vize_tipi": "Schengen C tipi (kısa süreli)",
+    "kalis": "180 günde en fazla 90 gün",
+    "islem_suresi": "Genellikle 15 gün, yoğunluğa göre uzayabilir",
+    "ucret": "90 € harç + VFS hizmet bedeli",
+    "basvuru": "VFS Global (İstanbul, Ankara, Bursa, Edirne, İzmir, Gaziantep ve diğerleri)",
+    "en_erken_basvuru": "VFS sayfasına göre seyahatten en erken 3 ay önce, en geç 15 gün önce"
+  },
+  "surec": [
+    {
+      "baslik": "Ana varış noktasını kontrol et",
+      "metin": "Schengen'de en uzun Bulgaristan'da kalacaksan (ya da süreler eşitse ilk giriş Bulgaristan'dan ise) başvuruyu Bulgaristan'a yaparsın. Kara yoluyla Avrupa'ya geçenlerde ilk giriş çoğunlukla Bulgaristan olur."
+    },
+    {
+      "baslik": "VFS randevusu al",
+      "metin": "C tipi başvurular yalnızca VFS Global merkezlerinden alınıyor; randevu zorunlu."
+    },
+    {
+      "baslik": "Evrakları hazırla",
+      "metin": "Her başvuru sahibi (çocuklar dahil) için ayrı dosya ve ayrı davetiye hazırla. Davetiye doğrudan başvuru sahibine gönderilmeli."
+    },
+    {
+      "baslik": "Başvurunu teslim et",
+      "metin": "Evrakını ver, parmak izi ve fotoğrafın alınsın. Ödemeler nakit; madeni para ve 500 €'luk banknot kabul edilmiyor."
+    },
+    {
+      "baslik": "Kararı bekle",
+      "metin": "Kararı büyükelçilik ya da ilgili başkonsolosluk verir; mülakat ya da ek belge isteyebilir. Ret halinde istediğin zaman yeniden başvurabilirsin."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "Herkes için",
+      "liste": [
+        "Pasaport: son 10 yıl içinde verilmiş, dönüşten sonra en az 3 ay geçerli, en az 2 boş sayfa",
+        "Eski pasaportlar ve önceki vizelerin fotokopileri",
+        "Başvuru formunun imzalı çıktısı",
+        "1 adet biyometrik fotoğraf (35x45 mm, beyaz fon, son 6 ay)",
+        "En az 30.000 € teminatlı, tüm Schengen'i ve seyahat süresini kapsayan seyahat sağlık sigortası",
+        "Gidiş-dönüş uçak rezervasyonu ve otel rezervasyonu (ya da davet mektubu)",
+        "Son 3 aya ait kaşeli/onaylı banka hesap dökümü",
+        "Tam vukuatlı nüfus kayıt örneği (e-Devlet'ten)"
+      ]
+    },
+    {
+      "grup": "Çalışan, işveren ve emekliler",
+      "liste": [
+        "Çalışanlar: işveren yazısı (görev, maaş, izin tarihleri), SGK hizmet dökümü, son 3 aylık maaş bordrosu",
+        "İşverenler: vergi levhası, faaliyet belgesi, ticaret sicil gazetesi, imza sirküleri",
+        "Emekliler: emekli maaş dökümü (son 3 ay)"
+      ]
+    },
+    {
+      "grup": "Öğrenciler ve 18 yaş altı",
+      "liste": [
+        "Öğrenci belgesi (e-Devlet barkodlu)",
+        "18 yaş altı: anne-babadan noter onaylı muvafakatname ve kimlik fotokopileri",
+        "Masrafları ailen karşılıyorsa sponsor dilekçesi ve sponsorun gelir belgeleri"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "VFS Global",
+    "url": "https://www.vfsglobal.com/one-pager/bulgaria/turkey/english/index.html",
+    "merkezler": [
+      "İstanbul",
+      "Ankara",
+      "Bursa",
+      "Edirne",
+      "İzmir",
+      "Gaziantep",
+      "Diyarbakır",
+      "Trabzon",
+      "Antalya"
+    ],
+    "not": "Kasım 2026'da Bulgaristan Dışişleri Bakanı, Türkiye'deki dört konsolosluk birimine 8 ek personel verileceğini ve randevuların 2027 ortasından itibaren vize türünden bağımsız, şeffaf kurallarla dağıtılacağı merkezi bir dijital sisteme geçileceğini açıkladı."
+  },
+  "ucretler": [
+    {
+      "kalem": "Vize harcı (12 yaş ve üstü)",
+      "tutar": "90 €",
+      "not": "Ret durumunda iade edilmez"
+    },
+    {
+      "kalem": "Vize harcı (6-11 yaş)",
+      "tutar": "45 €",
+      "not": "VFS sayfasına göre 6-12 yaş için yalnızca hizmet bedeli alınıyor"
+    },
+    {
+      "kalem": "Vize harcı (0-5 yaş)",
+      "tutar": "Ücretsiz",
+      "not": ""
+    },
+    {
+      "kalem": "VFS hizmet bedeli",
+      "tutar": "Yaklaşık 30 €",
+      "not": "VFS sayfasında 25 € ve 30 € olarak iki farklı tutar geçiyor; randevuda teyit et"
+    },
+    {
+      "kalem": "Kültür, spor etkinliği ya da konferansa katılan 25 yaş altı Türk vatandaşları",
+      "tutar": "Harç yok",
+      "not": "VFS sayfasına göre"
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "Turistik",
+      "aciklama": "Bulgaristan ana varış noktan olan gezi amaçlı kısa süreli Schengen vizesi."
+    },
+    {
+      "ad": "Aile / arkadaş ziyareti",
+      "aciklama": "Bulgaristan'da yaşayan bir yakının davetiyle; davet mektubu ve davet edenin kimlik/oturum belgesi istenir."
+    },
+    {
+      "ad": "Ticari",
+      "aciklama": "Fuar, toplantı, iş görüşmesi; davet eden şirketin yazısı ve şirket evrakı gerekir."
+    },
+    {
+      "ad": "Tır şoförü",
+      "aciklama": "Uluslararası taşımacılık yapan sürücüler için ayrı kategori; 180 günde 90 gün sınırı onlar için de geçerli."
+    },
+    {
+      "ad": "Uzun süreli (D tipi)",
+      "aciklama": "Öğrenim, çalışma, aile birleşimi gibi 90 günü aşan kalışlar için ayrı süreç ve evrak listesi var."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Evet",
+    "metin": "Evet. AB'nin Temmuz 2025'te Türk vatandaşları için kabul ettiği kaskad kuralı Bulgaristan başvurularında da geçerli: son 3 yıl içinde iki Schengen vizesi alıp kurallara uygun kullandıysan 1 yıl geçerli çok girişli vize verilebiliyor; bunu da düzgün kullanırsan sırasıyla 3 ve 5 yıllık çok girişli vizeye geçilebiliyor (pasaportunun süresi yetiyorsa). Her durumda 180 günde 90 gün kuralı geçerli ve son karar temsilciliğindir."
+  },
+  "ipuclari": [
+    "Bulgaristan'a Türkiye'den yılda yaklaşık 100.000 başvuru yapılıyor; randevuyu olabildiğince erken ara.",
+    "Kara yoluyla Avrupa'ya gidiyorsan ve en uzun başka bir ülkede kalacaksan başvuruyu o ülkeye yap; ilk giriş Bulgaristan olsa da ana varış noktası kuralı önce gelir.",
+    "Her çocuk için ayrı dosya ve ayrı davetiye hazırla.",
+    "Formdaki tarihlerle uçak ve otel rezervasyonları birebir aynı olsun; tutarsızlık en sık ret sebeplerinden.",
+    "Schengen'e girişte artık Giriş/Çıkış Sistemi (EES) ile parmak izi ve yüz fotoğrafın alınıyor; ilk girişte sırada biraz daha uzun bekleyebilirsin."
+  ],
+  "sss": [
+    {
+      "soru": "Bulgaristan vizesi kaç günde çıkar?",
+      "cevap": "Kural olarak 15 takvim günü içinde karar verilir; ek inceleme gerekirse 45 güne kadar uzayabilir. VFS'ye göre süre mevsime ve yoğunluğa bağlı."
+    },
+    {
+      "soru": "Bulgaristan vize ücreti ne kadar?",
+      "cevap": "12 yaş ve üstü için harç 90 €; 6 yaş altı ücretsiz. Üstüne VFS hizmet bedeli (yaklaşık 30 €) eklenir."
+    },
+    {
+      "soru": "Bulgaristan vizesiyle diğer Schengen ülkelerine gidebilir miyim?",
+      "cevap": "Evet. Bulgaristan için verilen Schengen vizesiyle geçerlilik süresi içinde tüm Schengen ülkelerine gidebilirsin; ancak ana varış noktan Bulgaristan olmalı."
+    },
+    {
+      "soru": "Bulgaristan vizesi randevusu neden zor bulunuyor?",
+      "cevap": "Türkiye'den gelen başvuru sayısı her yıl artarken konsolosluk personeli uzun süre aynı kaldı. Kasım 2026'da ek personel ve 2027 ortasında devreye girecek merkezi bir dijital randevu sistemi açıklandı."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Bulgaristan Ankara Büyükelçiliği: konsolosluk hizmetleri",
+      "url": "https://mfa.bg/en/embassies/turkey/messages/39674"
+    },
+    {
+      "ad": "VFS Global Bulgaristan Türkiye",
+      "url": "https://www.vfsglobal.com/one-pager/bulgaria/turkey/english/index.html"
+    },
+    {
+      "ad": "Hürriyet Daily News: Bulgaristan Türk başvurularındaki gecikmeleri azaltıyor (Kasım 2026)",
+      "url": "https://www.hurriyetdailynews.com/bulgaria-moves-to-ease-schengen-visa-delays-for-turks-229418"
+    },
+    {
+      "ad": "AB Türkiye Delegasyonu: Türk vatandaşları için daha elverişli Schengen vize kuralları",
+      "url": "https://www.eeas.europa.eu/delegations/t%C3%BCrkiye/schengen-vizesine-ba%C5%9Fvuran-t%C3%BCrk-vatanda%C5%9Flar%C4%B1-i%C3%A7in-daha-elveri%C5%9Fli-vize-kurallar%C4%B1_tr"
+    },
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

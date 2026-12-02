@@ -1,0 +1,163 @@
+{
+  "slug": "monako-vizesi",
+  "ulke": "Monako",
+  "ulke_en": "Monaco",
+  "iso": "MC",
+  "bolge": "Avrupa",
+  "grup": "Schengen",
+  "populer": false,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Monako Vizesi 2026: Fransa Üzerinden Schengen Başvurusu",
+  "seo_aciklama": "Monako Schengen üyesi değil ama Schengen vizesiyle girilir; başvuru Türkiye'deki Fransa temsilciliklerine VFS Global aracılığıyla yapılır. Evrak, ücret, süre.",
+  "ozet": "Monako resmi olarak Schengen üyesi değil ama Fransa ile açık sınırı olduğu için Schengen vizesiyle giriliyor ve ek bir işlem gerekmiyor. Dışişleri'ne göre Monako için vize başvuruları Türkiye'deki Fransa Büyükelçiliği ve başkonsolosluklarına yapılıyor; pratikte süreç France-Visas formu ve VFS Global randevusuyla yürüyor.",
+  "hizli": {
+    "vize_tipi": "Schengen C tipi (Fransa'dan)",
+    "kalis": "180 günde en fazla 90 gün",
+    "islem_suresi": "Genellikle 15 gün, gerekirse 45 güne kadar",
+    "ucret": "90 € harç + VFS hizmet bedeli",
+    "basvuru": "Fransa adına VFS Global (İstanbul, Ankara, İzmir, Gaziantep)",
+    "en_erken_basvuru": "Seyahatten 6 ay önce, en geç 15 gün önce"
+  },
+  "surec": [
+    {
+      "baslik": "Fransa'ya başvuracağını kontrol et",
+      "metin": "Monako'ya Nice üzerinden Fransa'dan girilir. Seyahatin Monako ve Fransa'dan oluşuyorsa başvuru Fransa'ya yapılır. Schengen'de en uzun başka bir ülkede kalacaksan o ülkeye başvurursun; Schengen vizesiyle Monako'ya yine girebilirsin."
+    },
+    {
+      "baslik": "France-Visas formunu doldur",
+      "metin": "france-visas.gouv.fr üzerinden formu doldur, konaklama adresine Monako'daki otelini yaz."
+    },
+    {
+      "baslik": "VFS bekleme listesine kaydol",
+      "metin": "Fransa'da turistik başvurular için randevu VFS Global'de bekleme listesiyle dağıtılıyor; tarih tahsis edilince 3 gün içinde ödeme yapıp onaylaman gerekiyor."
+    },
+    {
+      "baslik": "Başvurunu teslim et ve kararı bekle",
+      "metin": "Randevu günü evrakını ver, parmak izi ve fotoğrafın alınsın. Kararı Fransa'nın Ankara Büyükelçiliği ya da İstanbul Başkonsolosluğu verir."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "Herkes için",
+      "liste": [
+        "Pasaport: son 10 yıl içinde verilmiş, dönüşten sonra en az 3 ay geçerli, en az 2 boş sayfa",
+        "Eski pasaportlar ve önceki vizelerin fotokopileri",
+        "France-Visas formunun imzalı çıktısı",
+        "1 adet biyometrik fotoğraf (35x45 mm, beyaz fon, son 6 ay)",
+        "En az 30.000 € teminatlı, tüm Schengen'i ve seyahat süresini kapsayan seyahat sağlık sigortası",
+        "Gidiş-dönüş uçak rezervasyonu ve otel rezervasyonu (ya da davet mektubu)",
+        "Son 3 aya ait kaşeli/onaylı banka hesap dökümü",
+        "Tam vukuatlı nüfus kayıt örneği (e-Devlet'ten)",
+        "Monako'daki otel rezervasyonu ve Fransa-Monako seyahat planı"
+      ]
+    },
+    {
+      "grup": "Çalışan, işveren ve emekliler",
+      "liste": [
+        "Çalışanlar: işveren yazısı (görev, maaş, izin tarihleri), SGK hizmet dökümü, son 3 aylık maaş bordrosu",
+        "İşverenler: vergi levhası, faaliyet belgesi, ticaret sicil gazetesi, imza sirküleri",
+        "Emekliler: emekli maaş dökümü (son 3 ay)"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "VFS Global (Fransa adına)",
+    "url": "https://visa.vfsglobal.com/tur/tr/fra/",
+    "merkezler": [
+      "İstanbul",
+      "Ankara",
+      "İzmir",
+      "Gaziantep"
+    ],
+    "not": "Monako'nun Türkiye'de vize başvuru merkezi yok. 15 Ekim 2026'dan beri Fransa'nın turistik başvurularında randevu bekleme listesiyle veriliyor."
+  },
+  "ucretler": [
+    {
+      "kalem": "Vize harcı (12 yaş ve üstü)",
+      "tutar": "90 €",
+      "not": "Ret durumunda iade edilmez"
+    },
+    {
+      "kalem": "Vize harcı (6-11 yaş)",
+      "tutar": "45 €",
+      "not": ""
+    },
+    {
+      "kalem": "Vize harcı (0-5 yaş)",
+      "tutar": "Ücretsiz",
+      "not": ""
+    },
+    {
+      "kalem": "VFS hizmet bedeli (Fransa)",
+      "tutar": "Yaklaşık 35-40 €",
+      "not": "Güncel tutar VFS sitesinde"
+    },
+    {
+      "kalem": "Monako vizesi",
+      "tutar": "Yok",
+      "not": "Schengen vizesi yeterli, ek işlem yok"
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "Turistik",
+      "aciklama": "Monako ve Fransa'yı kapsayan gezi için Fransa'dan alınan kısa süreli Schengen vizesi."
+    },
+    {
+      "ad": "Ticari",
+      "aciklama": "Monako'daki bir şirketin daveti, fuar ya da toplantı; davet yazısı ve şirket evrakı gerekir."
+    },
+    {
+      "ad": "Uzun süreli kalış",
+      "aciklama": "Monako'da 90 günü aşan kalış için Monako'nun ikamet işlemleri ve Fransa'nın uzun süreli vizesi ayrı süreçlerdir."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Evet",
+    "metin": "Evet. AB'nin Temmuz 2025'te Türk vatandaşları için kabul ettiği kaskad kuralı Fransa başvurularında da geçerli: son 3 yıl içinde iki Schengen vizesi alıp kurallara uygun kullandıysan 1 yıl geçerli çok girişli vize verilebiliyor; bunu da düzgün kullanırsan sırasıyla 3 ve 5 yıllık çok girişli vizeye geçilebiliyor (pasaportunun süresi yetiyorsa). Her durumda 180 günde 90 gün kuralı geçerli ve son karar temsilciliğindir."
+  },
+  "ipuclari": [
+    "Monako'ya giriş için ayrı bir vize ya da sınır işlemi yok; Schengen vizesi yeterli.",
+    "Fransa bekleme listesi nedeniyle Formula 1 Grand Prix (Mayıs) gibi yoğun dönemler için başvuruya aylar önce başla.",
+    "Formdaki tarihlerle uçak ve otel rezervasyonları birebir aynı olsun; tutarsızlık en sık ret sebeplerinden.",
+    "Schengen'e girişte artık Giriş/Çıkış Sistemi (EES) ile parmak izi ve yüz fotoğrafın alınıyor; ilk girişte sırada biraz daha uzun bekleyebilirsin."
+  ],
+  "sss": [
+    {
+      "soru": "Monako vizesi nereden alınır?",
+      "cevap": "Dışişleri'ne göre Monako için vize başvuruları Türkiye'deki Fransa Büyükelçiliği ve başkonsolosluklarına yapılır. Süreç France-Visas formu ve VFS Global randevusuyla yürür."
+    },
+    {
+      "soru": "Monako Schengen'de mi?",
+      "cevap": "Resmi olarak Schengen üyesi değil ama Fransa ile açık sınırı var. Monako hükümetine göre Schengen vizesi olan biri Monako'yu ek işlem olmadan ziyaret edebilir."
+    },
+    {
+      "soru": "İtalya vizesiyle Monako'ya gidebilir miyim?",
+      "cevap": "Evet, geçerli bir Schengen vizesiyle Monako'ya girebilirsin. Ama başvuruyu ana varış noktana yapmalısın; seyahatin ağırlıklı olarak İtalya'daysa İtalya'ya başvurman doğru olur."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Monako Kamu Hizmetleri: Monako'da kalmak",
+      "url": "https://monservicepublic.gouv.mc/en/thematiques/transports-et-mobilite/voyages/visiter-monaco/sejourner-a-monaco"
+    },
+    {
+      "ad": "France-Visas: Türkiye",
+      "url": "https://france-visas.gouv.fr/turquie"
+    },
+    {
+      "ad": "VFS Global Fransa Türkiye",
+      "url": "https://visa.vfsglobal.com/tur/tr/fra/"
+    },
+    {
+      "ad": "AB Türkiye Delegasyonu: Türk vatandaşları için daha elverişli Schengen vize kuralları",
+      "url": "https://www.eeas.europa.eu/delegations/t%C3%BCrkiye/schengen-vizesine-ba%C5%9Fvuran-t%C3%BCrk-vatanda%C5%9Flar%C4%B1-i%C3%A7in-daha-elveri%C5%9Fli-vize-kurallar%C4%B1_tr"
+    },
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

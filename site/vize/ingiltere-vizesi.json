@@ -1,0 +1,254 @@
+{
+  "slug": "ingiltere-vizesi",
+  "ulke": "İngiltere",
+  "ulke_en": "United Kingdom",
+  "iso": "GB",
+  "bolge": "Avrupa",
+  "grup": "yok",
+  "populer": true,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "İngiltere Vizesi 2026: Evraklar, Ücret, VFS, 10 Yıllık Vize",
+  "seo_aciklama": "İngiltere Standard Visitor vizesi nasıl alınır? GOV.UK başvurusu, VFS randevusu, £135 harç, 2, 5 ve 10 yıllık uzun vize ücretleri, evraklar ve eVisa süreci.",
+  "ozet": "İngiltere'ye turistik, aile ziyareti ya da kısa iş seyahati için Standard Visitor vizesi gerekiyor. Başvuruyu GOV.UK üzerinden çevrim içi yapıp ödersin, ardından VFS Global merkezinde parmak izi ve fotoğraf verirsin. Karar genellikle 3 hafta içinde çıkar; 25 Şubat 2026'dan beri vize pasaporta yapıştırılmıyor, dijital eVisa olarak veriliyor.",
+  "hizli": {
+    "vize_tipi": "Standard Visitor (ziyaretçi vizesi)",
+    "kalis": "Her girişte en fazla 6 ay",
+    "islem_suresi": "Genellikle 3 hafta (biyometriden sonra)",
+    "ucret": "£135 (6 ay); 2, 5 ve 10 yıllık seçenekler daha pahalı",
+    "basvuru": "GOV.UK + VFS Global (İstanbul, Ankara, İzmir, Antalya, Bursa, Gaziantep ve diğerleri)",
+    "en_erken_basvuru": "Seyahatten en erken 3 ay önce"
+  },
+  "surec": [
+    {
+      "baslik": "Vize türünü ve süresini seç",
+      "metin": "Turistik gezi, aile ziyareti, toplantı ya da fuar için Standard Visitor vizesi yeterli. Sık gidiyorsan 6 aylık yerine 2, 5 ya da 10 yıllık uzun süreli ziyaretçi vizesi isteyebilirsin; her girişte yine en fazla 6 ay kalırsın."
+    },
+    {
+      "baslik": "GOV.UK'te formu doldur",
+      "metin": "Başvuru formu yalnızca GOV.UK üzerinden ve İngilizce doldurulur. Seyahat tarihlerin, konaklaman, tahmini harcaman, gelir bilgilerin ve son 10 yıllık seyahat geçmişin sorulur. Bilgileri evraklarınla birebir tutarlı gir."
+    },
+    {
+      "baslik": "Harcı çevrim içi öde",
+      "metin": "Vize harcı form sonunda kartla ödenir. Uzun süreli vize isteyip daha kısa süreli vize alırsan ya da reddedilirsen harç iade edilmez."
+    },
+    {
+      "baslik": "VFS Global'den randevu al",
+      "metin": "Ödemeden sonra VFS Global sitesine yönlendirilirsin. Buradan şehir ve tarih seçip randevu alırsın; belgelerini sisteme yükleyebilir ya da randevuda tarattırabilirsin."
+    },
+    {
+      "baslik": "Evraklarını hazırla",
+      "metin": "Aşağıdaki listeye göre dosyanı hazırla. İngilizce olmayan belgelerin yeminli tercümesini ekle. Banka dökümü ve SGK dökümü gibi belgeler güncel olsun."
+    },
+    {
+      "baslik": "Biyometri randevusuna git",
+      "metin": "Randevu günü pasaportun ve randevu onayınla merkeze git; parmak izi ve fotoğrafın alınır, pasaportun taranır. eVisa sisteminde pasaport genellikle aynı gün geri verilir."
+    },
+    {
+      "baslik": "Kararı e-postayla al, eVisa'nı bağla",
+      "metin": "Karar başvuruda yazdığın e-posta adresine gelir (spam klasörünü de kontrol et). Onaylanırsan UKVI hesabı açıp eVisa'nı pasaportuna bağlarsın; havalimanında pasaportun üzerinden kontrol edilir."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "Herkes için",
+      "liste": [
+        "Pasaport: kalacağın süre boyunca geçerli ve en az 1 boş sayfa",
+        "Eski pasaportlar ve önceki İngiltere, ABD, Schengen vizelerinin fotokopileri",
+        "GOV.UK başvuru özeti ve VFS randevu onayı",
+        "Son 3-6 aya ait banka hesap dökümü (İngilizce ya da tercümeli)",
+        "Konaklama bilgisi: otel rezervasyonu ya da davet edenin mektubu ve adresi",
+        "Gidiş-dönüş uçuş planı (bilet almadan rezervasyon yeterli)",
+        "Tam vukuatlı nüfus kayıt örneği (e-Devlet'ten, tercümeli)",
+        "Masrafları başkası karşılıyorsa sponsor yazısı ve sponsorun gelir belgeleri"
+      ]
+    },
+    {
+      "grup": "Çalışanlar",
+      "liste": [
+        "İşveren yazısı: görevin, maaşın, işe giriş tarihin ve izin tarihlerin",
+        "SGK hizmet dökümü (e-Devlet barkodlu)",
+        "Son 3 aylık maaş bordrosu"
+      ]
+    },
+    {
+      "grup": "İşverenler ve serbest meslek",
+      "liste": [
+        "Vergi levhası, faaliyet belgesi, ticaret sicil gazetesi, imza sirküleri",
+        "Şirket hesabı ve kişisel hesap dökümleri"
+      ]
+    },
+    {
+      "grup": "Öğrenciler ve 18 yaş altı",
+      "liste": [
+        "Öğrenci belgesi (e-Devlet barkodlu)",
+        "18 yaş altı: anne-babadan noter onaylı muvafakatname, ebeveyn kimlik ve pasaport fotokopileri",
+        "Ebeveynlerin gelir belgeleri"
+      ]
+    },
+    {
+      "grup": "Emekliler",
+      "liste": [
+        "Emekli maaş dökümü (son 3 ay)",
+        "Varsa tapu, kira geliri gibi diğer gelir belgeleri"
+      ]
+    },
+    {
+      "grup": "Ticari ziyaret",
+      "liste": [
+        "İngiltere'deki şirketin davet mektubu (ziyaretin amacı, tarihler, masrafları kimin karşılayacağı)",
+        "Türkiye'deki işvereninin görevlendirme yazısı"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "VFS Global",
+    "url": "https://visa.vfsglobal.com/tur/tr/gbr/",
+    "merkezler": [
+      "İstanbul",
+      "Ankara",
+      "İzmir",
+      "Antalya",
+      "Bursa",
+      "Gaziantep"
+    ],
+    "not": "Başvuru ve ödeme GOV.UK'te yapılır, randevu VFS Global'den alınır. Adana, Trabzon ve Edirne gibi bazı şehirlerde merkezler dönemsel ya da ek ücretli çalışabiliyor; güncel liste VFS sitesinde. İstanbul dışındaki bazı merkezlerde yaklaşık £77 ek hizmet bedeli olduğu bildiriliyor."
+  },
+  "ucretler": [
+    {
+      "kalem": "Standard Visitor vizesi (6 aya kadar)",
+      "tutar": "£135",
+      "not": "Ret durumunda iade edilmez"
+    },
+    {
+      "kalem": "Uzun süreli ziyaretçi vizesi, 2 yıl",
+      "tutar": "£506",
+      "not": "Her girişte en fazla 6 ay"
+    },
+    {
+      "kalem": "Uzun süreli ziyaretçi vizesi, 5 yıl",
+      "tutar": "£903",
+      "not": ""
+    },
+    {
+      "kalem": "Uzun süreli ziyaretçi vizesi, 10 yıl",
+      "tutar": "£1.128",
+      "not": ""
+    },
+    {
+      "kalem": "Tedavi ya da akademik ziyaret (6 aydan uzun)",
+      "tutar": "£234",
+      "not": ""
+    },
+    {
+      "kalem": "Havalimanı transit vizesi (DATV)",
+      "tutar": "£41,50",
+      "not": "Belirli vizelere sahip olanlar muaf"
+    },
+    {
+      "kalem": "Kara tarafı transit vizesi",
+      "tutar": "£74,50",
+      "not": ""
+    },
+    {
+      "kalem": "İsteğe bağlı: Priority / Super Priority",
+      "tutar": "£500 / £1.000",
+      "not": "Harca ek; Türkiye'de hangi merkezde sunulduğunu VFS'den kontrol et"
+    },
+    {
+      "kalem": "VFS ek hizmetleri (kurye, Premium Lounge vb.)",
+      "tutar": "Ayrıca ücretli",
+      "not": "Zorunlu değil"
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "Standard Visitor (turistik ve aile ziyareti)",
+      "aciklama": "Gezi, aile ya da arkadaş ziyareti için. Her girişte 6 aya kadar kalış."
+    },
+    {
+      "ad": "Standard Visitor (ticari)",
+      "aciklama": "Toplantı, fuar, konferans, eğitim gibi işler. İngiltere'de ücretli çalışmaya izin vermez."
+    },
+    {
+      "ad": "Uzun süreli ziyaretçi vizesi",
+      "aciklama": "2, 5 ya da 10 yıl geçerli, çok girişli Standard Visitor vizesi. Sık seyahat edenler için."
+    },
+    {
+      "ad": "Transit vizesi",
+      "aciklama": "İngiltere'de aktarma yapacaksan gerekebilir. Geçerli ABD, Kanada, Avustralya ya da Yeni Zelanda vizen ve bu ülkelere giden ya da dönen bağlantılı biletin varsa genellikle muafsın."
+    },
+    {
+      "ad": "Öğrenci, çalışma, aile vizeleri",
+      "aciklama": "6 aydan uzun kalışlar için ayrı vize kategorileri ve evrak listeleri var."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Evet",
+    "metin": "İngiltere başvuru sırasında 2, 5 ya da 10 yıllık uzun süreli ziyaretçi vizesini doğrudan seçmene izin veriyor; ek ücret ödersin. Bu vizeler çok girişlidir ama her ziyarette en fazla 6 ay kalabilirsin. Memur uzun süre için uygun görmezse daha kısa süreli vize verebilir ve aradaki fark iade edilmez. Önceden İngiltere ya da başka büyük ülke vizelerini sorunsuz kullanmış olmak şansını artırır. 18 yaşından önce başvurduysan vize 18 yaşını doldurduktan 6 ay sonrasına kadar geçerli olur."
+  },
+  "ipuclari": [
+    "İlk başvurunda 10 yıllık vize istemek yerine 6 aylık ya da 2 yıllık vizeyle başlamak daha güvenli; uzun vize reddedilmez ama kısa verilirse fark iade edilmez.",
+    "Formdaki gelir, harcama ve tarih bilgileri evraklarınla birebir uyuşsun; tutarsızlık en sık ret sebeplerinden.",
+    "Başvuru en erken seyahatten 3 ay önce yapılabiliyor; yaz dönemi için Mart-Nisan'da başla.",
+    "Kararın e-postayla geldiğini unutma; spam klasörünü kontrol et ve eVisa'nı UKVI hesabına bağlamadan yola çıkma.",
+    "Geçerli bir İngiltere vizen varsa Karadağ'a 30 güne kadar vizesiz girebilirsin; İrlanda'ya da (kısa süreli vize muafiyet programı devam ettiği sürece) önce İngiltere'ye girmen şartıyla gidebilirsin."
+  ],
+  "sss": [
+    {
+      "soru": "İngiltere vizesi kaç günde çıkar?",
+      "cevap": "GOV.UK'e göre biyometri ve evrak tesliminden sonra genellikle 3 hafta içinde karar verilir. Yaz ve bayram dönemlerinde uzayabilir; Priority hizmetiyle hızlandırmak mümkün."
+    },
+    {
+      "soru": "İngiltere vize ücreti ne kadar?",
+      "cevap": "6 aya kadar Standard Visitor vizesi £135. 2 yıllık £506, 5 yıllık £903, 10 yıllık £1.128. Buna VFS'nin isteğe bağlı hizmetleri ve bazı merkezlerdeki ek hizmet bedeli eklenebilir."
+    },
+    {
+      "soru": "İngiltere 10 yıllık vize veriyor mu?",
+      "cevap": "Evet. Başvuruda 10 yıllık uzun süreli ziyaretçi vizesini seçebilirsin. Ancak karar memurundur; uygun görülmezse daha kısa süreli vize verilir ve ücret farkı iade edilmez."
+    },
+    {
+      "soru": "İngiltere vizesi başvurusu nereye yapılır?",
+      "cevap": "Form ve ödeme GOV.UK'te, biyometri randevusu VFS Global'de. Türkiye'de İstanbul, Ankara, İzmir, Antalya, Bursa ve Gaziantep başta olmak üzere birçok şehirde merkez var."
+    },
+    {
+      "soru": "eVisa nedir, pasaportuma vize yapıştırılacak mı?",
+      "cevap": "25 Şubat 2026'dan beri Türkiye'deki başvurularda vize pasaporta etiket olarak yapıştırılmıyor; dijital eVisa veriliyor. UKVI hesabı açıp eVisa'yı pasaportuna bağlaman gerekiyor."
+    },
+    {
+      "soru": "İngiltere'de aktarma yapacağım, transit vizesi gerekir mi?",
+      "cevap": "Türk vatandaşları kural olarak transit vizesine tabi. Geçerli ABD, Kanada, Avustralya ya da Yeni Zelanda vizen ve o ülkeye giden ya da dönen bağlantılı biletin varsa genellikle havalimanı transitinden muaf olursun."
+    },
+    {
+      "soru": "İngiltere vizesiyle İrlanda'ya gidebilir miyim?",
+      "cevap": "İrlanda'nın kısa süreli vize muafiyet programı 31 Aralık 2026'ya kadar yürürlükte. Önce İngiltere'ye girip giriş izni aldıysan, bu izin bitmeden İrlanda'ya vizesiz gidebilirsin. Ortak İngiltere-İrlanda vizesi (BIVS) ise Türk vatandaşlarına açık değil."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "GOV.UK: Standard Visitor vizesi başvurusu",
+      "url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa"
+    },
+    {
+      "ad": "GOV.UK: Home Office ücret tablosu (8 Ekim 2026)",
+      "url": "https://www.gov.uk/government/publications/visa-regulations-revised-table/home-office-immigration-and-nationality-fees-8-october-2026"
+    },
+    {
+      "ad": "GOV.UK: Vize işlem süreleri (yurt dışı başvurular)",
+      "url": "https://www.gov.uk/visa-processing-times"
+    },
+    {
+      "ad": "VFS Global İngiltere Türkiye",
+      "url": "https://visa.vfsglobal.com/tur/tr/gbr/"
+    },
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"
+    },
+    {
+      "ad": "Pegasus vize rehberi: İngiltere (destek kaynağı)",
+      "url": "https://www.flypgs.com/vize-rehberi/ingiltere"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

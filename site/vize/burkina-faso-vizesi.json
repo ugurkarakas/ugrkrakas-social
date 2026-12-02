@@ -1,0 +1,71 @@
+{
+  "slug": "burkina-faso-vizesi",
+  "ulke": "Burkina Faso",
+  "ulke_en": "Burkina Faso",
+  "iso": "BF",
+  "bolge": "Afrika",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "e-vize",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Burkina Faso Vizesi 2026: E-Vize, Evraklar ve Süreç",
+  "seo_aciklama": "Burkina Faso vizesi nasıl alınır? Resmi eVisaburkina portalı, başvuru adımları, gerekli belgeler, kalış süresi ve Sahel bölgesine gitmeden önce bilmen gerekenler.",
+  "ozet": "Burkina Faso'ya gitmek için vize gerekiyor. Başvuru, Güvenlik Bakanlığı'na bağlı resmi eVisaburkina portalından çevrim içi yapılıyor; onaylanan e-vize e-postana geliyor ve en fazla 90 günlük kalışa izin veriyor.",
+  "hizli": {
+    "vize_tipi": "E-vize (turistik, ticari, transit)",
+    "kalis": "En fazla 90 gün",
+    "islem_suresi": "Resmi portalda belirtilir",
+    "ucret": "Resmi portalda ödeme sırasında gösterilir",
+    "basvuru": "Çevrim içi, visaburkina.bf",
+    "en_erken_basvuru": ""
+  },
+  "surec": [
+    { "baslik": "Hesap aç ve formu doldur", "metin": "applicant.visaburkina.bf adresinden başvuru formunu doldur; turistik, ticari ya da transit vize türünü seç." },
+    { "baslik": "Belgeleri yükle", "metin": "Pasaport bilgi sayfası, fotoğraf, dönüş bileti ve konaklama ya da davet belgesini yükle." },
+    { "baslik": "Ücreti çevrim içi öde", "metin": "Ücret, seçtiğin vize türüne göre ödeme adımında gösterilir ve kartla çevrim içi ödenir." },
+    { "baslik": "E-vizeyi yazdır", "metin": "Bakanlık onayından sonra e-vize e-postana gelir. Çıktısını uçağa binerken ve inişte göstermen gerekiyor." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "Geçerli pasaport (girişten sonra en az 6 ay geçerli olması önerilir)",
+      "Uluslararası sağlık kuralına uygun aşı kartı (sarı humma)",
+      "Dönüş bileti ya da geri dönüş teminatı",
+      "Konaklama rezervasyonu ya da davet mektubu",
+      "E-vize çıktısı"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "eVisaburkina (Burkina Faso Güvenlik Bakanlığı, resmi)",
+    "url": "https://applicant.visaburkina.bf",
+    "merkezler": ["Çevrim içi"],
+    "not": "Randevu gerekmez. Sorular için portalın kendi iletişim adresi: contact@visaburkina.bf."
+  },
+  "ucretler": [
+    { "kalem": "E-vize harcı", "tutar": "Resmi portalda", "not": "Vize türüne göre değişir; ödeme adımında gösterilir" }
+  ],
+  "vize_turleri": [
+    { "ad": "Turistik / özel ziyaret", "aciklama": "Gezi ya da aile, arkadaş ziyareti için kısa süreli e-vize." },
+    { "ad": "Ticari / resmi ziyaret", "aciklama": "Toplantı ve iş görüşmeleri için; davet eden kurumun yazısı istenir." },
+    { "ad": "Transit", "aciklama": "Burkina Faso üzerinden başka ülkeye geçiş için." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Nadiren",
+    "metin": "E-vize en fazla 90 günlük kalış sağlıyor. Daha uzun kalış, çalışma ya da oturum için Burkina Faso makamlarından ayrı izin alınması gerekiyor."
+  },
+  "ipuclari": [
+    "Burkina Faso'da güvenlik durumu hassas; yola çıkmadan önce Dışişleri Bakanlığı'nın ve Vagadugu Büyükelçiliği'nin güncel duyurularını kontrol et.",
+    "Sarı humma aşı kartını unutma; girişte kontrol ediliyor.",
+    "E-vize çıktısını yanında taşı; havayolu biniş sırasında isteyebiliyor."
+  ],
+  "sss": [
+    { "soru": "Burkina Faso vizesi nasıl alınır?", "cevap": "Resmi eVisaburkina portalında formu doldurup belgeleri yükler, ücreti çevrim içi ödersin. Onaylanan e-vize e-postana gelir." },
+    { "soru": "Burkina Faso vizesi ile kaç gün kalabilirim?", "cevap": "E-vize en fazla 90 günlük kalışa izin veriyor." },
+    { "soru": "Burkina Faso'ya gitmek güvenli mi?", "cevap": "Ülke Sahel bölgesinde ve güvenlik durumu hassas. Seyahat planlamadan önce Dışişleri Bakanlığı'nın güncel duyurularına bak, zorunlu değilse kırsal ve sınır bölgelerinden uzak dur." }
+  ],
+  "kaynaklar": [
+    { "ad": "Visa Burkina (resmi e-vize bilgi sitesi)", "url": "https://www.visaburkina.bf/en/" },
+    { "ad": "eVisaburkina başvuru portalı (resmi)", "url": "https://applicant.visaburkina.bf" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

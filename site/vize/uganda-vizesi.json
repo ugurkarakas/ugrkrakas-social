@@ -1,0 +1,80 @@
+{
+  "slug": "uganda-vizesi",
+  "ulke": "Uganda",
+  "ulke_en": "Uganda",
+  "iso": "UG",
+  "bolge": "Afrika",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "e-vize",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Uganda Vizesi 2026: E-vize Başvurusu, Ücret ve Belgeler",
+  "seo_aciklama": "Uganda e-vizesi nasıl alınır? Tek giriş 50 USD, 2-3 günde onay, kapıda vize yok. Doğu Afrika Turist Vizesi ve çok girişli vize seçenekleri burada.",
+  "ozet": "Uganda kapıda vize vermiyor; Türk vatandaşlarının yola çıkmadan resmi göç portalından e-vize onayı alması gerekiyor. Tek girişli turistik vize 50 USD, onay genellikle 2-3 günde geliyor. Girişte biyometri alınıp vize pasaportuna işleniyor.",
+  "hizli": {
+    "vize_tipi": "E-vize (onay mektubu, vize girişte işlenir)",
+    "kalis": "3 aya kadar",
+    "islem_suresi": "Genellikle 2-3 gün",
+    "ucret": "Tek giriş 50 USD",
+    "basvuru": "Çevrim içi, Uganda göç idaresi portalı",
+    "en_erken_basvuru": "Seyahatten en az 10 gün önce; onay mektubu 90 gün geçerli"
+  },
+  "surec": [
+    { "baslik": "Portalda başvuru aç", "metin": "Uganda göç idaresinin çevrim içi portalında yeni başvuru başlat, vize türünü (turistik tek giriş, çok giriş ya da Doğu Afrika Turist Vizesi) seç." },
+    { "baslik": "Belgeleri yükle", "metin": "Pasaport bilgi sayfası, vesikalık fotoğraf, tur programı ve otel rezervasyonunu yükle. Belgeler İngilizce olmalı. Sistem sana 6 haneli başvuru numarası verir." },
+    { "baslik": "Ücreti kartla öde", "metin": "Visa ya da MasterCard ile öde; ücretler iade edilmez, banka masrafı ayrıca yansıyabilir." },
+    { "baslik": "Onay mektubunu yazdır", "metin": "Onay e-postayla gelir; mektubu yazdır. Onay tarihinden itibaren 90 gün içinde seyahat etmezsen yeniden başvurman gerekir." },
+    { "baslik": "Girişte biyometri ver", "metin": "Entebbe ya da kara sınırında pasaport, onay mektubu ve ödeme makbuzuyla görevliye git; parmak izin ve fotoğrafın alınıp vize pasaportuna işlenir." }
+  ],
+  "evraklar": [
+    { "grup": "Turistik başvuru", "liste": [
+      "En az 6 ay geçerli pasaportun bilgi sayfası",
+      "Yakın tarihli vesikalık fotoğraf",
+      "Tur ya da gezi programı",
+      "Otel rezervasyonu ya da kalacağın adres",
+      "Dönüş bileti"
+    ] },
+    { "grup": "Sağlık", "liste": [
+      "Uganda göç idaresi Ekim 2026'da sarıhumma aşı sertifikasının girişte artık zorunlu olmadığını duyurdu; yine de komşu ülkelere geçeceksen sertifika istenebileceği için aşı kartını yanında taşı"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Uganda Vatandaşlık ve Göç İdaresi e-vize portalı",
+    "url": "https://www.immigration.go.ug/services/tourist-visa",
+    "merkezler": ["Çevrim içi"],
+    "not": "Kapıda vize verilmiyor; onay mektubu olmadan yola çıkma. Turistik başvurular yalnızca çevrim içi yapılıyor; resmi portal dışındaki 'Uganda e-vize' siteleri aracıdır."
+  },
+  "ucretler": [
+    { "kalem": "Tek girişli turistik vize", "tutar": "50 USD", "not": "3 aya kadar kalış; iade edilmez" },
+    { "kalem": "Doğu Afrika Turist Vizesi (Uganda, Ruanda, Kenya)", "tutar": "100 USD", "not": "90 gün, çok girişli" },
+    { "kalem": "Çok girişli vize (6-12 ay)", "tutar": "100 USD", "not": "" },
+    { "kalem": "Çok girişli vize (24 ay / 36 ay)", "tutar": "150 USD / 200 USD", "not": "" },
+    { "kalem": "Transit", "tutar": "50 USD", "not": "" }
+  ],
+  "vize_turleri": [
+    { "ad": "Turistik (tek giriş)", "aciklama": "3 aya kadar kalış; ülkede iki aşamada toplam 60 güne kadar uzatma alınabiliyor." },
+    { "ad": "Doğu Afrika Turist Vizesi (EATV)", "aciklama": "Uganda, Ruanda ve Kenya'yı kapsayan 100 USD'lik, 90 gün çok girişli vize. İlk gireceğin ülkeden alınır; Uganda'dan aldıysan ilk girişin Uganda olmalı. Kenya'ya geçişte Kenya'nın zorunlu sigortası ayrıca istenir." },
+    { "ad": "Çok girişli", "aciklama": "6 aydan 36 aya kadar; sık giden iş insanları için. Gerekçe belgesi istenebilir." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Mümkün",
+    "metin": "Uganda 6-12 ay (100 USD), 24 ay (150 USD) ve 36 ay (200 USD) geçerli çok girişli vize düzenliyor. Turistik ilk başvurularda genellikle tek girişli vize veriliyor; çok girişli vize için iş ya da sık ziyaret gerekçesi göstermen beklenir."
+  },
+  "ipuclari": [
+    "Goril izni (Bwindi, Mgahinga) sınırlı sayıda; vizeden önce izin tarihini kesinleştir.",
+    "Ruanda'da da goril ya da Kenya'da safari yapacaksan 100 USD'lik EATV, iki ayrı vizeden ucuza gelebilir.",
+    "Onay mektubu 90 gün geçerli; çok erken başvurursan seyahatin geçerliliği aşabilir."
+  ],
+  "sss": [
+    { "soru": "Uganda kapıda vize veriyor mu?", "cevap": "Hayır. Uganda göç idaresi kapıda vize verilmediğini, yola çıkmadan çevrim içi onay alınması gerektiğini açıkça belirtiyor." },
+    { "soru": "Uganda vizesi ne kadar?", "cevap": "Tek girişli turistik vize 50 USD. Uganda, Ruanda ve Kenya'yı kapsayan Doğu Afrika Turist Vizesi 100 USD." },
+    { "soru": "Uganda e-vizesi kaç günde çıkar?", "cevap": "Genellikle 2-3 günde karar veriliyor; ek bilgi istenirse uzayabilir. En az 10 gün önce başvurman öneriliyor." },
+    { "soru": "Uganda'ya sarıhumma aşısı zorunlu mu?", "cevap": "Göç idaresi Ekim 2026'da sarıhumma sertifikasının girişte artık zorunlu olmadığını duyurdu. Uganda'dan Kenya ya da Tanzanya'ya geçeceksen o ülkeler sertifika isteyebilir." }
+  ],
+  "kaynaklar": [
+    { "ad": "Uganda Göç İdaresi: Turistik vize (resmi)", "url": "https://www.immigration.go.ug/services/tourist-visa" },
+    { "ad": "Uganda Göç İdaresi: Tüm başvurular çevrim içi duyurusu", "url": "https://immigration.go.ug/mandatory-online-visa-applications-all-visa-prone-travellers-uganda" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "mali-vizesi",
+  "ulke": "Mali",
+  "ulke_en": "Mali",
+  "iso": "ML",
+  "bolge": "Afrika",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "T.C. Dışişleri Bakanlığı, güvenlik durumu nedeniyle zorunlu olmadıkça Mali'ye seyahat edilmemesini tavsiye ediyor (Ekim 2025).",
+  "seo_baslik": "Mali Vizesi 2026: Başvuru, Evraklar ve Seyahat Uyarısı",
+  "seo_aciklama": "Mali vizesi nasıl alınır? Ankara Büyükelçiliği'ne başvuru, gerekli belgeler, sarı humma şartı ve Dışişleri'nin zorunlu olmadıkça gitmeyin uyarısı.",
+  "ozet": "Mali'ye gitmek için vize gerekiyor; başvuru Mali'nin Ankara Büyükelçiliği üzerinden yapılıyor. T.C. Dışişleri Bakanlığı Ekim 2025'ten beri güvenlik nedeniyle zorunlu olmadıkça Mali'ye gidilmemesini tavsiye ediyor.",
+  "hizli": {
+    "vize_tipi": "Konsolosluk vizesi (turistik, ticari)",
+    "kalis": "Büyükelçilikten öğren",
+    "islem_suresi": "Büyükelçilikten öğren",
+    "ucret": "Büyükelçilikten öğren",
+    "basvuru": "Mali Büyükelçiliği, Ankara",
+    "en_erken_basvuru": ""
+  },
+  "surec": [
+    { "baslik": "Seyahat uyarısını oku", "metin": "Dışişleri, zorunlu olmadıkça Mali'ye gidilmemesini tavsiye ediyor. Gitmek zorundaysan Bamako Büyükelçiliği'nin duyurularını takip et ve Dışişleri'nin konsolosluk sistemine kaydol." },
+    { "baslik": "Büyükelçilikle iletişime geç", "metin": "Mali'nin Ankara Büyükelçiliği'ni arayarak güncel form, ücret ve teslim günlerini öğren. İstanbul'da fahri konsolosluk da bulunuyor." },
+    { "baslik": "Evraklarını hazırla", "metin": "Pasaport, fotoğraf, form, davet mektubu ya da otel rezervasyonu, uçak bileti ve sarı humma aşı kartını hazırla." },
+    { "baslik": "Başvur ve pasaportunu al", "metin": "Evrakları teslim edip harcı öde. Vize pasaportuna işlenir." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "Girişten sonra en az 6 ay geçerli pasaport",
+      "Doldurulmuş başvuru formu ve vesikalık fotoğraf",
+      "Gidiş-dönüş uçak bileti",
+      "Mali'den davet mektubu ya da otel rezervasyonu",
+      "Uluslararası sarı humma aşı kartı"
+    ] },
+    { "grup": "İş seyahati", "liste": [
+      "Davet eden Malili kurumun yazısı",
+      "Türkiye'deki şirketinden görev yazısı"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Mali Büyükelçiliği, Ankara",
+    "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+    "merkezler": ["Ankara", "İstanbul (fahri konsolosluk)"],
+    "not": "Büyükelçiliğin resmi web sitesi bulunamadı; başvuru öncesi telefonla teyit et."
+  },
+  "ucretler": [
+    { "kalem": "Vize harcı", "tutar": "Büyükelçilikten öğren", "not": "Vize türüne göre değişir" }
+  ],
+  "vize_turleri": [
+    { "ad": "Turistik / ziyaret", "aciklama": "Kısa süreli ziyaret vizesi." },
+    { "ad": "Ticari", "aciklama": "İş görüşmesi ve toplantılar için; davet yazısı istenir." },
+    { "ad": "Oturum (visa de séjour, carte de résident)", "aciklama": "Uzun kalış için Mali'de alınan oturum izinleri." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Nadiren",
+    "metin": "Turistik vize kısa kalış içindir. Mali'de uzun kalacaklar için bir yıla kadar yenilenebilen geçici kalış izni ve beş yıllık oturum kartı var; bunlar Mali'deki makamlardan alınıyor."
+  },
+  "ipuclari": [
+    "Dışişleri'nin seyahat uyarısı nedeniyle seyahat sigortan Mali'yi kapsamayabilir; poliçeni kontrol et.",
+    "Ülkedeysen yerel makamların yönlendirmelerine uy, Bamako dışına zorunlu olmadıkça çıkma.",
+    "Sarı humma aşı kartı girişte kontrol ediliyor."
+  ],
+  "sss": [
+    { "soru": "Mali'ye vize gerekiyor mu?", "cevap": "Evet. Umuma mahsus, hususi ve hizmet pasaportu sahibi Türk vatandaşları vizeye tabi." },
+    { "soru": "Mali vizesi nereden alınır?", "cevap": "Mali'nin Ankara Büyükelçiliği'nden. İstanbul'da bir fahri konsolosluk da var; işlemleri önceden telefonla teyit et." },
+    { "soru": "Mali'ye gitmek güvenli mi?", "cevap": "T.C. Dışişleri Bakanlığı Ekim 2025'te güvenlik durumunun hassas olduğunu belirterek zorunlu olmadıkça Mali'ye seyahat edilmemesini tavsiye etti." }
+  ],
+  "kaynaklar": [
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" },
+    { "ad": "Tele1 (DHA): Dışişleri'nden Mali'ye seyahat uyarısı (24 Ekim 2025)", "url": "https://www.tele1.com.tr/disislerinden-maliye-seyahat-uyarisi-zorunlu-olmadikca-gitmeyin" },
+    { "ad": "BirGün: Dışişleri Bakanlığı'ndan Mali için seyahat uyarısı (24 Ekim 2025)", "url": "https://www.birgun.net/haber/disisleri-bakanligi-ndan-mali-icin-seyahat-uyarisi-663517" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

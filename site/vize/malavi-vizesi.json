@@ -1,0 +1,79 @@
+{
+  "slug": "malavi-vizesi",
+  "ulke": "Malavi",
+  "ulke_en": "Malawi",
+  "iso": "MW",
+  "bolge": "Afrika",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "e-vize",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Malavi Vizesi 2026: E-vize Başvurusu, Ücret ve İşlem Süresi",
+  "seo_aciklama": "Malavi e-vizesi nasıl alınır? evisa.gov.mw üzerinden başvuru, tek giriş 50 USD, çok giriş 150-250 USD, 3 iş günü işlem ve 2026 vize rejimi değişiklikleri.",
+  "ozet": "Malavi Türk vatandaşlarından vize istiyor; vizeyi yola çıkmadan resmi e-vize portalı evisa.gov.mw üzerinden alman gerekiyor. Tek girişli turistik vize 50 USD, başvurular 3 iş gününde sonuçlanıyor. Malavi Ocak ve Şubat 2026'da vize rejimini değiştirdi; Türkiye'nin kapıda vize listesinde olmadığı bildiriliyor.",
+  "hizli": {
+    "vize_tipi": "E-vize (tek ya da çok girişli)",
+    "kalis": "Tek girişli vize onaydan itibaren 3 ay geçerli",
+    "islem_suresi": "3 iş günü",
+    "ucret": "Tek giriş 50 USD + kart işlem bedeli",
+    "basvuru": "Çevrim içi, evisa.gov.mw",
+    "en_erken_basvuru": "Seyahatten en az 1-2 hafta önce"
+  },
+  "surec": [
+    { "baslik": "Hesap aç ve formu doldur", "metin": "evisa.gov.mw'de hesap oluştur; pasaport bilgileri, seyahat bilgileri ve fotoğrafını gir." },
+    { "baslik": "Belgeleri tarayarak yükle", "metin": "Belgeleri telefon fotoğrafı yerine tarayıcıyla taranmış olarak yükle. Başvurduğun pasaportla seyahat etmelisin." },
+    { "baslik": "Ücreti kartla öde", "metin": "Vize ücreti ve hizmet bedelini Visa ya da Mastercard ile öde; ücretler iade edilmez." },
+    { "baslik": "Onay mektubunu yazdır", "metin": "Onaylanan e-vizeyi indir ve yazdır; yolculuk öncesi ve pasaport kontrolünde göstermen zorunlu." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "En az 6 ay geçerli pasaportun taranmış bilgi sayfası",
+      "Vesikalık fotoğraf",
+      "Seyahat ve konaklama bilgileri",
+      "Dönüş bileti",
+      "Kart (Visa / Mastercard)"
+    ] },
+    { "grup": "Sağlık", "liste": [
+      "Sarıhumma riski olan bir ülkeden geliyorsan sarıhumma aşı sertifikası"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Malavi Göç ve Vatandaşlık Hizmetleri e-vize portalı",
+    "url": "https://evisa.gov.mw/",
+    "merkezler": ["Çevrim içi"],
+    "not": "Randevu gerekmez. Türkiye'de Malavi temsilciliği yok; başvuru yalnızca çevrim içi."
+  },
+  "ucretler": [
+    { "kalem": "Tek girişli vize", "tutar": "50 USD", "not": "İade edilmez" },
+    { "kalem": "Çok girişli vize (6 ay)", "tutar": "150 USD", "not": "" },
+    { "kalem": "Çok girişli vize (12 ay)", "tutar": "250 USD", "not": "" },
+    { "kalem": "Transit vize", "tutar": "50 USD", "not": "7 güne kadar" },
+    { "kalem": "Portal hizmet bedeli", "tutar": "Ödeme sırasında gösterilir", "not": "" }
+  ],
+  "vize_turleri": [
+    { "ad": "Tek girişli turistik", "aciklama": "Onaydan itibaren 3 ay geçerli." },
+    { "ad": "Çok girişli", "aciklama": "6 ya da 12 ay geçerli; Malavi'ye sık gidip gelenler için." },
+    { "ad": "Transit", "aciklama": "Malavi üzerinden geçişte 7 güne kadar." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Evet",
+    "metin": "Malavi 6 ay (150 USD) ve 12 ay (250 USD) geçerli çok girişli e-vize veriyor. Vize geçerliliği giriş tarihinden değil, veriliş tarihinden başlıyor; buna göre başvur."
+  },
+  "ipuclari": [
+    "Malavi 3 Ocak 2026'da birçok ülkenin vize muafiyetini kaldırdı; portalda eski bilgiler görürsen başvuru öncesi göç idaresinin duyurularını kontrol et.",
+    "Vize geçerliliği veriliş tarihinden başladığı için çok erken başvurma.",
+    "Malavi Gölü bölgesi sıtma riski taşıyor; koruyucu ilaç için doktoruna danış."
+  ],
+  "sss": [
+    { "soru": "Malavi kapıda vize veriyor mu?", "cevap": "Şubat 2026'dan beri yalnızca 'Kategori İki' ülkelerine kapıda vize veriliyor. Yayımlanan listelere göre Türkiye bu listede değil; vizeyi önceden evisa.gov.mw'den al." },
+    { "soru": "Malavi vize ücreti ne kadar?", "cevap": "Tek girişli 50 USD, 6 aylık çok girişli 150 USD, 12 aylık çok girişli 250 USD; buna portal hizmet bedeli ekleniyor." },
+    { "soru": "Malavi e-vizesi kaç günde çıkar?", "cevap": "Resmi portala göre başvurular 3 iş günü içinde işleniyor." }
+  ],
+  "kaynaklar": [
+    { "ad": "Malavi e-vize portalı (resmi)", "url": "https://evisa.gov.mw/" },
+    { "ad": "Malavi e-vize portalı: Sık sorulan sorular", "url": "https://evisa.gov.mw/Faq" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" },
+    { "ad": "VisasNews: Malavi vize muafiyetlerini daralttı (Ocak 2026)", "url": "https://visasnews.com/en/malawi-tightens-its-visa-exemption-policy/" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

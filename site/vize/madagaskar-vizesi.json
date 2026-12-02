@@ -1,0 +1,76 @@
+{
+  "slug": "madagaskar-vizesi",
+  "ulke": "Madagaskar",
+  "ulke_en": "Madagascar",
+  "iso": "MG",
+  "bolge": "Afrika",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "kapida",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Madagaskar Vizesi 2026: Kapıda Vize, E-vize ve Güncel Ücretler",
+  "seo_aciklama": "Madagaskar'a Türk vatandaşları kapıda vize ya da e-vizeyle girebilir. 15 gün 30 €, 30 gün 35 €, 60 gün 40 €, 90 gün 50 €; Şubat 2026 zammı dahil.",
+  "ozet": "Madagaskar Türk vatandaşlarından vize istiyor, ama vizeyi havalimanında kapıda alabiliyorsun. İstersen resmi e-vize portalından önceden başvurup ücreti çevrim içi ödeyebilirsin. Ücret kalış süresine göre 30 € ile 50 € arasında; 15 günlük vize Şubat 2026'da 10 €'dan 30 €'ya çıktı.",
+  "hizli": {
+    "vize_tipi": "Turistik vize (kapıda ya da e-vize)",
+    "kalis": "15, 30, 60 ya da 90 gün",
+    "islem_suresi": "Kapıda varışta; e-vize birkaç gün",
+    "ucret": "30 € (15 gün) ile 50 € (90 gün) arası",
+    "basvuru": "Sınır kapısı ya da çevrim içi (evisamada-mg.com)",
+    "en_erken_basvuru": "E-vize için uçuştan 1-2 hafta önce"
+  },
+  "surec": [
+    { "baslik": "Kalış süreni belirle", "metin": "Ücret kalış süresine göre değişiyor; planladığın gün sayısını aşmayacak en kısa seçeneği seç." },
+    { "baslik": "E-vize ya da kapıda vize", "metin": "Önceden işini bitirmek istersen resmi e-vize portalında formu doldurup öde ve onayı yazdır. Kapıda alacaksan ücreti euro ya da dolar olarak hazırla." },
+    { "baslik": "Belgelerini yanında taşı", "metin": "Pasaport, dönüş bileti ve konaklama bilgisi girişte istenebilir." },
+    { "baslik": "Antananarivo'da vizeni işlet", "metin": "Ivato Havalimanı'nda e-vize onayını ya da ödeme makbuzunu göster; vize pasaportuna işlenir." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "Dönüş tarihinden sonra en az 6 ay geçerli pasaport",
+      "Dönüş ya da devam bileti",
+      "Otel rezervasyonu ya da konaklama adresi",
+      "E-vize onayı ya da kapıda ödeme için nakit euro/dolar"
+    ] },
+    { "grup": "Sağlık", "liste": [
+      "Sarıhumma riski olan bir ülkeden geliyorsan sarıhumma aşı sertifikası"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Madagaskar resmi e-vize portalı",
+    "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+    "merkezler": ["Çevrim içi (evisamada-mg.com)", "Antananarivo Ivato ve Nosy Be havalimanları"],
+    "not": "Randevu gerekmez. Resmi e-vize adresi evisamada-mg.com; benzer adlı aracı sitelerden kaçın."
+  },
+  "ucretler": [
+    { "kalem": "15 güne kadar", "tutar": "30 €", "not": "16 Şubat 2026'dan beri (önce 10 €)" },
+    { "kalem": "16-30 gün", "tutar": "35 €", "not": "" },
+    { "kalem": "31-60 gün", "tutar": "40 €", "not": "" },
+    { "kalem": "61-90 gün", "tutar": "50 €", "not": "" },
+    { "kalem": "Ülkede vize uzatma", "tutar": "Yaklaşık 210.000 ariary", "not": "" }
+  ],
+  "vize_turleri": [
+    { "ad": "Turistik (kapıda ya da e-vize)", "aciklama": "90 güne kadar, tek girişli." },
+    { "ad": "İş ve uzun süreli vizeler", "aciklama": "Büyükelçilik ya da ülkedeki göç idaresi üzerinden ayrı süreç." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Hayır",
+    "metin": "Turistik vize en fazla 90 gün ve tek girişli. Daha uzun kalış ya da çalışma için ayrı vize ve oturum süreci gerekiyor."
+  },
+  "ipuclari": [
+    "Ücret farkı küçük olduğu için tur programın uzayabilecekse bir üst süreyi seçmek, ülkede uzatma uğraşından iyidir.",
+    "Baobab Caddesi, Tsingy ve Nosy Be arasında iç hat uçuşları sık iptal oluyor; dönüş uçağına 1-2 gün pay bırak.",
+    "Kapıda ödeme yapacaksan küçük banknot götür; para üstü sorun olabiliyor."
+  ],
+  "sss": [
+    { "soru": "Madagaskar kapıda vize veriyor mu?", "cevap": "Evet, Türk vatandaşları vizeyi sınır kapılarında alabiliyor. İstersen resmi portaldan önceden e-vize de alabilirsin." },
+    { "soru": "Madagaskar vize ücreti ne kadar?", "cevap": "15 gün 30 €, 30 gün 35 €, 60 gün 40 €, 90 gün 50 €. 15 günlük vizenin ücreti 16 Şubat 2026'da 10 €'dan 30 €'ya çıktı." },
+    { "soru": "Madagaskar için pasaport kaç ay geçerli olmalı?", "cevap": "Dönüş tarihinden sonra en az 6 ay geçerli olması isteniyor." }
+  ],
+  "kaynaklar": [
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" },
+    { "ad": "VisasNews: Madagaskar 15 günlük e-vize ücretini üçe katladı (Şubat 2026)", "url": "https://visasnews.com/en/madagascar-triples-its-15-day-e-visa-fee/" },
+    { "ad": "Legit.ng: Madagaskar resmi vize ücretleri (Temmuz 2026)", "url": "https://www.legit.ng/people/1719691-madagascar-publishes-visa-application-costs-lists-3-benefits-evisa/" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

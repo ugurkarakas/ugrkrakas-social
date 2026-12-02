@@ -1,0 +1,182 @@
+{
+  "slug": "irlanda-vizesi",
+  "ulke": "İrlanda",
+  "ulke_en": "Ireland",
+  "iso": "IE",
+  "bolge": "Avrupa",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "İrlanda Vizesi 2026: Evraklar, Ücret ve İngiltere Vizesiyle",
+  "seo_aciklama": "İrlanda vizesi nasıl alınır? AVATS formu, VFS randevusu, 60 € ve 100 € harç, evraklar ve İngiltere vizesiyle İrlanda'ya vizesiz giriş programının son durumu.",
+  "ozet": "İrlanda Schengen'e dahil değil; Türk vatandaşları ulusal İrlanda vizesi alıyor. Formu AVATS sisteminde doldurup evraklarını VFS Global merkezine teslim ediyorsun, kararı Ankara Büyükelçiliği veriyor. Geçerli bir İngiltere ziyaretçi vizen varsa ve önce İngiltere'ye girdiysen, 31 Aralık 2026'ya kadar İrlanda'ya vizesiz de gidebilirsin.",
+  "hizli": {
+    "vize_tipi": "İrlanda kısa süreli C vizesi (ulusal)",
+    "kalis": "Her girişte en fazla 90 gün",
+    "islem_suresi": "Sabit değil; birkaç hafta sürebiliyor (haftalık karar raporunu takip et)",
+    "ucret": "60 € tek giriş, 100 € çok giriş + yaklaşık 40 € VFS hizmet bedeli",
+    "basvuru": "VFS Global (Ankara, İstanbul, İzmir, Antalya, Gaziantep)",
+    "en_erken_basvuru": "Seyahatten 3 ay önce"
+  },
+  "surec": [
+    {
+      "baslik": "İngiltere vizesi muafiyetini kontrol et",
+      "metin": "Geçerli bir İngiltere kısa süreli (C) vizen varsa ve bu vizeyle İngiltere'ye girip giriş izni aldıysan, bu izin bitmeden İrlanda'ya vizesiz gidebilirsin. Program 31 Aralık 2026'ya kadar geçerli; değilse aşağıdaki adımlarla vize al."
+    },
+    {
+      "baslik": "AVATS formunu doldur",
+      "metin": "İrlanda Göç Servisi'nin çevrim içi AVATS sisteminde başvuru formunu doldur, çıktısını alıp imzala."
+    },
+    {
+      "baslik": "Evrakları hazırla",
+      "metin": "Belgeler İngilizce olmalı ya da noter onaylı tercümesi eklenmeli. Asıllar isteniyor; yalnızca fotokopi yeterli sayılmıyor."
+    },
+    {
+      "baslik": "VFS Global'e teslim et",
+      "metin": "İmzalı form, evraklar, fotoğraf ve harçla VFS merkezine git. Harç ve hizmet bedeli merkezde ödenir."
+    },
+    {
+      "baslik": "Kararı bekle",
+      "metin": "Başvurular geliş sırasına göre Ankara'daki vize ofisinde karara bağlanır. Durumu İrlanda'nın haftalık karar raporundan takip edebilirsin."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "Herkes için",
+      "liste": [
+        "Pasaport: dönüşten sonra en az 6 ay geçerli, eski pasaportlar",
+        "AVATS formunun imzalı çıktısı",
+        "2 adet renkli vesikalık fotoğraf",
+        "Başvuru mektubu: seyahatin amacı, tarihleri, masrafları kimin karşıladığı ve Türkiye'ye döneceğine dair taahhüt",
+        "Son 6 aya ait banka hesap dökümü",
+        "Otel rezervasyonu ya da davet mektubu",
+        "Uçuş rezervasyonu",
+        "Seyahat sağlık sigortası"
+      ]
+    },
+    {
+      "grup": "Çalışanlar ve işverenler",
+      "liste": [
+        "İşveren yazısı ve SGK hizmet dökümü",
+        "Son 3 aylık maaş bordrosu",
+        "İşverensen vergi levhası, faaliyet belgesi, ticaret sicil gazetesi"
+      ]
+    },
+    {
+      "grup": "Öğrenciler ve 18 yaş altı",
+      "liste": [
+        "Öğrenci belgesi",
+        "18 yaş altı: noter onaylı muvafakatname ve ebeveyn kimlik fotokopileri"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "VFS Global",
+    "url": "https://visa.vfsglobal.com/one-pager/Ireland/Turkey/english/",
+    "merkezler": [
+      "Ankara",
+      "İstanbul",
+      "İzmir",
+      "Antalya",
+      "Gaziantep"
+    ],
+    "not": "Formu önce AVATS'ta doldurursun, sonra VFS merkezine teslim edersin. Harç VFS'de nakit euro olarak alınıyor; ödeme şeklini randevudan önce teyit et."
+  },
+  "ucretler": [
+    {
+      "kalem": "Tek girişli vize harcı",
+      "tutar": "60 €",
+      "not": "Ret durumunda iade edilmez"
+    },
+    {
+      "kalem": "Çok girişli vize harcı",
+      "tutar": "100 €",
+      "not": ""
+    },
+    {
+      "kalem": "Transit vize harcı",
+      "tutar": "25 €",
+      "not": ""
+    },
+    {
+      "kalem": "VFS hizmet bedeli",
+      "tutar": "Yaklaşık 40 €",
+      "not": "KDV dahil, başvuru başına"
+    },
+    {
+      "kalem": "İsteğe bağlı: kurye, SMS, fotoğraf",
+      "tutar": "Ayrıca ücretli",
+      "not": ""
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "Turistik / aile ziyareti",
+      "aciklama": "90 güne kadar gezi ya da yakın ziyareti için kısa süreli C vizesi."
+    },
+    {
+      "ad": "Ticari ve konferans",
+      "aciklama": "Toplantı, konferans, eğitim gibi kısa iş seyahatleri için. Davet eden kurumun yazısı gerekir."
+    },
+    {
+      "ad": "İngiltere vizesiyle muafiyet",
+      "aciklama": "Kısa süreli vize muafiyet programı: geçerli İngiltere C vizesiyle önce İngiltere'ye girip giriş izni aldıysan, bu izin süresi içinde İrlanda'ya 90 güne kadar vizesiz gidebilirsin. 31 Aralık 2026'ya kadar geçerli."
+    },
+    {
+      "ad": "Uzun süreli (D) vizeler",
+      "aciklama": "Öğrenim, çalışma, aile birleşimi gibi 90 günü aşan kalışlar için."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Mümkün",
+    "metin": "İrlanda çok girişli vize de veriyor (harcı 100 €). Genellikle daha önce İrlanda, İngiltere ya da Schengen vizelerini sorunsuz kullanmış ya da sık seyahat etmesi gereken başvuru sahiplerine veriliyor; süresini vize memuru belirliyor. İngiltere ile İrlanda'yı birlikte kapsayan ortak vize programı (BIVS) şu anda yalnızca Hindistan ve Çin vatandaşlarına açık, Türk vatandaşlarını kapsamıyor."
+  },
+  "ipuclari": [
+    "Zaten 2, 5 ya da 10 yıllık İngiltere vizen varsa, muafiyet programı sürdüğü sürece İrlanda vizesi almadan önce İngiltere'ye bir giriş yapman yeterli olabilir; programın 2027'de uzatılıp uzatılmadığını kontrol et.",
+    "Muafiyetten yararlanmak için İngiltere'ye fiilen girip giriş damgası ya da izni almış olmalısın; sadece vizeye sahip olmak yetmez.",
+    "1 Haziran 2026'dan beri kısa süreli vize retlerine itiraz edilemiyor; reddedilirsen eksikleri giderip yeniden başvurman gerekiyor. İlk başvuruyu eksiksiz yap.",
+    "Belgelerin asıllarını ver ve İngilizce olmayanların noter onaylı tercümesini ekle."
+  ],
+  "sss": [
+    {
+      "soru": "İngiltere vizesiyle İrlanda'ya gidebilir miyim?",
+      "cevap": "Evet, belirli koşullarla. Kısa süreli vize muafiyet programı 31 Aralık 2026'ya kadar geçerli: İngiltere C vizenle önce İngiltere'ye girip giriş izni almış olmalısın ve İrlanda ziyaretin bu izin bitmeden sona ermeli. İngiltere'ye ilk giriş şart; sonra Türkiye ya da başka bir ülke üzerinden de İrlanda'ya uçabilirsin."
+    },
+    {
+      "soru": "BIVS nedir, Türk vatandaşları kullanabilir mi?",
+      "cevap": "BIVS (British-Irish Visa Scheme), tek vizeyle hem İngiltere'ye hem İrlanda'ya gitmeyi sağlayan ortak program. GOV.UK'e göre şu anda yalnızca Hindistan ve Çin vatandaşlarına uygulanıyor; Türk vatandaşları yararlanamıyor."
+    },
+    {
+      "soru": "İrlanda vize ücreti ne kadar?",
+      "cevap": "Tek girişli vize 60 €, çok girişli 100 €, transit 25 €. Buna yaklaşık 40 € VFS hizmet bedeli eklenir."
+    },
+    {
+      "soru": "İrlanda vizesi kaç günde çıkar?",
+      "cevap": "Büyükelçilik sabit süre vermiyor; başvurular geliş sırasına göre işleniyor. Birkaç hafta sürebildiği için en az 2-3 ay önceden başvurmak mantıklı. Güncel durumu haftalık karar raporundan takip edebilirsin."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "İrlanda Ankara Büyükelçiliği: İrlanda vizeleri",
+      "url": "https://api.ireland.ie/en/turkiye/ankara/services/visas/visas-for-ireland/"
+    },
+    {
+      "ad": "Irish Immigration Service: Kısa süreli vize muafiyet programı (Ekim 2026)",
+      "url": "https://www.irishimmigration.ie/wp-content/uploads/2026/10/Irish-Short-Stay-Visa-Waiver-Programme-October-2026.pdf"
+    },
+    {
+      "ad": "GOV.UK: British-Irish Visa Scheme",
+      "url": "https://www.gov.uk/government/publications/british-irish-visa-scheme/british-irish-visa-scheme"
+    },
+    {
+      "ad": "VFS Global İrlanda Türkiye",
+      "url": "https://visa.vfsglobal.com/one-pager/Ireland/Turkey/english/"
+    },
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

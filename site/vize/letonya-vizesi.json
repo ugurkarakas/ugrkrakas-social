@@ -1,0 +1,184 @@
+{
+  "slug": "letonya-vizesi",
+  "ulke": "Letonya",
+  "ulke_en": "Latvia",
+  "iso": "LV",
+  "bolge": "Avrupa",
+  "grup": "Schengen",
+  "populer": false,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Letonya Vizesi 2026: Evraklar, Randevu, Ücret ve Süreç",
+  "seo_aciklama": "Letonya Schengen vizesi nasıl alınır? VFS Global'in 9 şehirdeki merkezi, 90 € harç, 25,50 € hizmet bedeli, nakit euro kuralı, işlem süresi ve kaskad kuralı.",
+  "ozet": "Letonya'ya gitmek için Schengen vizesi (C tipi) gerekiyor. Başvuru VFS Global'in Türkiye'deki merkezlerinden yapılıyor, kararı Letonya'nın Ankara Büyükelçiliği veriyor. Karar normalde 15 gün içinde çıkıyor.",
+  "hizli": {
+    "vize_tipi": "Schengen C tipi (kısa süreli)",
+    "kalis": "180 günde en fazla 90 gün",
+    "islem_suresi": "Genellikle 15 gün, gerekirse 45 güne kadar",
+    "ucret": "90 € harç + 25,50 € VFS hizmet bedeli",
+    "basvuru": "VFS Global (Ankara, İstanbul, İzmir, Bursa, Gaziantep, Edirne, Antalya, Trabzon)",
+    "en_erken_basvuru": "Seyahatten 6 ay önce, en geç 15 gün önce"
+  },
+  "surec": [
+    {
+      "baslik": "Ana varış noktasını kontrol et",
+      "metin": "Schengen'de en uzun Letonya'da kalacaksan (ya da süreler eşitse ilk giriş Letonya'dan ise) başvuruyu Letonya'ya yaparsın."
+    },
+    {
+      "baslik": "Formu doldur ve randevu al",
+      "metin": "Başvuru formunu doldur, VFS Global üzerinden en yakın merkezden randevu al. Türkiye'deki herhangi bir merkezden başvurabilirsin."
+    },
+    {
+      "baslik": "Evrakları hazırla",
+      "metin": "VFS'nin Letonya kontrol listesine göre dosyanı hazırla; fotoğrafın kurallara uymazsa merkez kabul etmeyebilir."
+    },
+    {
+      "baslik": "VFS'de başvurunu teslim et",
+      "metin": "6 yaş altı çocuklar ve daha önce parmak izi verenler dahil herkes şahsen gider. Harç ve hizmet bedeli yalnızca nakit euro ile ödenir."
+    },
+    {
+      "baslik": "Pasaportunu teslim al",
+      "metin": "Kararı Ankara Büyükelçiliği verir. Pasaportunu başvurduğun merkezden alırsın ya da kurye seçersin."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "Herkes için",
+      "liste": [
+        "Pasaport: son 10 yıl içinde verilmiş, dönüşten sonra en az 3 ay geçerli, en az 2 boş sayfa",
+        "Eski pasaportlar ve önceki vizelerin fotokopileri",
+        "Başvuru formunun imzalı çıktısı",
+        "1 adet biyometrik fotoğraf (35x45 mm, beyaz fon, son 6 ay)",
+        "En az 30.000 € teminatlı, tüm Schengen'i ve seyahat süresini kapsayan seyahat sağlık sigortası",
+        "Gidiş-dönüş uçak rezervasyonu ve otel rezervasyonu (ya da davet mektubu)",
+        "Son 3 aya ait kaşeli/onaylı banka hesap dökümü",
+        "Tam vukuatlı nüfus kayıt örneği (e-Devlet'ten)"
+      ]
+    },
+    {
+      "grup": "Çalışan, işveren ve emekliler",
+      "liste": [
+        "Çalışanlar: işveren yazısı (görev, maaş, izin tarihleri), SGK hizmet dökümü, son 3 aylık maaş bordrosu",
+        "İşverenler: vergi levhası, faaliyet belgesi, ticaret sicil gazetesi, imza sirküleri",
+        "Emekliler: emekli maaş dökümü (son 3 ay)"
+      ]
+    },
+    {
+      "grup": "Öğrenciler ve 18 yaş altı",
+      "liste": [
+        "Öğrenci belgesi (e-Devlet barkodlu)",
+        "18 yaş altı: anne-babadan noter onaylı muvafakatname ve kimlik fotokopileri",
+        "Masrafları ailen karşılıyorsa sponsor dilekçesi ve sponsorun gelir belgeleri"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "VFS Global",
+    "url": "https://visa.vfsglobal.com/one-pager/latvia/turkey/english/",
+    "merkezler": [
+      "Ankara",
+      "İstanbul (Harbiye)",
+      "İstanbul (Altunizade)",
+      "İzmir",
+      "Bursa",
+      "Gaziantep",
+      "Edirne",
+      "Antalya",
+      "Trabzon"
+    ],
+    "not": "Ödemeler yalnızca nakit euro; kredi kartı ve 500 €'luk banknot kabul edilmiyor. Ödenen ücretler iade edilmez."
+  },
+  "ucretler": [
+    {
+      "kalem": "Vize harcı (12 yaş ve üstü)",
+      "tutar": "90 €",
+      "not": "Ret durumunda iade edilmez"
+    },
+    {
+      "kalem": "Vize harcı (6-11 yaş)",
+      "tutar": "45 €",
+      "not": ""
+    },
+    {
+      "kalem": "Vize harcı (0-5 yaş)",
+      "tutar": "Ücretsiz",
+      "not": ""
+    },
+    {
+      "kalem": "VFS hizmet bedeli",
+      "tutar": "25,50 €",
+      "not": "Daha önce Schengen için parmak izi verdiysen 24,50 €"
+    },
+    {
+      "kalem": "İsteğe bağlı: kurye",
+      "tutar": "12 €",
+      "not": "Zorunlu değil"
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "Turistik",
+      "aciklama": "Letonya ana varış noktan olan gezi amaçlı kısa süreli Schengen vizesi."
+    },
+    {
+      "ad": "Aile / arkadaş ziyareti",
+      "aciklama": "Letonya'da yaşayan bir yakının davetiyle; davet mektubu ve davet edenin kimlik/oturum belgesi istenir."
+    },
+    {
+      "ad": "Ticari",
+      "aciklama": "Fuar, toplantı, iş görüşmesi; davet eden şirketin yazısı ve şirket evrakı gerekir."
+    },
+    {
+      "ad": "Uzun süreli (D tipi)",
+      "aciklama": "Öğrenim, çalışma, aile birleşimi gibi 90 günü aşan kalışlar için ayrı süreç ve evrak listesi var."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Evet",
+    "metin": "Evet. AB'nin Temmuz 2025'te Türk vatandaşları için kabul ettiği kaskad kuralı Letonya başvurularında da geçerli: son 3 yıl içinde iki Schengen vizesi alıp kurallara uygun kullandıysan 1 yıl geçerli çok girişli vize verilebiliyor; bunu da düzgün kullanırsan sırasıyla 3 ve 5 yıllık çok girişli vizeye geçilebiliyor (pasaportunun süresi yetiyorsa). Her durumda 180 günde 90 gün kuralı geçerli ve son karar temsilciliğindir."
+  },
+  "ipuclari": [
+    "VFS'ye yeterli miktarda nakit euro götür; kart geçmiyor.",
+    "Formdaki tarihlerle uçak ve otel rezervasyonları birebir aynı olsun; tutarsızlık en sık ret sebeplerinden.",
+    "Riga'da Yaz Gündönümü (Haziran sonu) ve Noel pazarları dönemi yoğun; randevuyu erken al.",
+    "Önceki Schengen vizelerini gittiğin ülkede ve süresinde kullan: kaskad kuralıyla 1, 3 ve 5 yıllık vizenin şartı budur.",
+    "Schengen'e girişte artık Giriş/Çıkış Sistemi (EES) ile parmak izi ve yüz fotoğrafın alınıyor; ilk girişte sırada biraz daha uzun bekleyebilirsin."
+  ],
+  "sss": [
+    {
+      "soru": "Letonya vizesi kaç günde çıkar?",
+      "cevap": "Başvuru büyükelçiliğe ulaştıktan sonra normalde 15 takvim günü içinde karar verilir; bazı durumlarda 45 güne kadar uzayabilir."
+    },
+    {
+      "soru": "Letonya vize ücreti ne kadar?",
+      "cevap": "12 yaş ve üstü için harç 90 €, 6-11 yaş için 45 €, 6 yaş altı ücretsiz. Üstüne 25,50 € VFS hizmet bedeli eklenir; hepsi nakit euro ödenir."
+    },
+    {
+      "soru": "Letonya vizesiyle diğer Schengen ülkelerine gidebilir miyim?",
+      "cevap": "Evet. Letonya için verilen Schengen vizesiyle geçerlilik süresi içinde tüm Schengen ülkelerine gidebilirsin; ancak ana varış noktan Letonya olmalı."
+    },
+    {
+      "soru": "Letonya vizesine hangi şehirlerden başvurabilirim?",
+      "cevap": "VFS Global'in Ankara, İstanbul (Harbiye ve Altunizade), İzmir, Bursa, Gaziantep, Edirne, Antalya ve Trabzon merkezlerinden başvurabilirsin."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "VFS Global Letonya Türkiye",
+      "url": "https://visa.vfsglobal.com/one-pager/latvia/turkey/english/"
+    },
+    {
+      "ad": "AB Türkiye Delegasyonu: Türkiye'deki Schengen temsilcilikleri",
+      "url": "https://www.eeas.europa.eu/delegations/t%C3%BCrkiye/visa-policy-and-local-schengen-cooperation-network-t%C3%BCrkiye-0_en"
+    },
+    {
+      "ad": "AB Türkiye Delegasyonu: Türk vatandaşları için daha elverişli Schengen vize kuralları",
+      "url": "https://www.eeas.europa.eu/delegations/t%C3%BCrkiye/schengen-vizesine-ba%C5%9Fvuran-t%C3%BCrk-vatanda%C5%9Flar%C4%B1-i%C3%A7in-daha-elveri%C5%9Fli-vize-kurallar%C4%B1_tr"
+    },
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

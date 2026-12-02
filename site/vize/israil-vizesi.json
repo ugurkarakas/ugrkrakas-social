@@ -1,0 +1,76 @@
+{
+  "slug": "israil-vizesi",
+  "ulke": "İsrail",
+  "ulke_en": "Israel",
+  "iso": "IL",
+  "bolge": "Orta Doğu",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "Dışişleri, Gazze, Lübnan ve Suriye sınırlarına yakın bölgelere gidilmemesini, İsrail ve Filistin topraklarına seyahatten önce güvenlik durumunun araştırılmasını tavsiye ediyor.",
+  "seo_baslik": "İsrail Vizesi 2026: Başvuru, Randevu, Evraklar ve Ücret",
+  "seo_aciklama": "İsrail vizesi Türk vatandaşları için Ankara Büyükelçiliği ya da İstanbul Başkonsolosluğu'ndan alınıyor. Randevu, gerekli evraklar, ücret ve Kudüs ziyareti için ipuçları.",
+  "ozet": "Umuma mahsus pasaportlu Türk vatandaşları İsrail'e vizeyle gidebiliyor. Başvuru şahsen, İsrail'in Ankara Büyükelçiliği ya da İstanbul Başkonsolosluğu'nda randevuyla yapılıyor. Türk vatandaşlarına turist vizesinin ücretsiz verildiği bildiriliyor.",
+  "hizli": {
+    "vize_tipi": "B/2 turist vizesi",
+    "kalis": "Genellikle 90 güne kadar; girişte verilen süre geçerli",
+    "islem_suresi": "Genellikle 1-2 hafta",
+    "ucret": "Türk vatandaşlarına turist vizesi ücretsiz verildiği bildiriliyor",
+    "basvuru": "İsrail Ankara Büyükelçiliği ya da İstanbul Başkonsolosluğu",
+    "en_erken_basvuru": "Seyahatten en az 3-4 hafta önce"
+  },
+  "surec": [
+    { "baslik": "Randevu al", "metin": "İstanbul Başkonsolosluğu için randevu İsrail Dışişleri'nin çevrim içi randevu sisteminden, Ankara Büyükelçiliği için ise konsolosluk birimine e-postayla alınıyor. Randevu için ücret istenmez." },
+    { "baslik": "Evrakları hazırla", "metin": "Pasaport, form, fotoğraf, uçak ve otel rezervasyonu, banka dökümü ve iş ya da okul belgeni hazırla." },
+    { "baslik": "Temsilcilikte başvur", "metin": "Başvuru şahsen yapılır; posta ya da kurye kabul edilmez. Görüşmede seyahat amacın sorulur." },
+    { "baslik": "Pasaportunu teslim al", "metin": "Karar çıkınca pasaportunu temsilcilikten alırsın. Vize çıkarsa İsrail'e girişte Ben Gurion Havalimanı'nda ayrıca güvenlik görüşmesi yapılabilir." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "En az 6 ay geçerli pasaport ve fotokopisi",
+      "Doldurulmuş vize başvuru formu",
+      "Vesikalık fotoğraf",
+      "Gidiş-dönüş uçak ve otel rezervasyonu",
+      "Son 3 aya ait banka hesap dökümü"
+    ] },
+    { "grup": "Çalışanlar ve öğrenciler", "liste": [
+      "İşveren yazısı ve SGK dökümü ya da öğrenci belgesi",
+      "Davetle gidiyorsan davet mektubu ve davet edenin kimlik fotokopisi"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "İsrail Ankara Büyükelçiliği / İstanbul Başkonsolosluğu",
+    "url": "https://embassies.gov.il/istanbul/en/contacts",
+    "merkezler": ["Ankara", "İstanbul"],
+    "not": "Randevu için ücret istenmez; randevu satan aracılara itibar etme. Nisan 2026'da İstanbul Başkonsolosluğu yakınında saldırı yaşandı; temsilciliklerin çalışma düzeni değişebileceği için başvurudan önce güncel durumu kontrol et."
+  },
+  "ucretler": [
+    { "kalem": "Turist vizesi (Türk vatandaşı)", "tutar": "Ücretsiz olduğu bildiriliyor", "not": "Öğrenci vizesi ve Türkiye'de yaşayan yabancılar ücret öder; güncel durumu temsilcilikten teyit et" }
+  ],
+  "vize_turleri": [
+    { "ad": "B/2 turist vizesi", "aciklama": "Gezi, aile ziyareti ve hac/kutsal yer ziyaretleri için." },
+    { "ad": "Ticari vize", "aciklama": "Toplantı ve iş görüşmeleri için; İsrailli şirketin davet yazısı istenir." },
+    { "ad": "Öğrenci ve çalışma vizeleri", "aciklama": "Ayrı süreç ve evrak listesi var; harç ödenir." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Nadiren",
+    "metin": "Turist vizesi genellikle tek seyahat için verilir. Çok girişli vize konsolosluğun takdirindedir ve çoğunlukla ticari ya da sık seyahat gerekçesiyle verilir."
+  },
+  "ipuclari": [
+    "Türkiye ile İsrail arasında doğrudan uçuş olmayabilir; uçuş planını aktarmalı rotalara göre yap.",
+    "Ben Gurion Havalimanı'nda giriş ve çıkışta güvenlik görevlilerinin sorularını sakin ve tutarlı yanıtla; Dışişleri de bunu tavsiye ediyor.",
+    "İsrail giriş damgası bazı ülkelerde (ör. Kuveyt) sorun çıkarabilir; İsrail genellikle damga yerine ayrı bir giriş kartı veriyor."
+  ],
+  "sss": [
+    { "soru": "İsrail Türklere vize istiyor mu?", "cevap": "Evet. Umuma mahsus pasaportla vize gerekiyor; hususi, hizmet ve diplomatik pasaport sahipleri 3 aya kadar vizeden muaf." },
+    { "soru": "İsrail vizesi ne kadar?", "cevap": "Türk vatandaşlarına turist vizesinin ücretsiz verildiği bildiriliyor; başvurudan önce temsilcilikten teyit et." },
+    { "soru": "İsrail vizesi için nereye başvurulur?", "cevap": "Ankara'daki İsrail Büyükelçiliği'ne ya da İstanbul'daki İsrail Başkonsolosluğu'na randevuyla şahsen başvurursun." }
+  ],
+  "kaynaklar": [
+    { "ad": "T.C. Dışişleri Bakanlığı: İsrail'e seyahat edecek Türk vatandaşlarının dikkatine", "url": "https://www.mfa.gov.tr/israil-seyahat.tr.mfa" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" },
+    { "ad": "İsrail İstanbul Başkonsolosluğu: iletişim", "url": "https://embassies.gov.il/istanbul/en/contacts" },
+    { "ad": "Vizem.net: İsrail vize randevusu (destek kaynak)", "url": "https://vizem.net/israil/vize/randevu/" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

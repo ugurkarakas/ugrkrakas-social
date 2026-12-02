@@ -1,0 +1,85 @@
+{
+  "slug": "gana-vizesi",
+  "ulke": "Gana",
+  "ulke_en": "Ghana",
+  "iso": "GH",
+  "bolge": "Afrika",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "e-vize",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Gana Vizesi 2026: E-Vize, Ankara Büyükelçiliği, Ücret",
+  "seo_aciklama": "Gana vizesi nasıl alınır? Mayıs 2026'da açılan resmi e-vize portalı, Ankara Büyükelçiliği ücretleri, 12 aylık çok girişli vize ve sarı humma şartı.",
+  "ozet": "Gana'ya gitmek için vize gerekiyor. Gana 25 Mayıs 2026'da resmi e-vize portalını açtı; artık başvuruyu çevrim içi yapıp vizeyi e-postayla alabiliyorsun. Çok girişli ve uzun süreli vizeler için Ankara Büyükelçiliği yolu da devam ediyor.",
+  "hizli": {
+    "vize_tipi": "E-vize (turistik, ticari) ya da büyükelçilik vizesi",
+    "kalis": "Girişte belirlenir, e-vizede 60 güne kadar",
+    "islem_suresi": "E-vizede standart 96 saat; büyükelçilikte en az 5 iş günü",
+    "ucret": "Büyükelçilikte tek giriş 60 €; e-vize ücreti portalda",
+    "basvuru": "Çevrim içi (evisa.immigration.gov.gh) ya da Gana Büyükelçiliği, Ankara",
+    "en_erken_basvuru": "E-vize onaydan sonra 90 gün içinde kullanılmalı"
+  },
+  "surec": [
+    { "baslik": "Yolunu seç", "metin": "Kısa turistik ya da iş seyahati için resmi e-vize portalını kullan. 3, 6 ya da 12 aylık çok girişli vize istiyorsan Ankara Büyükelçiliği'ne başvur." },
+    { "baslik": "Formu doldur ve belgeleri yükle", "metin": "evisa.immigration.gov.gh üzerinden formu doldur; pasaport bilgi sayfası, fotoğraf, uçuş planı, konaklama ve varsa davet mektubunu yükle." },
+    { "baslik": "Ücreti öde", "metin": "Afrika dışı pasaport sahipleri ücreti çevrim içi öder. Standart, öncelikli ve ekspres işlem seçenekleri var." },
+    { "baslik": "Ek bilgi talebine 72 saatte yanıt ver", "metin": "Göç İdaresi ek belge isterse 72 saat içinde yanıt vermen gerekiyor; aksi halde başvuru olumsuz sonuçlanabilir." },
+    { "baslik": "E-vizeyi yanında taşı", "metin": "Onaylanan vize e-postayla gelir; çıktısını ya da telefondaki kopyasını göster. Kalış süren girişte sınır memuru tarafından belirlenir." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "Kalış süresinden sonra en az 6 ay geçerli pasaport",
+      "Vesikalık fotoğraf",
+      "Dönüş ya da devam bileti",
+      "Konaklama belgesi ya da Gana'dan davet mektubu ve davet edenin kimliği",
+      "Sarı humma aşı kartı (9 aylıktan büyükler; seyahatten en az 10 gün önce yapılmış)"
+    ] },
+    { "grup": "Çalışanlar (büyükelçilik başvurusu)", "liste": [
+      "İş sözleşmesi, maaş bordroları, kişisel banka dökümü ve çalışan kartı",
+      "Şirketten tanıtım yazısı",
+      "Biri otel olabilecek iki referansın adı ve adresi"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Gana Göç İdaresi e-vize portalı (resmi)",
+    "url": "https://evisa.immigration.gov.gh/",
+    "merkezler": ["Çevrim içi", "Ankara (büyükelçilik)"],
+    "not": "E-vize için randevu gerekmez. Büyükelçilik başvurularında ücret yalnızca banka havalesiyle, euro olarak ödeniyor; nakit kabul edilmiyor."
+  },
+  "ucretler": [
+    { "kalem": "E-vize", "tutar": "Resmi portalda", "not": "Standart, öncelikli, ekspres seçeneğine göre değişir" },
+    { "kalem": "Büyükelçilik: tek giriş", "tutar": "60 €", "not": "Verildikten sonra 3 ay içinde kullanılmalı" },
+    { "kalem": "Büyükelçilik: 3 ay çok giriş", "tutar": "75 €", "not": "" },
+    { "kalem": "Büyükelçilik: 6 ay çok giriş", "tutar": "100 €", "not": "" },
+    { "kalem": "Büyükelçilik: 12 ay çok giriş", "tutar": "150 €", "not": "Ekspres işlemde ücret iki katı" }
+  ],
+  "vize_turleri": [
+    { "ad": "Turistik / ziyaret", "aciklama": "Gezi, aile ve arkadaş ziyareti. E-vize ya da büyükelçilik üzerinden." },
+    { "ad": "Ticari", "aciklama": "Toplantı ve iş görüşmeleri; şirket yazısı ve davet istenir." },
+    { "ad": "Çok girişli", "aciklama": "3, 6 ya da 12 ay geçerli; Ankara Büyükelçiliği verir." },
+    { "ad": "Öğrenci, gazeteci ve diğer", "aciklama": "Ayrı evrak listeleri var; büyükelçilikten başvurulur." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Evet",
+    "metin": "Ankara Büyükelçiliği 12 aya kadar geçerli çok girişli vize veriyor (150 €). Gana'da çalışmak ya da uzun süre yaşamak için ayrıca çalışma veya oturum izni gerekiyor."
+  },
+  "ipuclari": [
+    "Mayıs 2026 itibarıyla kapıda vize sistemi yerini e-vizeye bıraktı; vizesiz uçağa binme.",
+    "Sarı humma aşı kartın yoksa Gana'ya girişte geri çevrilebilirsin.",
+    "Ek belge talebi e-postası gelirse 72 saat içinde yanıtla; spam klasörünü de kontrol et."
+  ],
+  "sss": [
+    { "soru": "Gana e-vize ile mi gidilir?", "cevap": "Evet. Gana 25 Mayıs 2026'da resmi e-vize portalını açtı; kısa turistik ve iş seyahatlerinde çevrim içi başvurabilirsin." },
+    { "soru": "Gana vizesi kaç günde çıkar?", "cevap": "E-vizede standart işlem süresi 96 saat; öncelikli ve ekspres seçenekler daha hızlı. Ankara Büyükelçiliği'nde standart işlem en az 5 iş günü, ekspres 2 iş günü." },
+    { "soru": "Gana vize ücreti ne kadar?", "cevap": "Ankara Büyükelçiliği'nde tek giriş 60 €, 12 aylık çok giriş 150 €. E-vize ücreti portalda işlem hızına göre gösteriliyor." },
+    { "soru": "Gana 1 yıllık vize veriyor mu?", "cevap": "Evet, Ankara Büyükelçiliği 12 ay geçerli çok girişli vize veriyor." }
+  ],
+  "kaynaklar": [
+    { "ad": "Gana Göç İdaresi e-vize portalı (resmi)", "url": "https://evisa.immigration.gov.gh/" },
+    { "ad": "Gana Dışişleri Bakanlığı: E-vize portalı açıldı (25 Mayıs 2026)", "url": "https://mfa.gov.gh/?p=6581" },
+    { "ad": "Gana Büyükelçiliği Ankara: Turistik vize", "url": "https://ghanaembassy.com.tr/visitors-tourist-visas/" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" },
+    { "ad": "MyJoyOnline: Gana'nın yeni e-vizesi nasıl alınır", "url": "https://www.myjoyonline.com/ghanas-new-e-visa-what-it-is-and-how-to-apply/" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

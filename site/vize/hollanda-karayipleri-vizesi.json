@@ -1,0 +1,75 @@
+{
+  "slug": "hollanda-karayipleri-vizesi",
+  "ulke": "Hollanda Karayipleri",
+  "ulke_en": "Dutch Caribbean (Aruba, Curaçao, Sint Maarten, Bonaire, Sint Eustatius, Saba)",
+  "iso": "NL",
+  "bolge": "Karayipler",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Curaçao ve Aruba Vizesi 2026: Karayip Vizesi Rehberi",
+  "seo_aciklama": "Aruba, Curaçao, Sint Maarten ve Bonaire için Karayip vizesi: Schengen vizesinin işe yaradığı durumlar, Hollanda temsilciliğine başvuru, kalış süresi ve evraklar.",
+  "ozet": "Aruba, Curaçao, Sint Maarten, Bonaire, Sint Eustatius ve Saba Schengen bölgesine dahil değil; Türk vatandaşları için ayrı bir Karayip vizesi gerekiyor. Tek vize altı adanın hepsinde geçerli ve başvuru Hollanda'nın Türkiye'deki temsilciliklerine yapılıyor. Geçerli bir Schengen vizen ya da AB oturma iznin varsa ayrıca vize almadan gidebilme ihtimalin var.",
+  "hizli": {
+    "vize_tipi": "Karayip vizesi (kısa süreli, altı adanın tamamında geçerli)",
+    "kalis": "180 günde en fazla 90 gün; tek bir adada kesintisiz en fazla 30 gün",
+    "islem_suresi": "Temsilciliğe göre değişiyor",
+    "ucret": "Güncel harcı Hollanda'nın resmi vize sayfasından kontrol et",
+    "basvuru": "Hollanda Büyükelçiliği / Başkonsolosluğu (Ankara, İstanbul)",
+    "en_erken_basvuru": "Seyahatten birkaç hafta önce"
+  },
+  "surec": [
+    { "baslik": "Schengen vizenle gidip gidemeyeceğini kontrol et", "metin": "Hollanda Krallığı, bir Schengen ülkesi, İrlanda ya da Birleşik Krallık tarafından verilmiş geçerli vize ya da oturma iznin varsa Karayip adalarına ayrıca vize almadan gidebilirsin. Türk vatandaşları için genellikle çok girişli Schengen vizesi aranıyor; uçmadan önce havayolundan ve resmi sayfadan teyit et." },
+    { "baslik": "Ana adanı belirle", "metin": "Vize altı adanın hepsinde geçerli, ama başvuruda en uzun kalacağın adayı belirtmen gerekiyor. Aruba da 2010'dan beri bu ortak vize sistemine dahil." },
+    { "baslik": "Hollanda temsilciliğine başvur", "metin": "Dışişleri'ne göre başvuru Türkiye'deki Hollanda Büyükelçiliği veya başkonsolosluklarına yapılıyor. Randevu ve başvuru kanalını Hollanda'nın resmi sitesinden öğren." },
+    { "baslik": "Evraklarını teslim et ve sonucu bekle", "metin": "Aşağıdaki evrak listesiyle başvurunu yap. Karar verildikten sonra pasaportunu teslim alırsın." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "Dönüşten sonra en az 3 ay geçerli pasaport",
+      "Doldurulmuş Karayip vizesi başvuru formu",
+      "Biyometrik fotoğraf",
+      "Gidiş-dönüş uçak rezervasyonu",
+      "Otel rezervasyonu ya da davet",
+      "Seyahat sağlık sigortası",
+      "Son 3 aylık banka dökümü",
+      "Çalışıyorsan işveren yazısı ve SGK dökümü"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Hollanda Büyükelçiliği / Başkonsolosluğu",
+    "url": "",
+    "merkezler": ["Ankara", "İstanbul"],
+    "not": "Hollanda'nın Türkiye'deki vize başvurularında yetkili aracı kurum ve güncel randevu adresi Hollanda'nın resmi sitesinde (netherlandsworldwide.nl) yer alıyor; başvurudan önce buradan kontrol et."
+  },
+  "ucretler": [
+    { "kalem": "Karayip vizesi harcı", "tutar": "Resmi sayfaya bak", "not": "Güncel tutar Hollanda'nın resmi vize sayfasında" },
+    { "kalem": "Aracı kurum hizmet bedeli", "tutar": "Varsa ayrıca", "not": "" }
+  ],
+  "vize_turleri": [
+    { "ad": "Karayip vizesi (kısa süreli)", "aciklama": "Turistik, aile ziyareti ve ticari seyahatler için; altı adanın tamamında geçerli." },
+    { "ad": "Schengen vizesiyle giriş", "aciklama": "Geçerli Schengen vizesi ya da AB/İngiltere/İrlanda oturma izni olanlar için ayrı vize gerektirmeyen yol." },
+    { "ad": "Uzun süreli kalış", "aciklama": "Çalışma, eğitim ya da oturum için her adanın kendi göç idaresi ayrı izin veriyor." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Mümkün",
+    "metin": "Karayip vizesi birden fazla girişe izin verebiliyor; ancak her durumda 180 günde 90 gün sınırı ve tek adada kesintisiz 30 gün kuralı geçerli. Uzun süreli Schengen vizen varsa adalara gitmek için pratikte en kolay yol bu oluyor."
+  },
+  "ipuclari": [
+    "Elinde geçerli çok girişli Schengen vizesi varsa önce ayrı vize gerekip gerekmediğini havayolundan sor; çoğu zaman ek başvuru gerekmiyor.",
+    "Aruba, Curaçao ve Bonaire'yi aynı tatilde gezeceksen tek adada 30 günü aşmamaya dikkat et.",
+    "Schengen vizesi Karayip adalarında kalış hakkı verse de Hollanda'ya giriş için ayrı şartları var; aktarma yaptığın ülkeye göre plan yap."
+  ],
+  "sss": [
+    { "soru": "Schengen vizesiyle Curaçao'ya gidebilir miyim?", "cevap": "Hollanda Krallığı ya da bir Schengen ülkesinin verdiği geçerli vize veya oturma izniyle 90 güne kadar gidebilme imkânı var. Türk vatandaşları için genellikle çok girişli Schengen vizesi aranıyor; uçmadan önce teyit et." },
+    { "soru": "Aruba için ayrı vize gerekiyor mu?", "cevap": "Hayır, Aruba 2010'dan beri Hollanda Karayipleri'nin ortak vize sistemine dahil. Karayip vizesi Aruba, Curaçao, Sint Maarten, Bonaire, Sint Eustatius ve Saba'da geçerli." },
+    { "soru": "Karayip vizesiyle kaç gün kalabilirim?", "cevap": "180 günde en fazla 90 gün; tek bir adada kesintisiz en fazla 30 gün." }
+  ],
+  "kaynaklar": [
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" },
+    { "ad": "Wikipedia: Hollanda Krallığı Karayip bölgesi vize politikası", "url": "https://en.wikipedia.org/wiki/Visa_policy_of_the_Kingdom_of_the_Netherlands_in_the_Caribbean" },
+    { "ad": "Wikipedia: Türk vatandaşları için vize şartları", "url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Turkish_citizens" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

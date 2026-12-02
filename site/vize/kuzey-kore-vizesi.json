@@ -1,0 +1,118 @@
+{
+  "slug": "kuzey-kore-vizesi",
+  "ulke": "Kuzey Kore",
+  "ulke_en": "North Korea",
+  "iso": "KP",
+  "bolge": "Asya",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "Türkiye'nin Pyongyang'da temsilciliği yok; ülkede başın derde girerse konsolosluk yardımı almak çok zor, bu nedenle seyahat ancak yetkili tur şirketleriyle ve güncel durum teyit edilerek düşünülmeli.",
+  "seo_baslik": "Kuzey Kore Vizesi 2026: Tur Şirketi Şartı ve Son Durum",
+  "seo_aciklama": "Kuzey Kore'ye nasıl gidilir? Vize yalnızca yetkili tur şirketleriyle; turizm 2026 sonunda büyük ölçüde kapalı. Rason, Pyongyang Maratonu ve kurallar.",
+  "ozet": "Kuzey Kore tüm pasaport sahiplerinden vize istiyor ve turist vizesi yalnızca Kuzey Kore'nin onayladığı tur şirketleri aracılığıyla, gruplu ve rehberli turlar için düzenleniyor. Aralık 2026 itibarıyla ülke Batılı turistlere büyük ölçüde kapalı: 2025 başında kısa süre açılan Rason turları Mart 2025'te durduruldu, 2026 Pyongyang Maratonu iptal edildi.",
+  "hizli": {
+    "vize_tipi": "Turist vizesi (yalnızca tur şirketiyle) ya da davetli resmi vize",
+    "kalis": "Tur programı süresince",
+    "islem_suresi": "Tur şirketine göre",
+    "ucret": "Tur paketine dahil",
+    "basvuru": "Kuzey Kore'nin yetkilendirdiği tur şirketleri",
+    "en_erken_basvuru": "Turizm yeniden açılınca, tur şirketinin bildirdiği tarihe göre"
+  },
+  "surec": [
+    {
+      "baslik": "Turizmin açık olup olmadığını kontrol et",
+      "metin": "Aralık 2026 itibarıyla Kuzey Kore turizmi tüm uyruklara açık değil; ülkeye çoğunlukla devletin davet ettiği yabancılar giriyor. Tur şirketlerinin sitelerindeki turlar kesin rezervasyon değil, ön kayıt niteliğinde."
+    },
+    {
+      "baslik": "Yetkili bir tur şirketi seç",
+      "metin": "Turist vizesi bireysel olarak alınamıyor; vizeyi Kuzey Kore ile çalışan tur şirketi senin adına düzenletiyor."
+    },
+    {
+      "baslik": "Belgelerini tur şirketine ver",
+      "metin": "Pasaport taraması, fotoğraf, meslek bilgisi gibi belgeleri tur şirketine iletirsin. Gazeteci ya da bazı meslek grupları geri çevrilebiliyor."
+    },
+    {
+      "baslik": "Vizeni tur şirketinden teslim al",
+      "metin": "Vize, tur şirketinin bildirdiği yerde ve zamanda, tur başlamadan önce teslim ediliyor. Pyongyang'a uçuşlar Pekin, Şenyang ve Vladivostok'tan yapılıyor."
+    },
+    {
+      "baslik": "Kurallara uy",
+      "metin": "Ülkede yalnızca devletin verdiği rehberle dolaşabilirsin; fotoğraf çekme ve ülkeye getirilen yayınlar konusunda katı kurallar var."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "Tur şirketine verilecekler",
+      "liste": [
+        "Pasaport: en az 6 ay geçerli",
+        "Vesikalık fotoğraf",
+        "Başvuru formu (meslek ve işveren bilgisi dahil)",
+        "Tur şirketinin istediği ek bilgiler"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "Kuzey Kore'nin yetkilendirdiği tur şirketleri",
+    "url": "https://koryogroup.com/blog/north-korea-borders-to-reopen",
+    "merkezler": [
+      "Tur şirketi aracılığıyla (genellikle Pekin çıkışlı)"
+    ],
+    "not": "Türkiye'de Kuzey Kore'ye vize veren bir merkez yok. Turizmin yeniden açıldığını tur şirketlerinin duyurularından takip et."
+  },
+  "ucretler": [
+    {
+      "kalem": "Vize",
+      "tutar": "Tur paketine dahil",
+      "not": "Tutar tur şirketine göre değişir"
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "Turist vizesi",
+      "aciklama": "Yalnızca yetkili tur şirketi aracılığıyla, rehberli tur için."
+    },
+    {
+      "ad": "Resmi / davetli vize",
+      "aciklama": "Kuzey Kore makamlarının davet ettiği heyetler ve resmi ziyaretler için."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Hayır",
+    "metin": "Turist vizesi yalnızca tur süresi için veriliyor; çok girişli ya da uzun süreli turist vizesi yok."
+  },
+  "ipuclari": [
+    "Tur şirketine para yatırmadan önce turun gerçekten onaylandığını yazılı olarak teyit et.",
+    "Türkiye'nin Pyongyang'da büyükelçiliği yok; seyahat sigortanın Kuzey Kore'yi kapsadığını kontrol et.",
+    "Dini ya da siyasi yayın, Güney Kore ürünü gibi eşyaları yanında götürme."
+  ],
+  "sss": [
+    {
+      "soru": "Türk vatandaşları Kuzey Kore'ye gidebilir mi?",
+      "cevap": "Kural olarak evet, ama yalnızca yetkili tur şirketleriyle. Aralık 2026 itibarıyla turizm Batılı ziyaretçilere büyük ölçüde kapalı."
+    },
+    {
+      "soru": "Kuzey Kore vizesi nereden alınır?",
+      "cevap": "Turist vizesini tur şirketi senin adına düzenletir; Türkiye'den bireysel başvuru yapılamaz."
+    },
+    {
+      "soru": "Kuzey Kore'de serbestçe gezebilir miyim?",
+      "cevap": "Hayır. Turistler yalnızca devletin verdiği rehberle ve programa bağlı gezebiliyor."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "T.C. Dışişleri: Kore Demokratik Halk Cumhuriyeti'ne seyahat edecek Türk vatandaşlarının dikkatine",
+      "url": "https://www.mfa.gov.tr/kuzey-kore-seyahat-edecek-turk-vatandaslarinin-dikkatine.tr.mfa"
+    },
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"
+    },
+    {
+      "ad": "Koryo Tours: Kuzey Kore sınırları ve turizmin son durumu",
+      "url": "https://koryogroup.com/blog/north-korea-borders-to-reopen"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

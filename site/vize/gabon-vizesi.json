@@ -1,0 +1,77 @@
+{
+  "slug": "gabon-vizesi",
+  "ulke": "Gabon",
+  "ulke_en": "Gabon",
+  "iso": "GA",
+  "bolge": "Afrika",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "e-vize",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Gabon Vizesi 2026: E-vize Başvurusu, Ücret ve Belgeler",
+  "seo_aciklama": "Gabon e-vizesi nasıl alınır? DGDI portalından çevrim içi başvuru, tek giriş 70 €, çok giriş 185 € ve 15 € işlem bedeli, sarıhumma aşısı ve pasaport şartı.",
+  "ozet": "Gabon kısa süreli vizeleri Göç İdaresi'nin (DGDI) e-vize platformu üzerinden veriyor. Tek girişli e-vize 70 €, çok girişli 185 €; ayrıca 15 € işlem bedeli alınıyor. Pasaportunun girişte en az 3 ay geçerli olması ve sarıhumma aşı kartı gerekiyor.",
+  "hizli": {
+    "vize_tipi": "E-vize (tek ya da çok girişli)",
+    "kalis": "Tek giriş 1-3 ay, çok giriş 6 aya kadar",
+    "islem_suresi": "Birkaç iş günü",
+    "ucret": "Tek giriş 70 €, çok giriş 185 € + 15 € işlem bedeli",
+    "basvuru": "Çevrim içi, evisa.dgdi.ga",
+    "en_erken_basvuru": "Seyahatten en az 2 hafta önce"
+  },
+  "surec": [
+    { "baslik": "DGDI portalında kategori seç", "metin": "evisa.dgdi.ga üzerinde e-vize kategorini (turistik, iş, aile ziyareti vb.) ve tek ya da çok girişli seçeneğini belirle." },
+    { "baslik": "Formu doldur ve belgeleri yükle", "metin": "Pasaport, fotoğraf ve amaca göre otel rezervasyonu, davet mektubu ya da konaklama belgesini yükle." },
+    { "baslik": "Ücreti öde", "metin": "Vize ücreti ve 15 € işlem bedelini çevrim içi öde." },
+    { "baslik": "Onayı yazdır, girişte göster", "metin": "Onaylanan e-vizeyi yazdır; Libreville'de pasaport ve sarıhumma aşı kartınla birlikte göster." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "Girişte en az 3 ay geçerli pasaport (6 ay geçerli olması daha güvenli)",
+      "Vesikalık fotoğraf",
+      "Gidiş-dönüş uçak rezervasyonu",
+      "Sarıhumma aşı kartı"
+    ] },
+    { "grup": "Amaca göre", "liste": [
+      "Turistik: otel rezervasyonu",
+      "İş: davet mektubu",
+      "Aile ziyareti: Gabon'da düzenlenmiş konaklama (hébergement) belgesi"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "DGDI e-vize platformu (Gabon Göç İdaresi)",
+    "url": "https://evisa.dgdi.ga/availableCategories?applicationType=E_VISA&lang=en-GB",
+    "merkezler": ["Çevrim içi"],
+    "not": "Randevu gerekmez. Gabon'un Ankara'da büyükelçiliği var; ancak kısa süreli vizeler e-vize platformu üzerinden veriliyor."
+  },
+  "ucretler": [
+    { "kalem": "Tek girişli e-vize", "tutar": "70 € (45.000 FCFA)", "not": "1-3 ay" },
+    { "kalem": "Çok girişli e-vize", "tutar": "185 € (120.000 FCFA)", "not": "6 aya kadar" },
+    { "kalem": "İşlem bedeli", "tutar": "15 €", "not": "Her başvuruda" }
+  ],
+  "vize_turleri": [
+    { "ad": "Turistik", "aciklama": "Otel rezervasyonuyla, tek ya da çok girişli." },
+    { "ad": "İş / görev", "aciklama": "Davet mektubu ya da görev emri ile." },
+    { "ad": "Aile ziyareti", "aciklama": "Gabon'daki ev sahibinin konaklama belgesiyle." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Mümkün",
+    "metin": "Çok girişli e-vize 185 € karşılığında 6 aya kadar veriliyor. Bir yıl ve daha uzun kalışlar için Gabon'da oturum izni gerekiyor."
+  },
+  "ipuclari": [
+    "Ücretler ve süreler 2025-2026'da birkaç kez değişti; ödeme yapmadan önce portalda gösterilen güncel tutarı kontrol et.",
+    "Sarıhumma aşısını gitmeden en az 10 gün önce yaptır.",
+    "Loango ya da Lopé milli parklarına gideceksen konaklama ve ulaşımı tur şirketi üzerinden ayarlamak e-vize başvurusunu da kolaylaştırır."
+  ],
+  "sss": [
+    { "soru": "Gabon vizesi kapıda alınır mı?", "cevap": "Hayır, önceden DGDI e-vize platformundan başvurup onay alman gerekiyor." },
+    { "soru": "Gabon e-vize ücreti ne kadar?", "cevap": "Tek girişli 70 €, çok girişli 185 €; buna 15 € işlem bedeli ekleniyor." },
+    { "soru": "Gabon için pasaport kaç ay geçerli olmalı?", "cevap": "Dışişleri'ne göre en az 3 ay. Havayolu ya da sınırda sorun yaşamamak için 6 ay geçerli pasaportla gitmek daha güvenli." }
+  ],
+  "kaynaklar": [
+    { "ad": "Gabon DGDI e-vize platformu (resmi)", "url": "https://evisa.dgdi.ga/availableCategories?applicationType=E_VISA&lang=en-GB" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" },
+    { "ad": "Visa Atlas: Gabon DGDI e-vize güncellemesi (Ekim 2026)", "url": "https://visaatlas.org/policy-updates/ga-2026-10-dgdi-evisa-refresh" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

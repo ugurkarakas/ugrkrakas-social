@@ -1,0 +1,186 @@
+{
+  "slug": "slovenya-vizesi",
+  "ulke": "Slovenya",
+  "ulke_en": "Slovenia",
+  "iso": "SI",
+  "bolge": "Avrupa",
+  "grup": "Schengen",
+  "populer": false,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Slovenya Vizesi 2026: Evraklar, Randevu, Ücret ve Süreç",
+  "seo_aciklama": "Slovenya Schengen vizesi nasıl alınır? Ankara Büyükelçiliği, VFS Global ve İstanbul'daki AS Visa merkezi, 90 € harç, 30 € hizmet bedeli ve işlem süresi.",
+  "ozet": "Slovenya'ya gitmek için Schengen vizesi (C tipi) gerekiyor. Başvuruyu Slovenya'nın Ankara Büyükelçiliği'ne, VFS Global merkezlerine ya da İstanbul'daki AS Visa merkezine yapabiliyorsun. Kararı Ankara Büyükelçiliği veriyor.",
+  "hizli": {
+    "vize_tipi": "Schengen C tipi (kısa süreli)",
+    "kalis": "180 günde en fazla 90 gün",
+    "islem_suresi": "Genellikle 15 iş günü (Ankara'ya taşıma süresi hariç)",
+    "ucret": "90 € harç + aracı kurum hizmet bedeli",
+    "basvuru": "Ankara Büyükelçiliği, VFS Global, AS Visa (İstanbul)",
+    "en_erken_basvuru": "Seyahatten 6 ay önce, en geç 15 gün önce"
+  },
+  "surec": [
+    {
+      "baslik": "Ana varış noktasını kontrol et",
+      "metin": "Schengen'de en uzun Slovenya'da kalacaksan (ya da süreler eşitse ilk giriş Slovenya'dan ise) başvuruyu Slovenya'ya yaparsın."
+    },
+    {
+      "baslik": "Başvuru yerini seç",
+      "metin": "Büyükelçilik (Ankara), VFS Global merkezleri ya da İstanbul'daki AS Visa merkezinden birini seç ve randevunu al."
+    },
+    {
+      "baslik": "Evrakları hazırla",
+      "metin": "Büyükelçiliğin C vizesi kontrol listesine göre dosyanı hazırla; teslim edilen belgeler iade edilmediği için fotokopi ver."
+    },
+    {
+      "baslik": "Başvurunu teslim et",
+      "metin": "Evrakını ver, parmak izi ve fotoğrafın alınsın. VFS'de harç ve hizmet bedeli nakit euro ile ödenir, 500 €'luk banknot kabul edilmez."
+    },
+    {
+      "baslik": "Kararı bekle",
+      "metin": "Dosya Ankara'ya gönderilir. Seyahate 15 günden az kala yapılan başvurular kabul edilebilir ama işlem yine 15 güne kadar sürebilir."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "Herkes için",
+      "liste": [
+        "Pasaport: son 10 yıl içinde verilmiş, dönüşten sonra en az 3 ay geçerli, en az 2 boş sayfa",
+        "Eski pasaportlar ve önceki vizelerin fotokopileri",
+        "Başvuru formunun imzalı çıktısı",
+        "1 adet biyometrik fotoğraf (35x45 mm, beyaz fon, son 6 ay)",
+        "En az 30.000 € teminatlı, tüm Schengen'i ve seyahat süresini kapsayan seyahat sağlık sigortası",
+        "Gidiş-dönüş uçak rezervasyonu ve otel rezervasyonu (ya da davet mektubu)",
+        "Son 3 aya ait kaşeli/onaylı banka hesap dökümü",
+        "Tam vukuatlı nüfus kayıt örneği (e-Devlet'ten)"
+      ]
+    },
+    {
+      "grup": "Çalışan, işveren ve emekliler",
+      "liste": [
+        "Çalışanlar: işveren yazısı (görev, maaş, izin tarihleri), SGK hizmet dökümü, son 3 aylık maaş bordrosu",
+        "İşverenler: vergi levhası, faaliyet belgesi, ticaret sicil gazetesi, imza sirküleri",
+        "Emekliler: emekli maaş dökümü (son 3 ay)"
+      ]
+    },
+    {
+      "grup": "Öğrenciler ve 18 yaş altı",
+      "liste": [
+        "Öğrenci belgesi (e-Devlet barkodlu)",
+        "18 yaş altı: anne-babadan noter onaylı muvafakatname ve kimlik fotokopileri",
+        "Masrafları ailen karşılıyorsa sponsor dilekçesi ve sponsorun gelir belgeleri"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "VFS Global / AS Visa",
+    "url": "https://www.vfsglobal.com/slovenia/turkey/",
+    "merkezler": [
+      "Ankara (büyükelçilik ve VFS)",
+      "İstanbul (VFS ve AS Visa)",
+      "Diğer VFS Global merkezleri"
+    ],
+    "not": "Parmak izi yalnızca büyükelçilikte ya da yetkili aracı kurumda alınır; ticari vize ajansları parmak izi alamaz. AS Visa İstanbul: as-visa.com."
+  },
+  "ucretler": [
+    {
+      "kalem": "Vize harcı (12 yaş ve üstü)",
+      "tutar": "90 €",
+      "not": "Ret durumunda iade edilmez"
+    },
+    {
+      "kalem": "Vize harcı (6-11 yaş)",
+      "tutar": "45 €",
+      "not": ""
+    },
+    {
+      "kalem": "Vize harcı (0-5 yaş)",
+      "tutar": "Ücretsiz",
+      "not": ""
+    },
+    {
+      "kalem": "VFS hizmet bedeli",
+      "tutar": "30 €",
+      "not": "KDV dahil, nakit euro"
+    },
+    {
+      "kalem": "AS Visa hizmet bedeli",
+      "tutar": "Güncel tutar AS Visa sitesinde",
+      "not": ""
+    },
+    {
+      "kalem": "Erasmus öğrencisi (Türk vatandaşı)",
+      "tutar": "Ücretsiz",
+      "not": "Büyükelçilik sayfasına göre harçtan muaf"
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "Turistik",
+      "aciklama": "Slovenya ana varış noktan olan gezi amaçlı kısa süreli Schengen vizesi."
+    },
+    {
+      "ad": "Aile / arkadaş ziyareti",
+      "aciklama": "Slovenya'da yaşayan bir yakının davetiyle; davet mektubu ve davet edenin kimlik/oturum belgesi istenir."
+    },
+    {
+      "ad": "Ticari",
+      "aciklama": "Fuar, toplantı, iş görüşmesi; davet eden şirketin yazısı ve şirket evrakı gerekir."
+    },
+    {
+      "ad": "Uzun süreli (D tipi)",
+      "aciklama": "Öğrenim, çalışma, aile birleşimi gibi 90 günü aşan kalışlar için ayrı süreç ve evrak listesi var."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Evet",
+    "metin": "Evet. AB'nin Temmuz 2025'te Türk vatandaşları için kabul ettiği kaskad kuralı Slovenya başvurularında da geçerli: son 3 yıl içinde iki Schengen vizesi alıp kurallara uygun kullandıysan 1 yıl geçerli çok girişli vize verilebiliyor; bunu da düzgün kullanırsan sırasıyla 3 ve 5 yıllık çok girişli vizeye geçilebiliyor (pasaportunun süresi yetiyorsa). Her durumda 180 günde 90 gün kuralı geçerli ve son karar temsilciliğindir."
+  },
+  "ipuclari": [
+    "Ankara'da yaşıyorsan büyükelçiliğe doğrudan başvurmak dosyanın taşınma süresini kısaltır.",
+    "Teslim ettiğin belgeler iade edilmiyor; asıllarını değil fotokopilerini ver.",
+    "Formdaki tarihlerle uçak ve otel rezervasyonları birebir aynı olsun; tutarsızlık en sık ret sebeplerinden.",
+    "Schengen'e girişte artık Giriş/Çıkış Sistemi (EES) ile parmak izi ve yüz fotoğrafın alınıyor; ilk girişte sırada biraz daha uzun bekleyebilirsin."
+  ],
+  "sss": [
+    {
+      "soru": "Slovenya vizesi kaç günde çıkar?",
+      "cevap": "Kısa süreli vizeler genellikle 15 iş günü içinde sonuçlanır; başvuru günü ve dosyanın Ankara'ya taşınma süresi bu süreye dahil değildir."
+    },
+    {
+      "soru": "Slovenya vize ücreti ne kadar?",
+      "cevap": "12 yaş üstü için harç 90 €, 6-12 yaş için 45 €. Aracı kurumdan başvurursan hizmet bedeli eklenir (VFS'de 30 €)."
+    },
+    {
+      "soru": "Slovenya vizesiyle diğer Schengen ülkelerine gidebilir miyim?",
+      "cevap": "Evet. Slovenya için verilen Schengen vizesiyle geçerlilik süresi içinde tüm Schengen ülkelerine gidebilirsin; ancak ana varış noktan Slovenya olmalı."
+    },
+    {
+      "soru": "Slovenya vizesine İstanbul'dan başvurabilir miyim?",
+      "cevap": "Evet. Büyükelçilik İstanbul'da VFS Global ve AS Visa merkezlerini yetkili başvuru noktası olarak gösteriyor."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Slovenya Ankara Büyükelçiliği: vize bilgisi",
+      "url": "https://www.gov.si/en/representations/embassy-ankara/visa-information/"
+    },
+    {
+      "ad": "VFS Global Slovenya Türkiye",
+      "url": "https://www.vfsglobal.com/one-pager/slovenia/turkey/english/index.html"
+    },
+    {
+      "ad": "AS Visa (İstanbul)",
+      "url": "https://www.as-visa.com/Default.aspx"
+    },
+    {
+      "ad": "AB Türkiye Delegasyonu: Türk vatandaşları için daha elverişli Schengen vize kuralları",
+      "url": "https://www.eeas.europa.eu/delegations/t%C3%BCrkiye/schengen-vizesine-ba%C5%9Fvuran-t%C3%BCrk-vatanda%C5%9Flar%C4%B1-i%C3%A7in-daha-elveri%C5%9Fli-vize-kurallar%C4%B1_tr"
+    },
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

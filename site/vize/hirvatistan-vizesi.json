@@ -1,0 +1,182 @@
+{
+  "slug": "hirvatistan-vizesi",
+  "ulke": "Hırvatistan",
+  "ulke_en": "Croatia",
+  "iso": "HR",
+  "bolge": "Avrupa",
+  "grup": "Schengen",
+  "populer": false,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Hırvatistan Vizesi 2026: Evraklar, Randevu, Ücret, Süreç",
+  "seo_aciklama": "Hırvatistan Schengen vizesi nasıl alınır? VFS Global merkezleri, Ankara ve İstanbul yetki alanları, 90 € harç, 28 € hizmet bedeli, 12 yaş altı muafiyeti.",
+  "ozet": "Hırvatistan 2023'ten beri Schengen'de; bu yüzden Schengen vizesi (C tipi) gerekiyor. Başvurular VFS Global merkezlerinden yapılıyor; ikamet ettiğin bölgeye göre dosyanı Ankara Büyükelçiliği ya da İstanbul Başkonsolosluğu karara bağlıyor.",
+  "hizli": {
+    "vize_tipi": "Schengen C tipi (kısa süreli)",
+    "kalis": "180 günde en fazla 90 gün",
+    "islem_suresi": "15 güne kadar, gerekirse 30-45 gün",
+    "ucret": "90 € harç + 28 € VFS hizmet bedeli",
+    "basvuru": "VFS Global (Ankara, İstanbul, İzmir, Antalya, Bursa, Gaziantep, Edirne)",
+    "en_erken_basvuru": "VFS sayfasına göre seyahatten en erken 3 ay önce"
+  },
+  "surec": [
+    {
+      "baslik": "Ana varış noktasını kontrol et",
+      "metin": "Schengen'de en uzun Hırvatistan'da kalacaksan (ya da süreler eşitse ilk giriş Hırvatistan'dan ise) başvuruyu Hırvatistan'a yaparsın."
+    },
+    {
+      "baslik": "Çevrim içi formu doldur",
+      "metin": "Hırvatistan'ın çevrim içi başvuru formunu doldur. Ankara ve Gaziantep başvurularında zorunlu, diğer merkezlerde şiddetle tavsiye ediliyor. Taranmış belgeleri PDF, JPG ya da PNG olarak yükleyebilirsin."
+    },
+    {
+      "baslik": "VFS randevusu al",
+      "metin": "VFS Global üzerinden ikametine en yakın merkezden randevu al."
+    },
+    {
+      "baslik": "Başvurunu teslim et",
+      "metin": "Evrakını ver, parmak izi ve fotoğrafın alınsın, harcı ve hizmet bedelini öde. Gaziantep, İzmir, Antalya ve Bursa'da iki yönlü kurye zorunlu."
+    },
+    {
+      "baslik": "Kararı bekle",
+      "metin": "Karar dosya büyükelçilik ya da konsolosluğa ulaştıktan sonra 15 gün içinde verilir; eksik belge varsa 30-45 güne uzayabilir. Gerekirse mülakata çağrılabilirsin."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "Herkes için",
+      "liste": [
+        "Pasaport: son 10 yıl içinde verilmiş, dönüşten sonra en az 3 ay geçerli, en az 2 boş sayfa",
+        "Eski pasaportlar ve önceki vizelerin fotokopileri",
+        "Hırvatistan çevrim içi başvuru formunun çıktısı",
+        "1 adet biyometrik fotoğraf (35x45 mm, beyaz fon, son 6 ay)",
+        "En az 30.000 € teminatlı, tüm Schengen'i ve seyahat süresini kapsayan seyahat sağlık sigortası",
+        "Gidiş-dönüş uçak rezervasyonu ve otel rezervasyonu (ya da davet mektubu)",
+        "Son 3 aya ait kaşeli/onaylı banka hesap dökümü",
+        "Tam vukuatlı nüfus kayıt örneği (e-Devlet'ten)"
+      ]
+    },
+    {
+      "grup": "Çalışan, işveren ve emekliler",
+      "liste": [
+        "Çalışanlar: işveren yazısı (görev, maaş, izin tarihleri), SGK hizmet dökümü, son 3 aylık maaş bordrosu",
+        "İşverenler: vergi levhası, faaliyet belgesi, ticaret sicil gazetesi, imza sirküleri",
+        "Emekliler: emekli maaş dökümü (son 3 ay)"
+      ]
+    },
+    {
+      "grup": "Davetli ziyaretler ve çocuklar",
+      "liste": [
+        "Aile/arkadaş ziyareti ya da ticari ziyaret: davet edenin Hırvatistan'da onaylattığı garanti mektubunun aslı (gerekiyorsa)",
+        "18 yaş altı: anne-babadan noter onaylı muvafakatname ve kimlik fotokopileri"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "VFS Global",
+    "url": "https://www.vfsglobal.com/one-pager/croatia/turkey/english/index.html",
+    "merkezler": [
+      "Ankara",
+      "İstanbul (Harbiye)",
+      "İstanbul (Altunizade)",
+      "İzmir",
+      "Antalya",
+      "Bursa",
+      "Gaziantep",
+      "Edirne"
+    ],
+    "not": "Ankara ve Gaziantep merkezleri büyükelçiliğin, diğerleri İstanbul Başkonsolosluğu'nun bölgesinde. Vize sahibi olmak girişi garanti etmez; sınırda garanti mektubu ve maddi imkan belgesi sorulabilir."
+  },
+  "ucretler": [
+    {
+      "kalem": "Vize harcı (12 yaş ve üstü)",
+      "tutar": "90 €",
+      "not": "Başvuru kabul edildikten sonra iade edilmez"
+    },
+    {
+      "kalem": "Vize harcı (12 yaş altı)",
+      "tutar": "Ücretsiz",
+      "not": "VFS sayfasına göre 12 yaşa kadar çocuklar muaf"
+    },
+    {
+      "kalem": "VFS hizmet bedeli",
+      "tutar": "28 €",
+      "not": "KDV dahil"
+    },
+    {
+      "kalem": "Zorunlu iki yönlü kurye (Gaziantep, İzmir, Antalya, Bursa)",
+      "tutar": "12 €",
+      "not": ""
+    },
+    {
+      "kalem": "İsteğe bağlı: Premium Lounge, Prime Time",
+      "tutar": "Ayrıca ücretli",
+      "not": "Zorunlu değil"
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "Turistik",
+      "aciklama": "Hırvatistan ana varış noktan olan gezi amaçlı kısa süreli Schengen vizesi."
+    },
+    {
+      "ad": "Aile / arkadaş ziyareti",
+      "aciklama": "Hırvatistan'da yaşayan bir yakının davetiyle; davet mektubu ve davet edenin kimlik/oturum belgesi istenir."
+    },
+    {
+      "ad": "Ticari",
+      "aciklama": "Fuar, toplantı, iş görüşmesi; davet eden şirketin yazısı ve şirket evrakı gerekir."
+    },
+    {
+      "ad": "Uzun süreli (D tipi)",
+      "aciklama": "Öğrenim, çalışma, aile birleşimi gibi 90 günü aşan kalışlar için ayrı süreç ve evrak listesi var."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Evet",
+    "metin": "Evet. AB'nin Temmuz 2025'te Türk vatandaşları için kabul ettiği kaskad kuralı Hırvatistan başvurularında da geçerli: son 3 yıl içinde iki Schengen vizesi alıp kurallara uygun kullandıysan 1 yıl geçerli çok girişli vize verilebiliyor; bunu da düzgün kullanırsan sırasıyla 3 ve 5 yıllık çok girişli vizeye geçilebiliyor (pasaportunun süresi yetiyorsa). Her durumda 180 günde 90 gün kuralı geçerli ve son karar temsilciliğindir."
+  },
+  "ipuclari": [
+    "Yaz sezonu (Dubrovnik, Split) için randevu yoğun; VFS'ye göre başvuru en erken 3 ay önce yapılabildiği için takvimi buna göre ayarla.",
+    "Çevrim içi formu doldurursan merkezdeki işlem hızlanır.",
+    "Sınırda garanti mektubunu ve maddi imkan belgelerini yanında taşı.",
+    "Formdaki tarihlerle uçak ve otel rezervasyonları birebir aynı olsun; tutarsızlık en sık ret sebeplerinden.",
+    "Schengen'e girişte artık Giriş/Çıkış Sistemi (EES) ile parmak izi ve yüz fotoğrafın alınıyor; ilk girişte sırada biraz daha uzun bekleyebilirsin."
+  ],
+  "sss": [
+    {
+      "soru": "Hırvatistan vizesi kaç günde çıkar?",
+      "cevap": "Dosya büyükelçilik ya da konsolosluğa ulaştıktan sonra 15 gün içinde karar verilir; eksik belge ya da haklı sebeplerle 30 veya 45 güne uzayabilir."
+    },
+    {
+      "soru": "Hırvatistan vize ücreti ne kadar?",
+      "cevap": "12 yaş ve üstü için harç 90 €, 12 yaş altı çocuklar muaf. Üstüne 28 € VFS hizmet bedeli eklenir; bazı merkezlerde 12 € zorunlu kurye var."
+    },
+    {
+      "soru": "Hırvatistan vizesiyle diğer Schengen ülkelerine gidebilir miyim?",
+      "cevap": "Evet. Hırvatistan için verilen Schengen vizesiyle geçerlilik süresi içinde tüm Schengen ülkelerine gidebilirsin; ancak ana varış noktan Hırvatistan olmalı."
+    },
+    {
+      "soru": "Hırvatistan vizesi Schengen vizesi mi?",
+      "cevap": "Evet. Hırvatistan 1 Ocak 2023'ten beri Schengen bölgesinde; verdiği C tipi vize tüm Schengen'de geçerli, Schengen vizen varsa ayrıca Hırvatistan vizesi gerekmez."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Hırvatistan Dışişleri: Schengen vizesi başvurusu",
+      "url": "https://mvep.gov.hr/consular-information-259678/visas-264601/issuance-procedure-264602/applying-for-a-schengen-visa-for-croatia-264603/264603"
+    },
+    {
+      "ad": "VFS Global Hırvatistan Türkiye",
+      "url": "https://www.vfsglobal.com/one-pager/croatia/turkey/english/index.html"
+    },
+    {
+      "ad": "AB Türkiye Delegasyonu: Türk vatandaşları için daha elverişli Schengen vize kuralları",
+      "url": "https://www.eeas.europa.eu/delegations/t%C3%BCrkiye/schengen-vizesine-ba%C5%9Fvuran-t%C3%BCrk-vatanda%C5%9Flar%C4%B1-i%C3%A7in-daha-elveri%C5%9Fli-vize-kurallar%C4%B1_tr"
+    },
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

@@ -1,0 +1,102 @@
+{
+  "slug": "rusya-vizesi",
+  "ulke": "Rusya",
+  "ulke_en": "Russia",
+  "iso": "RU",
+  "bolge": "Avrupa",
+  "grup": "yok",
+  "populer": true,
+  "vize_sekli": "e-vize",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Rusya Vizesi 2026: E-Vize Nasıl Alınır, Ücret ve Süreler",
+  "seo_aciklama": "Rusya e-vizesi nasıl alınır? 120 gün geçerlilik, 30 gün kalış, yaklaşık 52 USD ücret, 4 gün kuralı, gerekli belgeler ve uzun kalış için konsolosluk vizesi.",
+  "ozet": "Türk vatandaşları Rusya'ya vizeyle giriyor, ama turistik ve kısa iş seyahatleri için en kolay yol birleşik e-vize. Başvuru resmi e-vize sitesinden yapılıyor, yalnızca fotoğraf ve pasaport taraması isteniyor, ücret yaklaşık 52 USD. E-vize 120 gün geçerli ve girişten itibaren 30 gün kalmana izin veriyor; daha uzun ya da çok girişli seyahatler için Rus konsolosluklarından vize alman gerekiyor.",
+  "hizli": {
+    "vize_tipi": "Birleşik e-vize (tek girişli)",
+    "kalis": "Girişten itibaren en fazla 30 gün",
+    "islem_suresi": "Genellikle 4 takvim günü içinde",
+    "ucret": "Yaklaşık 52 USD",
+    "basvuru": "Çevrim içi: electronic-visa.kdmid.ru",
+    "en_erken_basvuru": "En geç girişten 4 takvim günü önce"
+  },
+  "surec": [
+    { "baslik": "E-vize mi konsolosluk vizesi mi, karar ver", "metin": "Turistik gezi, iş görüşmesi, misafir ziyareti, spor ya da kültür etkinliği için 30 günden kısa, tek girişli seyahatlerde e-vize yeterli. Daha uzun kalış, çok giriş, çalışma ya da öğrenim için konsolosluk vizesi gerekir." },
+    { "baslik": "Pasaportunu ve fotoğrafını hazırla", "metin": "Makinece okunabilir pasaportunun kimlik sayfasının net bir taraması ve dijital vesikalık fotoğrafın yeterli. Pasaportun genellikle vizenin bitişinden sonra en az 6 ay geçerli olmalı." },
+    { "baslik": "Resmi e-vize sitesinde formu doldur", "metin": "Başvuruyu yalnızca Rusya Dışişleri'nin electronic-visa.kdmid.ru sitesinden ya da resmi mobil uygulamasından yap. Benzer adlı aracı siteler daha yüksek ücret alır." },
+    { "baslik": "Ücreti öde", "metin": "Konsolosluk harcı ve işlem bedelleri dahil toplam yaklaşık 52 USD kartla ödenir; tutar kura göre biraz değişebilir. 6 yaş altı çocuklar yalnızca küçük bir işlem bedeli öder." },
+    { "baslik": "En geç 4 gün önce başvur", "metin": "Başvuru, planladığın giriş tarihinden en geç 4 takvim günü önce tamamlanmalı. Sorun çıkarsa yeniden başvurmaya vaktin olsun diye 2-3 hafta önceden başvur." },
+    { "baslik": "E-vizeyi yazdır ve giriş noktasını kontrol et", "metin": "Onaylanan e-vizeyi çıktı olarak ya da telefonda yanında taşı. E-vize hava, kara, demiryolu ve deniz yoluyla, yetkili sınır kapılarından girişte geçerli; güncel kapı listesi evisa.kdmid.ru'da." },
+    { "baslik": "Konsolosluk vizesi gerekiyorsa", "metin": "Uzun ya da çok girişli vize için Ankara Büyükelçiliği'nin konsolosluk bölümüne ya da İstanbul ve Trabzon başkonsolosluklarına başvurursun. Genellikle Rusya'daki bir kurumdan davetiye ya da tur operatöründen turist teyidi istenir." }
+  ],
+  "evraklar": [
+    { "grup": "E-vize için", "liste": [
+      "Pasaportun kimlik sayfasının taraması (makinece okunabilir pasaport)",
+      "Dijital vesikalık fotoğraf",
+      "Ödeme için banka kartı"
+    ] },
+    { "grup": "Girişte yanında bulundur", "liste": [
+      "E-vize çıktısı ya da dijital kopyası",
+      "Otel rezervasyonu ya da davet edenin adresi",
+      "Dönüş bileti",
+      "Rusya'da geçerli seyahat sağlık sigortası",
+      "Yeterli nakit (yabancı bankaların kartları Rusya'da genellikle çalışmıyor)"
+    ] },
+    { "grup": "Konsolosluk vizesi (turistik)", "liste": [
+      "Pasaport ve başvuru formu",
+      "Fotoğraf",
+      "Rus tur operatöründen turist teyidi ve voucher",
+      "Rusya'da geçerli sağlık sigortası"
+    ] },
+    { "grup": "Konsolosluk vizesi (iş, özel ziyaret)", "liste": [
+      "Rusya'daki kurum ya da kişi adına düzenlenmiş resmi davetiye",
+      "İşveren yazısı (ticari vizede)"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Rusya Dışişleri Bakanlığı e-vize sistemi",
+    "url": "https://electronic-visa.kdmid.ru",
+    "merkezler": ["Çevrim içi (e-vize)", "Ankara", "İstanbul", "Trabzon"],
+    "not": "E-vize tamamen çevrim içi; randevu gerekmez. Konsolosluk vizesi için Ankara Büyükelçiliği'nin sitesinden çevrim içi randevu alınıyor; Türkiye'de belgeleri kontrol edip teslim eden bir Rus vize merkezi de var, ama karar her zaman konsolosluğa ait."
+  },
+  "ucretler": [
+    { "kalem": "Birleşik e-vize", "tutar": "Yaklaşık 52 USD", "not": "Harç, banka ve ön kontrol bedelleri dahil; kura göre değişebilir; ret ya da iptal durumunda iade edilmez" },
+    { "kalem": "E-vize (6 yaş altı)", "tutar": "Yaklaşık 2 USD", "not": "Yalnızca işlem bedeli" },
+    { "kalem": "Konsolosluk vizesi", "tutar": "Vize türüne ve süresine göre değişir", "not": "Güncel tutar için Ankara Büyükelçiliği konsolosluk bölümüne bak" }
+  ],
+  "vize_turleri": [
+    { "ad": "Birleşik e-vize", "aciklama": "Turizm, iş, misafir ziyareti, bilimsel, kültürel ve spor etkinlikleri için. Tek girişli, 120 gün geçerli, girişten itibaren 30 gün kalış." },
+    { "ad": "Turistik vize (konsolosluk)", "aciklama": "E-vizenin kapsamadığı durumlar için; tur operatöründen turist teyidi gerekir." },
+    { "ad": "Ticari vize", "aciklama": "Davetiyeyle verilir; tek, çift ya da çok girişli olabilir." },
+    { "ad": "Özel ziyaret vizesi", "aciklama": "Rusya'da yaşayan bir yakının davetiyesiyle." },
+    { "ad": "Çalışma ve öğrenci vizeleri", "aciklama": "Uzun kalışlar için; ayrı süreç ve evrak listesi var." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Mümkün",
+    "metin": "E-vize tek girişlidir ve Rusya'da uzatılamaz. Çok girişli vize ancak konsolosluktan, genellikle bir Rus şirketinin davetiyesine dayanan ticari vizeyle alınabiliyor; süresi ve giriş sayısı davetiyeye ve konsolosluğun kararına bağlı. Kasım 2026 itibarıyla e-vize geçerliliğini 45 güne indirip tüm süre boyunca kalmaya izin verecek bir yasa tasarısı görüşülüyor, ama henüz yürürlüğe girmedi."
+  },
+  "ipuclari": [
+    "E-vize başvurusunu yalnızca electronic-visa.kdmid.ru üzerinden yap; reklamlarda çıkan benzer siteler resmi değil.",
+    "Türk bankalarının kartları Rusya'da büyük ihtimalle çalışmayacak; konaklama ve harcamalar için yeterli nakit (dolar ya da euro) götür.",
+    "E-vizeyle 30 günü aşma; kalış süresini aşmak para cezası ve giriş yasağına yol açabilir.",
+    "Gireceğin sınır kapısının e-vize için yetkili listede olduğundan emin ol; özellikle kara yoluyla gireceksen.",
+    "Ukrayna'ya yakın bölgelere gitmeden önce güncel güvenlik durumunu ve T.C. Dışişleri duyurularını kontrol et."
+  ],
+  "sss": [
+    { "soru": "Rusya Türklerden vize istiyor mu?", "cevap": "Evet. Bordo pasaport sahipleri vizeye tabi; ancak çoğu kısa seyahat için çevrim içi alınan e-vize yeterli. Yeşil ve gri pasaport sahipleri 180 günde 90 günü aşmamak üzere 30 gün, diplomatik pasaport sahipleri 90 gün vizeden muaf." },
+    { "soru": "Rusya e-vizesi kaç günde çıkar?", "cevap": "Başvurunun planlanan girişten en geç 4 takvim günü önce yapılması gerekiyor ve sonuç genellikle bu süre içinde geliyor. Güvenli olması için 2-3 hafta önceden başvur." },
+    { "soru": "Rusya e-vize ücreti ne kadar?", "cevap": "Toplam yaklaşık 52 USD; konsolosluk harcı, banka komisyonu ve ön kontrol bedelleri dahil. Kur farkı nedeniyle küçük oynamalar olabilir." },
+    { "soru": "Rusya e-vizesiyle kaç gün kalabilirim?", "cevap": "23 Ağustos 2025'ten beri e-vize düzenlendiği tarihten itibaren 120 gün geçerli ve girişten itibaren 30 gün kalmana izin veriyor. Tek girişlidir." },
+    { "soru": "Rusya e-vizesi için hangi belgeler gerekiyor?", "cevap": "Başvuruda yalnızca dijital fotoğraf ve pasaportunun kimlik sayfasının taraması isteniyor. Girişte otel rezervasyonu, dönüş bileti ve sigorta göstermeye hazır ol." },
+    { "soru": "Rusya'ya çok girişli vize alabilir miyim?", "cevap": "E-vizeyle hayır. Çok girişli vize için konsolosluğa, genellikle bir Rus kurumunun davetiyesiyle ticari vize başvurusu yapman gerekir." },
+    { "soru": "E-vize reddedilirse ne yapabilirim?", "cevap": "Ücret iade edilmez. Ankara Büyükelçiliği ya da İstanbul ve Trabzon başkonsolosluklarına konsolosluk vizesi için başvurabilirsin." }
+  ],
+  "kaynaklar": [
+    { "ad": "Rusya Dışişleri Bakanlığı: Birleşik e-vize başvuru sitesi", "url": "https://electronic-visa.kdmid.ru" },
+    { "ad": "Rusya Dışişleri Bakanlığı: E-vize ödeme ve sınır kapısı listesi", "url": "https://evisa.kdmid.ru" },
+    { "ad": "Rusya Federasyonu Washington Büyükelçiliği: E-vize koşulları", "url": "https://washington.mid.ru/en/consular-services/citizens-usa/visa-to-russia/e_visas/" },
+    { "ad": "Rusya Federasyonu Ankara Büyükelçiliği: Rusya'ya vize", "url": "https://turkey.mid.ru/en/consular_section/visa" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" },
+    { "ad": "Buch-dein-Visum: Rusya e-vize reform tasarısı (2 Kasım 2026, destek kaynağı)", "url": "https://www.buch-dein-visum.de/en/news/russland/russland-plant-reform-des-elektronischen-visums-gueltigkeit-soll-auf-45-tage-sinken-0aa768" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

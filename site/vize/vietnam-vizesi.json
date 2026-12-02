@@ -1,0 +1,167 @@
+{
+  "slug": "vietnam-vizesi",
+  "ulke": "Vietnam",
+  "ulke_en": "Vietnam",
+  "iso": "VN",
+  "bolge": "Asya",
+  "grup": "yok",
+  "populer": true,
+  "vize_sekli": "e-vize",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Vietnam Vizesi 2026: 90 Günlük E-Vize, Ücret ve Başvuru",
+  "seo_aciklama": "Vietnam e-vizesi nasıl alınır? Resmi portal evisa.gov.vn, 90 güne kadar kalış, tek giriş 25 USD, çok giriş 50 USD, 3 iş günü süre ve Phu Quoc istisnası.",
+  "ozet": "Vietnam'a gitmek için vizeye ihtiyacın var ama konsolosluğa gitmen gerekmiyor: resmi portal evisa.gov.vn üzerinden 90 güne kadar geçerli e-vize alabiliyorsun. Tek girişli e-vize 25 USD, çok girişli 50 USD; başvurular genellikle 3 iş gününde sonuçlanıyor.",
+  "hizli": {
+    "vize_tipi": "E-vize (tek ya da çok girişli)",
+    "kalis": "90 güne kadar",
+    "islem_suresi": "Genellikle 3 iş günü, yoğun dönemde 10 iş gününe kadar",
+    "ucret": "Tek giriş 25 USD, çok giriş 50 USD",
+    "basvuru": "Çevrim içi, evisa.gov.vn",
+    "en_erken_basvuru": "En az 2 hafta önce başvurman önerilir"
+  },
+  "surec": [
+    {
+      "baslik": "Resmi portala gir",
+      "metin": "Başvuruyu yalnızca resmi portal evisa.gov.vn üzerinden yap. Aynı sisteme thithucdientu.gov.vn adresinden de ulaşılabiliyor. Benzer adlı aracı siteler aynı vize için çok daha fazla ücret alıyor."
+    },
+    {
+      "baslik": "Giriş türünü ve tarihleri seç",
+      "metin": "Tek ya da çok girişli e-vize seç, giriş tarihini ve kalış süresini (90 güne kadar) yaz. Vize bu tarihler arasında geçerli olur."
+    },
+    {
+      "baslik": "Giriş ve çıkış kapısını belirt",
+      "metin": "E-vize yalnızca belirlenmiş havalimanı, kara ve deniz kapılarında geçerli. Formda gireceğin kapıyı (ör. Hanoi Noi Bai, Ho Chi Minh Tan Son Nhat, Da Nang) doğru seç."
+    },
+    {
+      "baslik": "Pasaport ve fotoğraf yükle",
+      "metin": "Pasaportunun kimlik sayfasının net bir taramasını ve beyaz fonlu, gözlüksüz vesikalık fotoğrafını yükle."
+    },
+    {
+      "baslik": "Ücreti çevrim içi öde",
+      "metin": "Ödeme portalın ödeme sistemiyle kartla yapılır. Vize reddedilirse ücret iade edilmez."
+    },
+    {
+      "baslik": "Sonucu takip et",
+      "metin": "Başvuru kodunla portaldan durumu sorgula. Standart süre 3 iş günü; Tet (Ay Yeni Yılı) gibi yoğun dönemlerde 10 iş gününe kadar uzayabilir."
+    },
+    {
+      "baslik": "E-vizeyi yazdır ve yanında taşı",
+      "metin": "Onaylanan e-vizeyi indir, çıktısını al. Havayolu check-in'de ve Vietnam'a girişte pasaportunla birlikte gösterirsin. Bilgilerde hata varsa yolculuktan önce düzelttir."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "Herkes için",
+      "liste": [
+        "Pasaport: girişten itibaren en az 6 ay geçerli, boş sayfası olan",
+        "Pasaportun kimlik sayfasının taranmış hali",
+        "Beyaz fonlu, güncel vesikalık fotoğraf (dijital)",
+        "Vietnam'daki ilk konaklama adresin",
+        "Ödeme için uluslararası kredi ya da banka kartı",
+        "Geçerli e-posta adresi"
+      ]
+    },
+    {
+      "grup": "Girişte hazır bulundur",
+      "liste": [
+        "E-vizenin çıktısı",
+        "Dönüş ya da devam bileti",
+        "Otel rezervasyonu"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "Vietnam Göç İdaresi e-vize portalı",
+    "url": "https://evisa.gov.vn/",
+    "merkezler": [
+      "Çevrim içi"
+    ],
+    "not": "Randevu gerekmez. Resmi portal dışındaki 'Vietnam vize' siteleri aracıdır ve ek hizmet bedeli alır."
+  },
+  "ucretler": [
+    {
+      "kalem": "Tek girişli e-vize",
+      "tutar": "25 USD",
+      "not": "Reddedilirse iade edilmez"
+    },
+    {
+      "kalem": "Çok girişli e-vize",
+      "tutar": "50 USD",
+      "not": ""
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "Tek girişli e-vize",
+      "aciklama": "90 güne kadar kalış, bir giriş. Turistik geziler için yeterli."
+    },
+    {
+      "ad": "Çok girişli e-vize",
+      "aciklama": "90 gün içinde birden fazla giriş. Kamboçya ya da Laos'a geçip Vietnam'a dönecek rotalar için uygun."
+    },
+    {
+      "ad": "Phu Quoc vizesiz giriş",
+      "aciklama": "Doğrudan Phu Quoc adasına uluslararası uçuşla gelip yalnızca adada kalacaksan 30 güne kadar vize gerekmez. Anakaraya geçeceksen e-vize alman gerekir."
+    },
+    {
+      "ad": "Konsolosluk vizesi",
+      "aciklama": "Çalışma, uzun süreli ticari kalış gibi e-vizeyle karşılanmayan amaçlar için Vietnam Büyükelçiliği üzerinden ayrı süreç işler."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Hayır",
+    "metin": "E-vize en fazla 90 gün geçerli; 1 yıllık turistik vize verilmiyor. 90 gün içinde birden fazla giriş için çok girişli e-vize alabilirsin. Daha uzun kalışlar için çalışma izni, yatırımcı ya da oturum kartı gibi ayrı süreçler gerekiyor."
+  },
+  "ipuclari": [
+    "Formdaki ad, soyad ve pasaport numarası pasaportla birebir aynı olsun; tek harf hatası girişte sorun çıkarır.",
+    "Giriş kapısını doğru seç; e-vize yalnızca belirlenmiş kapılarda geçerli.",
+    "Kamboçya ya da Laos'a geçip geri döneceksen baştan çok girişli e-vize al; tek girişli vize çıkışta biter.",
+    "Tet tatili (Ocak sonu, Şubat başı) yaklaşırken başvuruyu erkene çek.",
+    "Aracı siteler resmi ücretin birkaç katını isteyebilir; adres çubuğunda evisa.gov.vn yazdığından emin ol."
+  ],
+  "sss": [
+    {
+      "soru": "Vietnam vizesi Türk vatandaşlarına kapıda veriliyor mu?",
+      "cevap": "Genel turistik girişte hayır; önceden e-vize alman gerekiyor. Tek istisna, doğrudan Phu Quoc'a gelip adada 30 güne kadar kalacaksan vize gerekmemesi."
+    },
+    {
+      "soru": "Vietnam e-vizesi kaç günde çıkar?",
+      "cevap": "Genellikle 3 iş günü. Hafta sonları ve Vietnam resmi tatilleri sayılmaz; yoğun dönemlerde 10 iş gününe kadar uzayabilir."
+    },
+    {
+      "soru": "Vietnam e-vize ücreti ne kadar?",
+      "cevap": "Tek girişli e-vize 25 USD, çok girişli 50 USD. Ödeme kartla, portal üzerinden yapılır ve ret durumunda iade edilmez."
+    },
+    {
+      "soru": "Vietnam e-vizesi kaç gün kalmamı sağlar?",
+      "cevap": "90 güne kadar. Formda yazdığın giriş ve çıkış tarihleri arasında geçerlidir."
+    },
+    {
+      "soru": "Resmi Vietnam e-vize sitesi hangisi?",
+      "cevap": "evisa.gov.vn. Eski adres evisa.xuatnhapcanh.gov.vn artık yönlendirme duyurusu gösteriyor. Başka adreslerdeki siteler aracı kurumlardır."
+    },
+    {
+      "soru": "Vietnam'dan Kamboçya'ya geçip dönebilir miyim?",
+      "cevap": "Evet, ama çok girişli e-vize alman gerekir. Tek girişli e-vize ilk çıkışta geçerliliğini yitirir."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Vietnam resmi e-vize portalı",
+      "url": "https://evisa.gov.vn/"
+    },
+    {
+      "ad": "Vietnam Hükümeti Haber Portalı: Vietnam e-vizesi rehberi",
+      "url": "https://en.baochinhphu.vn/understanding-viet-nams-e-visa-111250218154519057.htm"
+    },
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"
+    },
+    {
+      "ad": "Vietnam Tourism: Resmi e-vize sitesi hangisi (2026)",
+      "url": "https://www.vietnamtourism.com/en/which-website-is-legit-for-a-vietnam-visa-the-complete-2026-guide-to-official-portals-scams-and-safe-alternatives"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

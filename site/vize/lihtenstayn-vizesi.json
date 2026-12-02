@@ -1,0 +1,180 @@
+{
+  "slug": "lihtenstayn-vizesi",
+  "ulke": "Lihtenştayn",
+  "ulke_en": "Liechtenstein",
+  "iso": "LI",
+  "bolge": "Avrupa",
+  "grup": "Schengen",
+  "populer": false,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Lihtenştayn Vizesi 2026: İsviçre Üzerinden Başvuru",
+  "seo_aciklama": "Lihtenştayn'ın Türkiye'de temsilciliği yok; Schengen vizesine İsviçre temsilcilikleri ve VFS Global İstanbul, Ankara merkezleri üzerinden başvurulur.",
+  "ozet": "Lihtenştayn'ın Türkiye'de vize veren temsilciliği yok; vize başvurularını İsviçre temsilcilikleri alıyor. Başvuru VFS Global'in İstanbul ve Ankara merkezlerinden yapılıyor ve verilen Schengen vizesi Lihtenştayn'ı da kapsıyor.",
+  "hizli": {
+    "vize_tipi": "Schengen C tipi (kısa süreli)",
+    "kalis": "180 günde en fazla 90 gün",
+    "islem_suresi": "Genellikle 15 gün",
+    "ucret": "90 € karşılığı harç + VFS hizmet bedeli",
+    "basvuru": "İsviçre adına VFS Global (İstanbul, Ankara)",
+    "en_erken_basvuru": "Seyahatten 6 ay önce, en geç 15 gün önce"
+  },
+  "surec": [
+    {
+      "baslik": "Ana varış noktasını kontrol et",
+      "metin": "Lihtenştayn'a genellikle İsviçre ya da Avusturya üzerinden gidilir. En uzun Lihtenştayn ya da İsviçre'de kalacaksan başvuruyu İsviçre temsilciliğine yaparsın; en uzun Avusturya'da kalacaksan Avusturya'ya başvurursun."
+    },
+    {
+      "baslik": "VFS hesabı aç ve randevu al",
+      "metin": "VFS Global'in İsviçre randevu sayfasında e-postanla hesap aç, İstanbul ya da Ankara merkezinden tarih seç. Çevrim içi hizmet bedelini ödemeden randevu tamamlanmıyor."
+    },
+    {
+      "baslik": "Evrakları hazırla",
+      "metin": "İsviçre'nin kontrol listesine göre dosyanı hazırla; Lihtenştayn dahil tüm otel ve ulaşım rezervasyonlarını ekle. Banka dökümü randevudan önceki 15 gün içinde alınmış olmalı."
+    },
+    {
+      "baslik": "Başvurunu teslim et",
+      "metin": "Evrakını ver, parmak izi ve fotoğrafın alınsın. Vize harcı TL olarak nakit ya da kredi kartıyla ödenir."
+    },
+    {
+      "baslik": "Kararı bekle",
+      "metin": "Karar kısmen İsviçre makamlarına, kısmen Lihtenştayn Göç ve Pasaport Dairesi'ne ait. Kural olarak 15 takvim günü içinde verilir."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "Herkes için",
+      "liste": [
+        "Pasaport: son 10 yıl içinde verilmiş, dönüşten sonra en az 3 ay geçerli, en az 2 boş sayfa",
+        "Eski pasaportlar ve önceki vizelerin fotokopileri",
+        "Başvuru formunun imzalı çıktısı",
+        "1 adet biyometrik fotoğraf (35x45 mm, beyaz fon, son 6 ay)",
+        "En az 30.000 € teminatlı, tüm Schengen'i ve seyahat süresini kapsayan seyahat sağlık sigortası",
+        "Gidiş-dönüş uçak rezervasyonu ve otel rezervasyonu (ya da davet mektubu)",
+        "Son 3 aya ait kaşeli/onaylı banka hesap dökümü",
+        "Tam vukuatlı nüfus kayıt örneği (e-Devlet'ten)",
+        "Banka dökümü randevudan önceki 15 gün içinde alınmış olmalı (İsviçre kuralı)"
+      ]
+    },
+    {
+      "grup": "Çalışan, işveren ve emekliler",
+      "liste": [
+        "Çalışanlar: işveren yazısı (görev, maaş, izin tarihleri), SGK hizmet dökümü, son 3 aylık maaş bordrosu",
+        "İşverenler: vergi levhası, faaliyet belgesi, ticaret sicil gazetesi, imza sirküleri",
+        "Emekliler: emekli maaş dökümü (son 3 ay)"
+      ]
+    },
+    {
+      "grup": "Öğrenciler ve 18 yaş altı",
+      "liste": [
+        "Öğrenci belgesi (e-Devlet barkodlu)",
+        "18 yaş altı: anne-babadan noter onaylı muvafakatname ve kimlik fotokopileri",
+        "Masrafları ailen karşılıyorsa sponsor dilekçesi ve sponsorun gelir belgeleri"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "VFS Global (İsviçre adına)",
+    "url": "https://www.vfsglobal.com/one-pager/switzerland/turkey/english/index.html",
+    "merkezler": [
+      "İstanbul (Şişli)",
+      "Ankara (Çankaya)"
+    ],
+    "not": "Randevu sırasında VFS hizmet bedeli çevrim içi ödenir. Lihtenştayn için ayrı bir süreç yok; İsviçre Schengen başvurusu olarak işlenir."
+  },
+  "ucretler": [
+    {
+      "kalem": "Vize harcı (12 yaş ve üstü)",
+      "tutar": "90 € karşılığı TL",
+      "not": "Başvuruda TL olarak nakit ya da kartla; ret halinde iade edilmez"
+    },
+    {
+      "kalem": "Vize harcı (6-11 yaş)",
+      "tutar": "45 € karşılığı TL",
+      "not": ""
+    },
+    {
+      "kalem": "Vize harcı (0-5 yaş)",
+      "tutar": "Ücretsiz",
+      "not": ""
+    },
+    {
+      "kalem": "VFS hizmet bedeli",
+      "tutar": "1.655 TL",
+      "not": "VFS sayfasındaki tutar; randevu alırken ödenir, iade edilmez"
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "Turistik",
+      "aciklama": "Lihtenştayn ana varış noktan olan gezi amaçlı kısa süreli Schengen vizesi."
+    },
+    {
+      "ad": "Aile / arkadaş ziyareti",
+      "aciklama": "Lihtenştayn'da yaşayan bir yakının davetiyle; davet mektubu ve davet edenin kimlik/oturum belgesi istenir."
+    },
+    {
+      "ad": "Ticari",
+      "aciklama": "Fuar, toplantı, iş görüşmesi; davet eden şirketin yazısı ve şirket evrakı gerekir."
+    },
+    {
+      "ad": "Uzun süreli (D tipi)",
+      "aciklama": "Öğrenim, çalışma, aile birleşimi gibi 90 günü aşan kalışlar için ayrı süreç ve evrak listesi var."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Evet",
+    "metin": "Evet. AB'nin Temmuz 2025'te Türk vatandaşları için kabul ettiği kaskad kuralı Lihtenştayn başvurularında da geçerli: son 3 yıl içinde iki Schengen vizesi alıp kurallara uygun kullandıysan 1 yıl geçerli çok girişli vize verilebiliyor; bunu da düzgün kullanırsan sırasıyla 3 ve 5 yıllık çok girişli vizeye geçilebiliyor (pasaportunun süresi yetiyorsa). Her durumda 180 günde 90 gün kuralı geçerli ve son karar temsilciliğindir."
+  },
+  "ipuclari": [
+    "Lihtenştayn'a havalimanı yok; en yakın havalimanları Zürih (İsviçre) ve Altenrhein ile Friedrichshafen. Rotanı ana varış noktası kuralına göre kur.",
+    "İsviçre kuralları gereği banka dökümün ve muvafakatnamen güncel olsun (döküm 15 gün, muvafakatname 6 ay).",
+    "Formdaki tarihlerle uçak ve otel rezervasyonları birebir aynı olsun; tutarsızlık en sık ret sebeplerinden.",
+    "Schengen'e girişte artık Giriş/Çıkış Sistemi (EES) ile parmak izi ve yüz fotoğrafın alınıyor; ilk girişte sırada biraz daha uzun bekleyebilirsin."
+  ],
+  "sss": [
+    {
+      "soru": "Lihtenştayn vizesi kaç günde çıkar?",
+      "cevap": "Kural olarak 15 takvim günü içinde karar verilir; ayrıntılı inceleme gerekirse uzayabilir."
+    },
+    {
+      "soru": "Lihtenştayn vize ücreti ne kadar?",
+      "cevap": "Harç 90 € karşılığı TL olarak başvuruda ödenir (6-11 yaş 45 €, 6 yaş altı ücretsiz). VFS hizmet bedeli randevu sırasında ayrıca alınır."
+    },
+    {
+      "soru": "Lihtenştayn vizesiyle diğer Schengen ülkelerine gidebilir miyim?",
+      "cevap": "Evet. Lihtenştayn için verilen Schengen vizesiyle geçerlilik süresi içinde tüm Schengen ülkelerine gidebilirsin; ancak ana varış noktan Lihtenştayn olmalı."
+    },
+    {
+      "soru": "Lihtenştayn vizesine nereye başvurulur?",
+      "cevap": "Lihtenştayn'ın Türkiye'de temsilciliği yok. Lihtenştayn hükümetine göre vizeye tabi kişiler, bulundukları ülkedeki İsviçre temsilciliğine başvurur; Türkiye'de bu başvurular VFS Global'in İstanbul ve Ankara merkezlerinden alınıyor."
+    },
+    {
+      "soru": "İsviçre vizesiyle Lihtenştayn'a girebilir miyim?",
+      "cevap": "Evet. İsviçre'nin ya da başka bir Schengen ülkesinin verdiği geçerli Schengen vizesiyle Lihtenştayn'a girebilirsin; iki ülke arasında sınır kontrolü yok."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Lihtenştayn Göç ve Pasaport Dairesi: vize",
+      "url": "https://llv.li/en/national-administration/migration-and-passport-office/visa"
+    },
+    {
+      "ad": "İsviçre Türkiye temsilcilikleri: Schengen vizesine nereden başvurulur",
+      "url": "https://www.schweiz-tuerkei.eda.admin.ch/en/where-to-apply-for-a-schengen-visa"
+    },
+    {
+      "ad": "VFS Global İsviçre Türkiye",
+      "url": "https://www.vfsglobal.com/one-pager/switzerland/turkey/english/index.html"
+    },
+    {
+      "ad": "AB Türkiye Delegasyonu: Türk vatandaşları için daha elverişli Schengen vize kuralları",
+      "url": "https://www.eeas.europa.eu/delegations/t%C3%BCrkiye/schengen-vizesine-ba%C5%9Fvuran-t%C3%BCrk-vatanda%C5%9Flar%C4%B1-i%C3%A7in-daha-elveri%C5%9Fli-vize-kurallar%C4%B1_tr"
+    },
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

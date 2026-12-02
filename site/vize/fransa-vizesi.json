@@ -1,0 +1,107 @@
+{
+  "slug": "fransa-vizesi",
+  "ulke": "Fransa",
+  "ulke_en": "France",
+  "iso": "FR",
+  "bolge": "Avrupa",
+  "grup": "Schengen",
+  "populer": true,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Fransa Vizesi 2026: Evraklar, Randevu, Ücret, Süreç",
+  "seo_aciklama": "Fransa Schengen vizesi nasıl alınır? VFS bekleme listesi, gerekli evraklar, 90 € harç, işlem süresi ve 1-5 yıllık çok girişli vize için kaskad kuralı.",
+  "ozet": "Fransa'ya gitmek için Schengen vizesi (C tipi) gerekiyor. Başvuru France-Visas'ta form doldurup VFS Global merkezlerinden birinde parmak izi vermekle yapılıyor. 15 Ekim 2026'dan beri turistik ve aile-arkadaş ziyareti başvurularında randevu bekleme listesiyle dağıtılıyor.",
+  "hizli": {
+    "vize_tipi": "Schengen C tipi (kısa süreli)",
+    "kalis": "180 günde en fazla 90 gün",
+    "islem_suresi": "Genellikle 15 gün, gerekirse 45 güne kadar",
+    "ucret": "90 € harç + VFS hizmet bedeli",
+    "basvuru": "VFS Global (İstanbul, Ankara, İzmir, Gaziantep)",
+    "en_erken_basvuru": "Seyahatten 6 ay önce, en geç 15 gün önce"
+  },
+  "surec": [
+    { "baslik": "Ana varış noktasını kontrol et", "metin": "Schengen'de en uzun kalacağın ülke Fransa ise (ya da süreler eşitse ilk giriş Fransa'dan ise) başvuruyu Fransa'ya yaparsın." },
+    { "baslik": "France-Visas formunu doldur", "metin": "france-visas.gouv.fr üzerinden çevrim içi formu doldur. Form bitince çıktısını alıp imzalayacaksın ve VFS'ye götüreceksin." },
+    { "baslik": "VFS bekleme listesine kaydol", "metin": "Turistik ve aile-arkadaş ziyareti için randevu, VFS Global'de iki ayrı bekleme listesiyle dağıtılıyor: son iki yılda süresi dolmuş Schengen vizesi olanlar ve ilk kez başvuranlar (ya da vizesi iki yıldan önce dolanlar). Ticari ve diğer kategorilerde doğrudan randevu alınıyor." },
+    { "baslik": "Randevuyu 3 gün içinde onayla", "metin": "Sana tarih tahsis edildiğinde e-posta gelir. Üç gün içinde VFS hizmet bedelini çevrim içi ödeyip onaylamazsan randevu otomatik iptal edilir." },
+    { "baslik": "Evrakları hazırla", "metin": "Aşağıdaki listeye göre dosyanı hazırla. Banka dökümü, SGK dökümü gibi belgelerin güncel (genellikle son 1 ay içinde alınmış) olmasına dikkat et." },
+    { "baslik": "VFS'de başvurunu teslim et", "metin": "Randevu günü evraklarını ver, parmak izi ve fotoğraf (biyometri) alınsın, harcı öde. Son 59 ay içinde parmak izi verdiysen tekrar alınmayabilir." },
+    { "baslik": "Pasaportunu teslim al", "metin": "Kararı Ankara Büyükelçiliği ya da İstanbul Başkonsolosluğu verir. Pasaportunu VFS'den alabilir ya da kurye ile adresine gönderilmesini seçebilirsin. Başvuru durumunu VFS sitesinden takip edebilirsin." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "Pasaport: son 10 yıl içinde verilmiş, dönüşten sonra en az 3 ay geçerli, en az 2 boş sayfa",
+      "Eski pasaportlar ve önceki vizelerin fotokopileri",
+      "France-Visas formunun imzalı çıktısı",
+      "1 adet biyometrik fotoğraf (35x45 mm, beyaz fon, son 6 ay)",
+      "En az 30.000 € teminatlı, tüm Schengen'i ve seyahat süresini kapsayan seyahat sağlık sigortası",
+      "Gidiş-dönüş uçak rezervasyonu",
+      "Otel rezervasyonu ya da Fransa'dan davet mektubu",
+      "Son 3 aya ait kaşeli/onaylı banka hesap dökümü",
+      "Tam vukuatlı nüfus kayıt örneği (e-Devlet'ten)",
+      "Seyahati başkası karşılıyorsa sponsor dilekçesi ve sponsorun gelir belgeleri"
+    ] },
+    { "grup": "Çalışanlar", "liste": [
+      "İşveren yazısı (görevin, maaşın, izin tarihlerin)",
+      "SGK hizmet dökümü (e-Devlet barkodlu)",
+      "Son 3 aylık maaş bordrosu"
+    ] },
+    { "grup": "İşverenler ve serbest meslek", "liste": [
+      "Vergi levhası, faaliyet belgesi, ticaret sicil gazetesi, imza sirküleri"
+    ] },
+    { "grup": "Öğrenciler ve 18 yaş altı", "liste": [
+      "Öğrenci belgesi (e-Devlet barkodlu)",
+      "18 yaş altı: anne-babadan noter onaylı muvafakatname ve kimlik fotokopileri"
+    ] },
+    { "grup": "Emekliler", "liste": [
+      "Emekli maaş dökümü (son 3 ay)"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "VFS Global",
+    "url": "https://visa.vfsglobal.com/tur/tr/fra/",
+    "merkezler": ["İstanbul", "Ankara", "İzmir", "Gaziantep"],
+    "not": "15 Ekim 2026'dan beri turistik ve özel ziyaret başvurularında randevu bekleme listesiyle veriliyor; tarih tahsis edilince 3 gün içinde hizmet bedeli ödenip onaylanmalı. Randevu satan aracılara itibar etme: resmi kanal yalnızca VFS Global."
+  },
+  "ucretler": [
+    { "kalem": "Vize harcı (12 yaş ve üstü)", "tutar": "90 €", "not": "Ret durumunda iade edilmez" },
+    { "kalem": "Vize harcı (6-11 yaş)", "tutar": "45 €", "not": "" },
+    { "kalem": "Vize harcı (0-5 yaş)", "tutar": "Ücretsiz", "not": "" },
+    { "kalem": "VFS hizmet bedeli", "tutar": "Yaklaşık 35-40 €", "not": "Güncel tutar VFS sitesinde; randevu onaylanırken çevrim içi ödenir" },
+    { "kalem": "İsteğe bağlı: Premium Lounge, kurye, SMS", "tutar": "Ayrıca ücretli", "not": "Zorunlu değil" }
+  ],
+  "vize_turleri": [
+    { "ad": "Turistik", "aciklama": "Gezi amaçlı kısa süreli Schengen vizesi. Bekleme listesiyle randevu verilen kategori." },
+    { "ad": "Aile / arkadaş ziyareti", "aciklama": "Fransa'da yaşayan bir yakının davetiyle. Davet mektubu ve davet edenin kimlik/oturum belgesi istenir." },
+    { "ad": "Ticari", "aciklama": "Fuar, toplantı, iş görüşmesi. Davet eden Fransız şirketin yazısı ve şirket evrakı gerekir; doğrudan randevu alınır." },
+    { "ad": "Havalimanı transit (A tipi)", "aciklama": "Fransa havalimanında uluslararası transit bölgede aktarma için bazı durumlarda gerekir; geçerli bir Schengen, ABD, Kanada vb. vizen varsa genellikle muaf olursun." },
+    { "ad": "Uzun süreli (D tipi)", "aciklama": "Öğrenim, çalışma, aile birleşimi gibi 90 günü aşan kalışlar için. Ayrı süreç ve evrak listesi var." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Evet",
+    "metin": "AB'nin Temmuz 2025'te Türk vatandaşları için kabul ettiği kaskad kuralına göre, son 3 yıl içinde iki Schengen vizesi alıp kurallara uygun kullandıysan 1 yıl geçerli çok girişli vize verilebiliyor. 1 yıllık vizeyi de düzgün kullandıktan sonra sırasıyla 3 yıllık ve 5 yıllık çok girişli vize alınabiliyor (pasaportunun süresi yetiyorsa). Her durumda 180 günde 90 gün kuralı geçerli. Uzun vize başvuru formunda talep edilebilir, ama karar konsolosluğundur."
+  },
+  "ipuclari": [
+    "Formdaki tarihlerle uçak ve otel rezervasyonları birebir aynı olsun; tutarsızlık en sık ret sebeplerinden.",
+    "Banka hesabında başvurudan hemen önce açıklanamayan büyük para girişi şüphe uyandırır; düzenli bakiye daha iyidir.",
+    "Önceki Schengen vizelerini gittiğin ülkede ve süresinde kullan: kaskad kuralında uzun vizenin şartı budur.",
+    "Yaz ve yılbaşı dönemi için en az 2-3 ay önceden bekleme listesine yazıl.",
+    "Schengen'e girişte artık Giriş/Çıkış Sistemi (EES) ile parmak izi ve yüz fotoğrafın alınıyor; ilk girişte sırada biraz daha uzun bekleyebilirsin."
+  ],
+  "sss": [
+    { "soru": "Fransa vizesi kaç günde çıkar?", "cevap": "Kural olarak başvurudan sonra 15 takvim günü içinde karar verilir; ek inceleme gerekirse bu süre 45 güne kadar uzayabilir. Randevu bekleme süresi bu süreye dahil değildir." },
+    { "soru": "Fransa vize ücreti ne kadar?", "cevap": "12 yaş ve üstü için harç 90 €, 6-11 yaş için 45 €, 6 yaş altı ücretsiz. Buna VFS Global'in hizmet bedeli eklenir." },
+    { "soru": "Fransa vizesi ile diğer Schengen ülkelerine gidebilir miyim?", "cevap": "Evet. Fransa'nın verdiği Schengen vizesiyle vizenin geçerlilik süresi içinde tüm Schengen ülkelerine gidebilirsin; ancak ana varış noktan Fransa olmalı." },
+    { "soru": "Fransa randevusu nasıl alınır?", "cevap": "Turistik ve ziyaret başvurularında VFS Global üzerinden bekleme listesine kaydolursun; sana tarih tahsis edilince e-posta gelir ve 3 gün içinde ödeme yapıp onaylarsın." },
+    { "soru": "Fransa 1 yıllık vize veriyor mu?", "cevap": "Evet, son 3 yılda iki Schengen vizesini düzgün kullandıysan kaskad kuralı gereği 1 yıllık çok girişli vize verilebilir; ardından 3 ve 5 yıllık vizelere geçilebilir." },
+    { "soru": "Vize reddedilirse ne yapabilirim?", "cevap": "Ret yazısında gerekçe belirtilir. Eksikleri giderip yeniden başvurabilir ya da ret kararına itiraz edebilirsin; itiraz yolu ve süresi ret yazısında yazar." }
+  ],
+  "kaynaklar": [
+    { "ad": "France-Visas: Türkiye (resmi vize portalı)", "url": "https://france-visas.gouv.fr/turquie" },
+    { "ad": "VFS Global Fransa Türkiye", "url": "https://visa.vfsglobal.com/tur/tr/fra/" },
+    { "ad": "AB Türkiye Delegasyonu: Türk vatandaşları için daha elverişli Schengen vize kuralları", "url": "https://www.eeas.europa.eu/delegations/t%C3%BCrkiye/schengen-vizesine-ba%C5%9Fvuran-t%C3%BCrk-vatanda%C5%9Flar%C4%B1-i%C3%A7in-daha-elveri%C5%9Fli-vize-kurallar%C4%B1_tr" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" },
+    { "ad": "NTV: Fransa vizesinde bekleme listesi dönemi (13 Ekim 2026)", "url": "https://www.ntv.com.tr/turkiye/galeri-fransa-vizesinde-yeni-donem-randevu-sistemi-degisiyor-1746193" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

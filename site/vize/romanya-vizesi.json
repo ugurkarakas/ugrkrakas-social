@@ -1,0 +1,187 @@
+{
+  "slug": "romanya-vizesi",
+  "ulke": "Romanya",
+  "ulke_en": "Romania",
+  "iso": "RO",
+  "bolge": "Avrupa",
+  "grup": "Schengen",
+  "populer": false,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Romanya Vizesi 2026: Evraklar, eViza Başvurusu ve Ücret",
+  "seo_aciklama": "Romanya Schengen vizesi nasıl alınır? eViza portalında form, konsolosluk randevusu, aracı kurum olmadan başvuru, 90 € harç, işlem süresi ve kaskad kuralı.",
+  "ozet": "Romanya 1 Ocak 2025'ten beri tam Schengen üyesi; Türk vatandaşları Schengen vizesi (C tipi) alıyor. Romanya aracı kurum kullanmıyor: formu eViza portalında doldurup Ankara Büyükelçiliği ya da İstanbul ve İzmir başkonsolosluklarına şahsen başvuruyorsun.",
+  "hizli": {
+    "vize_tipi": "Schengen C tipi (kısa süreli)",
+    "kalis": "180 günde en fazla 90 gün",
+    "islem_suresi": "Genellikle 15 gün, gerekirse uzayabilir",
+    "ucret": "90 € harç (aracı kurum bedeli yok)",
+    "basvuru": "Ankara Büyükelçiliği, İstanbul ve İzmir başkonsoloslukları",
+    "en_erken_basvuru": "Seyahatten 6 ay önce, en geç 15 gün önce"
+  },
+  "surec": [
+    {
+      "baslik": "Ana varış noktasını kontrol et",
+      "metin": "Schengen'de en uzun Romanya'da kalacaksan (ya da süreler eşitse ilk giriş Romanya'dan ise) başvuruyu Romanya'ya yaparsın."
+    },
+    {
+      "baslik": "eViza'da formu doldur",
+      "metin": "Romanya Dışişleri'nin resmi portalı eviza.mae.ro'da başvuru formunu doldur ve istenen belgeleri yükle. Sistem sana bir başvuru numarası verir."
+    },
+    {
+      "baslik": "Konsolosluk randevusu al",
+      "metin": "Ön incelemeden sonra hangi temsilciliğe gideceğin belirlenir ve randevunu alırsın. İstanbul ve Marmara'da oturanlar İstanbul Başkonsolosluğu'na başvurur."
+    },
+    {
+      "baslik": "Konsoloslukta başvurunu teslim et",
+      "metin": "Formun çıktısı, pasaportun ve belgelerin asıllarıyla şahsen git; parmak izin alınır. Harç nakit euro ile ödenir."
+    },
+    {
+      "baslik": "Kararı bekle",
+      "metin": "Başvuru durumunu eViza portalından takip edebilirsin. Ret halinde itiraz yolu ret yazısında belirtilir."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "Herkes için",
+      "liste": [
+        "Pasaport: son 10 yıl içinde verilmiş, dönüşten sonra en az 3 ay geçerli, en az 2 boş sayfa",
+        "Eski pasaportlar ve önceki vizelerin fotokopileri",
+        "eViza başvuru formunun çıktısı (başvuru numarasıyla)",
+        "1 adet biyometrik fotoğraf (35x45 mm, beyaz fon, son 6 ay)",
+        "En az 30.000 € teminatlı, tüm Schengen'i ve seyahat süresini kapsayan seyahat sağlık sigortası",
+        "Gidiş-dönüş uçak rezervasyonu ve otel rezervasyonu (ya da davet mektubu)",
+        "Son 3 aya ait kaşeli/onaylı banka hesap dökümü",
+        "Tam vukuatlı nüfus kayıt örneği (e-Devlet'ten)",
+        "Belgelerin asılları ve fotokopileri; Romence ya da İngilizce tercüme önerilir"
+      ]
+    },
+    {
+      "grup": "Çalışan, işveren ve emekliler",
+      "liste": [
+        "Çalışanlar: işveren yazısı (görev, maaş, izin tarihleri), SGK hizmet dökümü, son 3 aylık maaş bordrosu",
+        "İşverenler: vergi levhası, faaliyet belgesi, ticaret sicil gazetesi, imza sirküleri",
+        "Emekliler: emekli maaş dökümü (son 3 ay)"
+      ]
+    },
+    {
+      "grup": "Öğrenciler ve 18 yaş altı",
+      "liste": [
+        "Öğrenci belgesi (e-Devlet barkodlu)",
+        "18 yaş altı: anne-babadan noter onaylı muvafakatname ve kimlik fotokopileri",
+        "Masrafları ailen karşılıyorsa sponsor dilekçesi ve sponsorun gelir belgeleri"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "Romanya temsilcilikleri (eViza)",
+    "url": "https://eviza.mae.ro/",
+    "merkezler": [
+      "Ankara (Büyükelçilik)",
+      "İstanbul (Başkonsolosluk)",
+      "İzmir (Başkonsolosluk)"
+    ],
+    "not": "Romanya'nın Türkiye'de yetkili aracı kurumu yok; randevu satan ajanslara para ödemene gerek yok."
+  },
+  "ucretler": [
+    {
+      "kalem": "Vize harcı (12 yaş ve üstü)",
+      "tutar": "90 €",
+      "not": "Nakit euro; ret durumunda iade edilmez"
+    },
+    {
+      "kalem": "Vize harcı (6-11 yaş)",
+      "tutar": "45 €",
+      "not": ""
+    },
+    {
+      "kalem": "Vize harcı (0-5 yaş)",
+      "tutar": "Ücretsiz",
+      "not": ""
+    },
+    {
+      "kalem": "Havalimanı transit (A tipi)",
+      "tutar": "90 €",
+      "not": ""
+    },
+    {
+      "kalem": "Uzun süreli (D tipi)",
+      "tutar": "120 €",
+      "not": "Dışişleri sayfasına göre"
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "Turistik",
+      "aciklama": "Romanya ana varış noktan olan gezi amaçlı kısa süreli Schengen vizesi."
+    },
+    {
+      "ad": "Aile / arkadaş ziyareti",
+      "aciklama": "Romanya'da yaşayan bir yakının davetiyle; davet mektubu ve davet edenin kimlik/oturum belgesi istenir."
+    },
+    {
+      "ad": "Ticari",
+      "aciklama": "Fuar, toplantı, iş görüşmesi; davet eden şirketin yazısı ve şirket evrakı gerekir."
+    },
+    {
+      "ad": "Havalimanı transit (A tipi)",
+      "aciklama": "Romanya havalimanında uluslararası transit bölgede aktarma için bazı durumlarda gerekir."
+    },
+    {
+      "ad": "Uzun süreli (D tipi)",
+      "aciklama": "Öğrenim, çalışma, aile birleşimi gibi 90 günü aşan kalışlar için ayrı süreç ve evrak listesi var."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Evet",
+    "metin": "Evet. AB'nin Temmuz 2025'te Türk vatandaşları için kabul ettiği kaskad kuralı Romanya başvurularında da geçerli: son 3 yıl içinde iki Schengen vizesi alıp kurallara uygun kullandıysan 1 yıl geçerli çok girişli vize verilebiliyor; bunu da düzgün kullanırsan sırasıyla 3 ve 5 yıllık çok girişli vizeye geçilebiliyor (pasaportunun süresi yetiyorsa). Her durumda 180 günde 90 gün kuralı geçerli ve son karar temsilciliğindir."
+  },
+  "ipuclari": [
+    "Romanya harici bir aracı kurum ücreti almadığı için en ucuz Schengen başvurularından biri; ama formu kendin dikkatle doldurmalısın.",
+    "Yüklediğin belgelerin asıllarını konsolosluğa götürmeyi unutma.",
+    "Dışişleri, ülkeye girişte kalacağın süre için yeterli para ve konaklama belgesi bulundurmanı öneriyor.",
+    "Araçla gidiyorsan Romanya'da yol kullanımı için Rovinieta (yol vergisi) ödemen gerekiyor.",
+    "Schengen'e girişte artık Giriş/Çıkış Sistemi (EES) ile parmak izi ve yüz fotoğrafın alınıyor; ilk girişte sırada biraz daha uzun bekleyebilirsin."
+  ],
+  "sss": [
+    {
+      "soru": "Romanya vizesi kaç günde çıkar?",
+      "cevap": "Kural olarak 15 takvim günü içinde karar verilir; yoğunluk ya da ek belge talebine göre uzayabilir."
+    },
+    {
+      "soru": "Romanya vize ücreti ne kadar?",
+      "cevap": "12 yaş ve üstü için harç 90 €, 6-11 yaş için 45 €, 6 yaş altı ücretsiz. Aracı kurum olmadığı için ayrıca hizmet bedeli yok."
+    },
+    {
+      "soru": "Romanya vizesiyle diğer Schengen ülkelerine gidebilir miyim?",
+      "cevap": "Evet. Romanya için verilen Schengen vizesiyle geçerlilik süresi içinde tüm Schengen ülkelerine gidebilirsin; ancak ana varış noktan Romanya olmalı."
+    },
+    {
+      "soru": "Romanya hâlâ Schengen dışında mı?",
+      "cevap": "Hayır. Romanya 31 Mart 2024'te hava ve deniz sınırlarında, 1 Ocak 2025'te kara sınırlarında da Schengen'e tam olarak katıldı. Romanya'da geçirdiğin günler 180 günde 90 gün hesabına dahil."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Romanya ülke sayfası",
+      "url": "https://www.mfa.gov.tr/romanya.tr.mfa"
+    },
+    {
+      "ad": "Romanya Dışişleri eViza portalı",
+      "url": "https://eviza.mae.ro/"
+    },
+    {
+      "ad": "AB Konsolosluk Koruma: Romanya'nın Türkiye temsilciliği",
+      "url": "https://consular-protection.ec.europa.eu/representation-offices/romania-ro-representation-turkey-tr-0_en"
+    },
+    {
+      "ad": "AB Türkiye Delegasyonu: Türk vatandaşları için daha elverişli Schengen vize kuralları",
+      "url": "https://www.eeas.europa.eu/delegations/t%C3%BCrkiye/schengen-vizesine-ba%C5%9Fvuran-t%C3%BCrk-vatanda%C5%9Flar%C4%B1-i%C3%A7in-daha-elveri%C5%9Fli-vize-kurallar%C4%B1_tr"
+    },
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

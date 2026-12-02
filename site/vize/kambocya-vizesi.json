@@ -1,0 +1,77 @@
+{
+  "slug": "kambocya-vizesi",
+  "ulke": "Kamboçya",
+  "ulke_en": "Cambodia",
+  "iso": "KH",
+  "bolge": "Asya",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "e-vize",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Kamboçya Vizesi 2026: E-Vize, Kapıda Vize ve Ücretler",
+  "seo_aciklama": "Kamboçya vizesi nasıl alınır? 30 USD turistik e-vize, 30 gün kalış, kapıda vize seçeneği, zorunlu e-Arrival formu ve Tayland sınır kapılarındaki son durum.",
+  "ozet": "Kamboçya'ya vizeyle giriliyor; en pratik yol resmi e-vize portalından 30 günlük turistik e-vize almak. Dışişleri'ne göre sınır kapılarında da 30 günlük turistik vize veriliyor ve Türkiye'deki fahri konsolosluk da vize düzenleyebiliyor. Tüm yolcuların ayrıca ücretsiz e-Arrival formunu doldurması gerekiyor.",
+  "hizli": {
+    "vize_tipi": "Turistik e-vize (T tipi), kapıda vize",
+    "kalis": "30 gün, bir kez 30 gün uzatılabilir",
+    "islem_suresi": "Genellikle birkaç iş günü",
+    "ucret": "Turistik e-vize 30 USD",
+    "basvuru": "Çevrim içi (evisa.gov.kh) ya da varışta",
+    "en_erken_basvuru": "E-vize verildikten sonra 3 ay içinde giriş yapılmalı"
+  },
+  "surec": [
+    { "baslik": "Resmi e-vize portalından başvur", "metin": "evisa.gov.kh üzerinden turistik (T) e-vize formunu doldur; pasaport taraması ve vesikalık fotoğrafını yükle." },
+    { "baslik": "Ücreti öde", "metin": "Turistik e-vize harcı 30 USD; ödeme kartla yapılır. Aracı sitelerin hizmet bedeli ayrıca eklenir." },
+    { "baslik": "E-vizeyi yazdır", "metin": "Onaylanan e-vizenin çıktısını al. Vize verildiği tarihten itibaren 3 ay içinde Kamboçya'ya girmen gerekir." },
+    { "baslik": "e-Arrival formunu doldur", "metin": "Varıştan önce ücretsiz e-Arrival (geliş) formunu doldur; vize ve geliş sistemleri tek platformda birleştirildi." },
+    { "baslik": "Girişte pasaport kontrolünden geç", "metin": "Kalış süren 30 gün. Daha uzun kalacaksan ülke içinden bir kez 30 gün uzatma başvurusu yapabilirsin." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "Pasaport: girişten itibaren en az 6 ay geçerli",
+      "Dijital vesikalık fotoğraf",
+      "E-vize çıktısı ya da kapıda vize için 1 fotoğraf ve nakit USD",
+      "Doldurulmuş e-Arrival formu",
+      "Dönüş ya da devam bileti ve konaklama bilgisi"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Kamboçya resmi e-vize portalı",
+    "url": "https://www.evisa.gov.kh/",
+    "merkezler": ["Çevrim içi", "Varış havalimanları ve sınır kapıları"],
+    "not": "Randevu gerekmez. Ekim 2026 itibarıyla Tayland sınırındaki Poipet ve Cham Yeam kapılarının e-vizeli girişe kapalı olduğu bildiriliyor; Tayland'dan geçeceksen uçakla girmeyi değerlendir ve yola çıkmadan kapı durumunu kontrol et."
+  },
+  "ucretler": [
+    { "kalem": "Turistik e-vize (T)", "tutar": "30 USD", "not": "1 Ocak 2025'ten beri (önceden 36 USD)" },
+    { "kalem": "Ticari / sıradan e-vize (E)", "tutar": "35 USD", "not": "" },
+    { "kalem": "e-Arrival formu", "tutar": "Ücretsiz", "not": "" }
+  ],
+  "vize_turleri": [
+    { "ad": "Turistik (T)", "aciklama": "30 gün, tek giriş; bir kez 30 gün uzatılabilir." },
+    { "ad": "Sıradan / ticari (E)", "aciklama": "İş ve uzun kalış amaçlı; ülke içinde farklı uzatma seçenekleri var." },
+    { "ad": "Kapıda vize", "aciklama": "Dışişleri'ne göre sınır kapılarında 30 günlük turistik vize veriliyor. Kuyrukta beklememek için e-vize daha pratik." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Hayır",
+    "metin": "Turistik vize 30 gün ve tek girişli. Ülkede bir kez 30 gün uzatılabiliyor. Uzun kalış için E tipi vize alınıp ülke içinde uzatma yapılıyor; 1 yıllık turistik vize yok."
+  },
+  "ipuclari": [
+    "Angkor Wat için ayrıca giriş bileti alman gerekiyor; vize ücretine dahil değil.",
+    "Tayland'dan kara yoluyla geçeceksen sınır kapılarının durumunu yola çıkmadan kontrol et.",
+    "E-Arrival formunu unutma; vizesiz uyruklar dahil herkes için zorunlu.",
+    "Vietnam ve Laos ile birlikte gezeceksen her ülkenin vizesini ayrı al; çok girişli Vietnam e-vizesi rotayı kolaylaştırır."
+  ],
+  "sss": [
+    { "soru": "Kamboçya vizesi kapıda alınır mı?", "cevap": "Dışişleri'ne göre sınır kapılarında 30 günlük turistik vize veriliyor. Yine de e-vizeyle gitmek daha hızlı ve kesin." },
+    { "soru": "Kamboçya e-vize ücreti ne kadar?", "cevap": "Turistik e-vize resmi portalda 30 USD. Aracı siteler bunun üzerine hizmet bedeli ekler." },
+    { "soru": "Kamboçya'da kaç gün kalabilirim?", "cevap": "Turistik vizeyle 30 gün; ülke içinden bir kez 30 gün uzatabilirsin." },
+    { "soru": "e-Arrival formu zorunlu mu?", "cevap": "Evet, varıştan önce herkes doldurmalı; ücretsiz." }
+  ],
+  "kaynaklar": [
+    { "ad": "Kamboçya resmi e-vize portalı", "url": "https://www.evisa.gov.kh/" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" },
+    { "ad": "KPMG Kamboçya: e-vize ücret indirimi (2025)", "url": "https://assets.kpmg.com/content/dam/kpmg/kh/pdf/technical-update/2025/tu-cambodia-e-visa-fee-reductions-and-streamlined-process-en.pdf" },
+    { "ad": "Issa Compass: Kamboçya e-vizesi 2026, sınır kapıları", "url": "https://www.issacompass.com/insights/cambodia-tourist-and-business-e-visa-2026-fees-border-closures-and-who-travels-v" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

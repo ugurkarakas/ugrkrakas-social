@@ -1,0 +1,76 @@
+{
+  "slug": "benin-vizesi",
+  "ulke": "Benin",
+  "ulke_en": "Benin",
+  "iso": "BJ",
+  "bolge": "Afrika",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "e-vize",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Benin Vizesi 2026: E-Vize Başvurusu, Ücret ve Süre",
+  "seo_aciklama": "Benin e-vizesi nasıl alınır? evisa.bj üzerinden başvuru, 30 ve 90 günlük vize ücretleri, işlem süresi, gerekli belgeler ve sarı humma aşısı bilgisi.",
+  "ozet": "Benin'e gitmek için vize gerekiyor ve en kolay yol resmi e-vize portalı evisa.bj. Başvuruyu girişten en az 7, en fazla 90 gün önce çevrim içi yaparsın; sonuç genellikle birkaç saat ile 4 gün içinde e-postana gelir.",
+  "hizli": {
+    "vize_tipi": "E-vize (turistik ve ticari)",
+    "kalis": "30 gün ya da 90 gün (seçtiğin vizeye göre)",
+    "islem_suresi": "1 saat ile 96 saat arası",
+    "ucret": "50 € (30 gün, tek giriş)",
+    "basvuru": "Çevrim içi, evisa.bj",
+    "en_erken_basvuru": "Girişten en fazla 90 gün önce, en geç 7 gün önce"
+  },
+  "surec": [
+    { "baslik": "Vize türünü seç", "metin": "evisa.bj üzerinden 30 gün tek giriş, 30 gün çok giriş ya da 90 gün çok giriş seçeneklerinden birini seç. Vizenin geçerliliği formda yazdığın giriş tarihinden başlar." },
+    { "baslik": "Formu doldur", "metin": "Pasaport bilgilerini, e-posta adresini ve seyahat bilgilerini gir. Pasaport numarası ve son geçerlilik tarihinin birebir doğru olduğundan emin ol; ödeme iade edilmez." },
+    { "baslik": "Kartla öde", "metin": "Ödeme yalnızca 3D Secure (3DS 2) destekli kartla yapılabiliyor. Kartının internet alışverişine açık olduğunu önceden kontrol et." },
+    { "baslik": "E-vizeyi indir ve yazdır", "metin": "Onaylanan e-vize e-postana gelir. Çıktısını al, telefonda da bir kopyası dursun; havayolu check-in sırasında isteyebilir." },
+    { "baslik": "Sarı humma aşı kartınla yola çık", "metin": "Girişte uluslararası sarı humma aşı kartı istenebilir. Aşıyı seyahatten en az 10 gün önce Hudut ve Sahiller Sağlık Genel Müdürlüğü merkezlerinde yaptır." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "Girişten sonra en az 6 ay geçerli pasaport",
+      "Pasaport bilgi sayfasının taranmış kopyası",
+      "Gidiş-dönüş uçak rezervasyonu ve konaklama bilgisi",
+      "Uluslararası sarı humma aşı kartı",
+      "3D Secure destekli banka ya da kredi kartı"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Benin e-vize portalı (resmi)",
+    "url": "https://evisa.bj",
+    "merkezler": ["Çevrim içi"],
+    "not": "Randevu gerekmez. Arama motorlarında çıkan ücretli aracı sitelere dikkat et; resmi portal evisa.bj."
+  },
+  "ucretler": [
+    { "kalem": "E-vize, 30 gün tek giriş", "tutar": "50 €", "not": "Ret ya da hata durumunda iade edilmez" },
+    { "kalem": "E-vize, 30 gün çok giriş", "tutar": "75 €", "not": "" },
+    { "kalem": "E-vize, 90 gün çok giriş", "tutar": "100 €", "not": "" },
+    { "kalem": "Büyükelçilik üzerinden başvuru", "tutar": "60 € / 85 € / 110 €", "not": "Aynı vize türleri için; e-vize daha ucuz" }
+  ],
+  "vize_turleri": [
+    { "ad": "30 gün tek giriş", "aciklama": "Kısa turistik ya da iş seyahatleri için en yaygın seçenek." },
+    { "ad": "30 gün çok giriş", "aciklama": "Togo, Nijerya gibi komşu ülkelere geçip Benin'e geri dönecekler için." },
+    { "ad": "90 gün çok giriş", "aciklama": "Daha uzun kalışlar ve sık giriş çıkış için." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Mümkün",
+    "metin": "E-vize ile alınabilecek en uzun seçenek 90 günlük çok girişli vize. Daha uzun kalış, çalışma ya da oturum için Benin Göç İdaresi (DEI) üzerinden ayrı süreç gerekiyor."
+  },
+  "ipuclari": [
+    "Başvuruyu son güne bırakma; portal girişten en az 7 gün önce başvuru yapılmasını istiyor.",
+    "Togo ya da Nijerya'ya da geçeceksen tek giriş yerine çok girişli vizeyi seç.",
+    "Benin'in güney kıyısı dışında, özellikle kuzeydeki milli park ve sınır bölgelerine gitmeden önce güncel güvenlik durumunu kontrol et."
+  ],
+  "sss": [
+    { "soru": "Benin vizesi kaç günde çıkar?", "cevap": "Resmi portala göre işlem 1 saat ile 96 saat arasında sürebiliyor. Yine de en az bir hafta önceden başvurmak gerekiyor." },
+    { "soru": "Benin e-vize ücreti ne kadar?", "cevap": "30 gün tek giriş 50 €, 30 gün çok giriş 75 €, 90 gün çok giriş 100 €. Ücret iade edilmiyor." },
+    { "soru": "Benin'e kapıda vize var mı?", "cevap": "T.C. Dışişleri bu konuda kapıda vize bilgisi vermiyor. Sorun yaşamamak için seyahat öncesinde e-vize al." },
+    { "soru": "Benin için sarı humma aşısı gerekli mi?", "cevap": "Evet, girişte sarı humma aşı kartı istenebiliyor. Aşıyı yola çıkmadan en az 10 gün önce yaptır." }
+  ],
+  "kaynaklar": [
+    { "ad": "Benin e-vize portalı: Sıkça sorulan sorular (resmi)", "url": "https://evisa.bj/faqs" },
+    { "ad": "Benin e-vize portalı: Vize ücretleri (resmi)", "url": "https://evisa.bj/articles/costs-of-entry-visas-to-benin/8c948600-ca08-443e-bac9-33aae6583b54" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

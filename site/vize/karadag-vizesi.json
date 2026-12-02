@@ -1,0 +1,84 @@
+{
+  "slug": "karadag-vizesi",
+  "ulke": "Karadağ",
+  "ulke_en": "Montenegro",
+  "iso": "ME",
+  "bolge": "Avrupa",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Karadağ Vizesi 2026: Yeni Kural, Muafiyetler, Ücret, Evrak",
+  "seo_aciklama": "Karadağ 1 Kasım 2026'dan beri Türklerden vize istiyor. Schengen, ABD, İngiltere vizesiyle 30 gün vizesiz giriş, VFS başvurusu, 35 € harç ve gerekli evraklar.",
+  "ozet": "Karadağ, AB vize politikasına uyum kapsamında 1 Kasım 2026'dan itibaren bordo pasaportlu Türk vatandaşlarından vize istiyor. Geçerli Schengen, ABD, İngiltere, İrlanda, Kanada, Avustralya, Japonya ya da Yeni Zelanda vizen veya oturum iznin varsa 30 güne kadar vizesiz girebilirsin. Yoksa Ankara ya da İstanbul'daki VFS Global merkezlerinden C tipi vizeye başvurursun.",
+  "hizli": {
+    "vize_tipi": "Karadağ C tipi kısa süreli vize (ulusal)",
+    "kalis": "180 günde en fazla 90 gün; muafiyetle girişte 30 gün",
+    "islem_suresi": "Genellikle 10 gün; inceleme gerekirse 30, ek belge istenirse 60 güne kadar",
+    "ucret": "35 € harç + VFS hizmet bedeli",
+    "basvuru": "VFS Global (Ankara, İstanbul) ya da Karadağ temsilcilikleri",
+    "en_erken_basvuru": ""
+  },
+  "surec": [
+    { "baslik": "Muafiyetin var mı, kontrol et", "metin": "Pasaportunda geçerli bir Schengen, ABD, İngiltere, İrlanda, Kanada, Avustralya, Japonya ya da Yeni Zelanda vizesi veya bu ülkelerden oturum iznin varsa vize almadan 30 güne kadar kalabilirsin. Kalışın, o vizenin bitiş tarihini aşamaz." },
+    { "baslik": "Evrakları hazırla", "metin": "Muafiyetin yoksa C tipi vize için başvuru formu, fotoğraf, seyahat sağlık sigortası, konaklama ve günlük en az 50 € üzerinden maddi yeterlilik belgelerini hazırla." },
+    { "baslik": "VFS Global'den randevu al", "metin": "Başvurular Karadağ'ın Türkiye'deki temsilciliklerine ya da Ankara ve İstanbul'daki VFS Global merkezlerine yapılıyor. Başvuruyu şahsen vermen gerekiyor." },
+    { "baslik": "Başvurunu teslim et ve harcı öde", "metin": "Randevu günü evraklarını ver, 35 € harcı ve VFS hizmet bedelini öde." },
+    { "baslik": "Kararı bekle", "metin": "Karar kural olarak 10 gün içinde çıkar; ek inceleme gerekirse 30, ek belge istenirse 60 güne kadar uzayabilir." }
+  ],
+  "evraklar": [
+    { "grup": "Herkes için", "liste": [
+      "Pasaport: son 10 yıl içinde verilmiş, ayrılış tarihinden sonra en az 3 ay geçerli, en az 2 boş sayfa",
+      "Doldurulmuş ve imzalı başvuru formu",
+      "1 adet renkli fotoğraf (35x45 mm)",
+      "Seyahatin amacını gösteren belge (davet ya da garanti mektubu, otel rezervasyonu)",
+      "Maddi yeterlilik: kalınacak her gün için en az 50 € (banka dökümü)",
+      "Seyahat sağlık sigortası",
+      "Gidiş-dönüş bilet rezervasyonu"
+    ] },
+    { "grup": "Muafiyetle girenler (vize almadan)", "liste": [
+      "Geçerli Schengen, ABD, İngiltere, İrlanda, Kanada, Avustralya, Japonya ya da Yeni Zelanda vizesi veya oturum izni",
+      "Sınırda istenebilecek otel rezervasyonu, dönüş bileti ve yeterli para"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "VFS Global",
+    "url": "https://www.gov.me/en/article/montenegro-fully-aligns-its-visa-policy-with-the-european-union-citizens-of-numerous-countries-can-now-apply-for-a-montenegrin-visa",
+    "merkezler": ["Ankara", "İstanbul"],
+    "not": "Karadağ Dışişleri, Türkiye'deki VFS Global vize başvuru merkezinin faaliyette olduğunu duyurdu; randevu için VFS Global'in Türkiye sitesinde Karadağ'ı seç. Karadağ henüz e-vize ya da kapıda vize vermiyor; e-vize sistemi ileride planlanıyor."
+  },
+  "ucretler": [
+    { "kalem": "C tipi vize harcı (yetişkin)", "tutar": "35 €", "not": "VFS'nin diğer ülkelerdeki Karadağ sayfalarında da aynı tutar; Türkiye için güncel tutarı VFS'den teyit et" },
+    { "kalem": "C tipi vize harcı (14 yaş altı)", "tutar": "Yaklaşık 17,50 €", "not": "" },
+    { "kalem": "VFS hizmet bedeli", "tutar": "Ayrıca alınır", "not": "Güncel tutar VFS sitesinde" }
+  ],
+  "vize_turleri": [
+    { "ad": "C tipi kısa süreli vize", "aciklama": "Turizm, aile ziyareti ve kısa iş seyahatleri için; 180 günde en fazla 90 gün. Tek ya da çok girişli verilebilir." },
+    { "ad": "Muafiyetle giriş", "aciklama": "Geçerli Schengen, ABD, İngiltere, İrlanda, Kanada, Avustralya, Japonya ya da Yeni Zelanda vizesi veya oturum izniyle 30 güne kadar vizesiz kalış." },
+    { "ad": "D tipi uzun süreli vize", "aciklama": "Çalışma, iş ya da dijital göçebe gibi amaçlarla 90 günü aşan kalışlar için." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Mümkün",
+    "metin": "Karadağ C tipi vizeyi çok girişli olarak da verebiliyor, ama uygulama yeni başladığı için Türk vatandaşlarına hangi koşulda ve ne kadar süreli vize verileceği henüz netleşmedi. Pratikte en kolay yol, çok girişli bir Schengen, İngiltere ya da ABD vizesiyle muafiyetten yararlanmak: bu vize geçerli olduğu sürece her girişte 30 güne kadar kalabilirsin."
+  },
+  "ipuclari": [
+    "Muafiyetle gireceksen dayanak vizenin bitiş tarihine dikkat et; 30 günlük kalışın o tarihi aşamaz.",
+    "Sınırda otel rezervasyonu, dönüş bileti ve yeterli para (günlük 50 € ölçüsü) gösterebilecek durumda ol.",
+    "Uygulama 1 Kasım 2026'da başladı; yaz sezonu için başvuruyu erken planla ve kuralları seyahatten hemen önce tekrar kontrol et."
+  ],
+  "sss": [
+    { "soru": "Karadağ Türklerden vize istiyor mu?", "cevap": "Evet. 1 Kasım 2026'dan itibaren bordo (umuma mahsus) pasaport sahibi Türk vatandaşları Karadağ'a vizeyle giriyor. Yeşil, gri ve siyah pasaport sahipleri muaf." },
+    { "soru": "Schengen vizesiyle Karadağ'a girebilir miyim?", "cevap": "Evet. Geçerli bir Schengen, ABD, İngiltere ya da İrlanda vizen (veya Kanada, Avustralya, Japonya, Yeni Zelanda vizen ya da bu ülkelerden oturum iznin) varsa 30 güne kadar vizesiz kalabilirsin; kalışın vizenin bitiş tarihini geçemez." },
+    { "soru": "Karadağ vizesi nereden alınır?", "cevap": "Ankara ve İstanbul'daki VFS Global merkezlerinden ya da Karadağ'ın Ankara Büyükelçiliği ve İstanbul Başkonsolosluğu üzerinden. E-vize ve kapıda vize yok." },
+    { "soru": "Karadağ vize ücreti ne kadar?", "cevap": "Yetişkinler için 35 € harç, buna VFS hizmet bedeli eklenir." }
+  ],
+  "kaynaklar": [
+    { "ad": "Karadağ Hükümeti: Vize politikasının AB ile uyumu (27 Temmuz 2026)", "url": "https://www.gov.me/en/article/montenegro-fully-aligns-its-visa-policy-with-the-european-union-citizens-of-numerous-countries-can-now-apply-for-a-montenegrin-visa" },
+    { "ad": "Karadağ Hükümeti: Vizeler", "url": "https://www.gov.me/en/article/visas" },
+    { "ad": "Karadağ'ın Türkiye temsilcilikleri", "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/turkey" },
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" },
+    { "ad": "VFS Global: Karadağ vize bilgileri ve ücretler (örnek ülke sayfası)", "url": "https://www.vfsglobal.com/one-pager/montenegro/india/english/index.html" },
+    { "ad": "Euronews: Karadağ 1 Kasım'dan itibaren vize uygulayacak", "url": "https://tr.euronews.com/2026/09/26/karadag-ab-uyelik-sureci-kapsaminda-turk-vatandaslarina-1-kasimdan-itibaren-vize-uygulayac" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

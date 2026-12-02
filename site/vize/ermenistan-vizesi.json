@@ -1,0 +1,131 @@
+{
+  "slug": "ermenistan-vizesi",
+  "ulke": "Ermenistan",
+  "ulke_en": "Armenia",
+  "iso": "AM",
+  "bolge": "Asya",
+  "grup": "yok",
+  "populer": false,
+  "vize_sekli": "e-vize",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Ermenistan Vizesi 2026: E-Vize, Ücret ve Sınır Durumu",
+  "seo_aciklama": "Ermenistan vizesi nasıl alınır? evisa.mfa.am üzerinden e-vize, 21 gün 3.000 AMD, 120 gün 15.000 AMD, işlem süresi ve kapalı kara sınırının son durumu.",
+  "ozet": "Ermenistan umuma mahsus pasaport sahiplerinden vize istiyor; Dışişleri yola çıkmadan vize ya da e-vize alınmasını öneriyor. E-vize resmi portal evisa.mfa.am üzerinden alınıyor ve genellikle 3 iş gününde çıkıyor. Türkiye ile kara sınırı Aralık 2026 itibarıyla hâlâ kapalı; giriş uçakla ya da Gürcistan üzerinden yapılıyor.",
+  "hizli": {
+    "vize_tipi": "E-vize (21 ya da 120 gün)",
+    "kalis": "21 ya da 120 gün",
+    "islem_suresi": "Genellikle 3 iş günü, yoğunlukta 5 iş günü",
+    "ucret": "21 gün 3.000 AMD, 120 gün 15.000 AMD",
+    "basvuru": "Çevrim içi, evisa.mfa.am",
+    "en_erken_basvuru": "En az 1 hafta önce"
+  },
+  "surec": [
+    {
+      "baslik": "Resmi portala gir",
+      "metin": "Başvuruyu Ermenistan Dışişleri'nin e-vize portalı evisa.mfa.am üzerinden yap."
+    },
+    {
+      "baslik": "Kalış süresini seç",
+      "metin": "21 günlük ya da 120 günlük tek girişli e-vizeden birini seç."
+    },
+    {
+      "baslik": "Belgeleri yükle ve öde",
+      "metin": "Pasaport taraması ve fotoğrafını yükle, ücreti kartla öde."
+    },
+    {
+      "baslik": "E-vizeyi yazdır",
+      "metin": "Onaylanan e-vizenin çıktısını girişte göster. Sınır kapısındaki memur nihai kararı verir."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "Herkes için",
+      "liste": [
+        "Pasaport: en az 6 ay geçerli",
+        "Dijital vesikalık fotoğraf",
+        "E-vize çıktısı",
+        "Dönüş bileti ve konaklama bilgisi"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "Ermenistan Dışişleri Bakanlığı e-vize portalı",
+    "url": "https://evisa.mfa.am",
+    "merkezler": [
+      "Çevrim içi"
+    ],
+    "not": "Ermenistan'ın Türkiye'de temsilciliği bulunmuyor. Bazı kaynaklar Yerevan Zvartnots Havalimanı'nda kapıda vize verildiğini söylese de Dışişleri yola çıkmadan vize ya da e-vize alınmasını istiyor."
+  },
+  "ucretler": [
+    {
+      "kalem": "E-vize 21 gün (tek giriş)",
+      "tutar": "3.000 AMD",
+      "not": ""
+    },
+    {
+      "kalem": "E-vize 120 gün (tek giriş)",
+      "tutar": "15.000 AMD",
+      "not": ""
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "E-vize 21 gün",
+      "aciklama": "Kısa turistik geziler için."
+    },
+    {
+      "ad": "E-vize 120 gün",
+      "aciklama": "Uzun kalışlar için; Ermenistan vizeleri 60 gün daha uzatılabiliyor."
+    },
+    {
+      "ad": "Diplomatik, hususi, hizmet pasaportu",
+      "aciklama": "1 Ocak 2026'dan beri bu pasaportlara ücretsiz e-vize uygulanıyor; umuma mahsus pasaportta değişiklik yok."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Hayır",
+    "metin": "Ermenistan vizeleri en fazla 120 gün için veriliyor ve 60 gün daha uzatılabiliyor. 1 yıllık turist vizesi yok."
+  },
+  "ipuclari": [
+    "İstanbul ile Erivan arasında doğrudan uçuşlar var; kara yoluyla gideceksen Gürcistan üzerinden geçmen gerekiyor.",
+    "Margara/Alican kara kapısının açılması için hazırlıkların tamamlandığı açıklandı ama Aralık 2026 itibarıyla kapı açılmadı; yola çıkmadan son durumu kontrol et.",
+    "E-vize başvurusunda ödeme yapmadan önce adresin evisa.mfa.am olduğundan emin ol."
+  ],
+  "sss": [
+    {
+      "soru": "Ermenistan Türklerden vize istiyor mu?",
+      "cevap": "Evet. Umuma mahsus pasaport sahipleri vizeye tabi; e-vize çevrim içi alınabiliyor."
+    },
+    {
+      "soru": "Ermenistan e-vize ücreti ne kadar?",
+      "cevap": "21 günlük e-vize 3.000 AMD, 120 günlük e-vize 15.000 AMD."
+    },
+    {
+      "soru": "Türkiye-Ermenistan sınırı açık mı?",
+      "cevap": "Aralık 2026 itibarıyla kara sınırı kapalı. Türkiye hazırlıkların tamamlandığını açıkladı ama açılış tarihi belli değil."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Ermenistan Dışişleri Bakanlığı: yabancılar için vize koşulları (resmi)",
+      "url": "https://www.mfa.am/en/visa/"
+    },
+    {
+      "ad": "Ermenistan Dışişleri: Ermenistan-Türkiye vize kolaylığı (29 Aralık 2025)",
+      "url": "https://www.mfa.am/en/press-releases/2025/12/29/Armenia_Turkiye/13710"
+    },
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"
+    },
+    {
+      "ad": "Hürriyet Daily News: Ermenistan sınır kapıları için hazırlıklar tamamlandı (Kasım 2026)",
+      "url": "https://www.hurriyetdailynews.com/turkiye-says-preparations-complete-to-reopen-border-crossings-with-armenia-229283"
+    },
+    {
+      "ad": "Allianz Türkiye: Ermenistan vize rehberi (ücretler)",
+      "url": "https://www.allianz.com.tr/tr_TR/seninle-guzel/vize-rehberi/ermenistan-vize-rehberi.html"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}

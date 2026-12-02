@@ -1,0 +1,95 @@
+{
+  "slug": "misir-vizesi",
+  "ulke": "Mısır",
+  "ulke_en": "Egypt",
+  "iso": "EG",
+  "bolge": "Afrika",
+  "grup": "yok",
+  "populer": true,
+  "vize_sekli": "kapida",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Mısır Vizesi 2026: Kapıda Vize, Ücret, Sina Damgası",
+  "seo_aciklama": "Mısır'a Türk vatandaşı olarak nasıl girilir? Havalimanında 30 USD kapıda vize, Şarm el-Şeyh için ücretsiz Sina damgası, 2027 zammı ve konsolosluk başvurusu.",
+  "ozet": "Türk vatandaşları Mısır'a vizeyle giriyor, ama vizeyi önceden almak zorunda değilsin: havalimanında ve diğer sınır kapılarında tek girişli turist vizesi satın alabilirsin. Kapıda vize 2026 boyunca 30 USD; yalnızca Güney Sina'da (Şarm el-Şeyh, Dahab, Taba) kalacaksan 15 günlük ücretsiz Sina damgasıyla da girebilirsin. Çok girişli ya da uzun süreli vize için Ankara Büyükelçiliği veya İstanbul Başkonsolosluğu'na başvurulur.",
+  "hizli": {
+    "vize_tipi": "Kapıda turist vizesi (tek giriş); Güney Sina için ücretsiz Sina damgası",
+    "kalis": "30 gün (Sina damgasında 15 gün, yalnızca Güney Sina)",
+    "islem_suresi": "Havalimanında birkaç dakika",
+    "ucret": "30 USD (1 Ocak 2027'den itibaren 33 USD bekleniyor)",
+    "basvuru": "Varışta havalimanı banka gişesi; çok girişli vize için Ankara Büyükelçiliği / İstanbul Başkonsolosluğu",
+    "en_erken_basvuru": "Kapıda vizede ön başvuru yok; konsolosluk için seyahatten 3-4 hafta önce"
+  },
+  "surec": [
+    { "baslik": "Rotanı belirle", "metin": "Yalnızca Şarm el-Şeyh, Dahab, Nuveyba, Taba ya da Aziz Katerina gibi Güney Sina bölgesinde kalacaksan ücretsiz Sina damgası yeterli olabilir. Kahire, Luksor, Asvan, Hurgada gibi yerlere gideceksen normal turist vizesi alırsın." },
+    { "baslik": "Pasaportunu kontrol et", "metin": "Pasaportunun Mısır'a girişten itibaren en az 6 ay geçerli olması gerekiyor. Çocukların da kendi pasaportu olmalı; her biri için ayrı vize ücreti ödenir." },
+    { "baslik": "Nakit dolar hazırla", "metin": "Kapıda vize havalimanındaki resmi banka gişelerinde, pasaport kontrolünden önce satılıyor. Ödeme nakit; ABD doları en kolayı, euro ve sterlin de kabul ediliyor. Yıpranmış ya da yırtık banknotlar geri çevrilebilir, tam para götür." },
+    { "baslik": "Vize etiketini al", "metin": "Gişeden vize pulunu (etiket) satın al, pasaportuna yapıştır ve pasaport kontrolüne geç. Kahire Havalimanı'nda 1 Ağustos 2026'dan beri QR kodlu dijital kapıda vize de var; buna 6 USD hizmet bedeli ekleniyor ve yalnızca Visa/Mastercard geçiyor." },
+    { "baslik": "Sina damgası istiyorsan belirt", "metin": "Şarm el-Şeyh gibi Güney Sina havalimanlarına inip yalnızca bölgede kalacaksan pasaport memuruna Sina'da kalacağını söyle; ücretsiz damga basılır. Bu damgayla Sina dışına çıkamazsın ve süre uzatılamaz." },
+    { "baslik": "Çok girişli vize gerekiyorsa konsolosluğa başvur", "metin": "İş seyahati, birden fazla giriş ya da 30 günü aşan kalış planlıyorsan Mısır'ın Ankara Büyükelçiliği veya İstanbul Başkonsolosluğu'na başvurman gerekir. Evrak listesi ve harç için başvurudan önce temsilcilikle görüş." }
+  ],
+  "evraklar": [
+    { "grup": "Kapıda vize için", "liste": [
+      "Girişten itibaren en az 6 ay geçerli pasaport",
+      "Vize ücreti için nakit (tercihen ABD doları, tam para)",
+      "Dönüş ya da devam bileti (bazı havalimanlarında soruluyor)",
+      "Otel rezervasyonu ya da kalacağın adres"
+    ] },
+    { "grup": "Konsolosluk başvurusu için (çok girişli / uzun süreli)", "liste": [
+      "En az 6 ay geçerli pasaport ve fotokopisi",
+      "Doldurulmuş vize başvuru formu",
+      "2 adet beyaz fonlu biyometrik fotoğraf",
+      "Uçak rezervasyonu",
+      "Otel rezervasyonu ya da davet mektubu",
+      "Seyahat sağlık sigortası",
+      "Son 3 aylık banka hesap dökümü",
+      "Nüfus cüzdanı fotokopisi",
+      "İş seyahatinde Mısır'daki firmanın davet yazısı"
+    ] }
+  ],
+  "randevu": {
+    "kurum": "Randevu yok (kapıda vize); konsolosluk için Mısır Ankara Büyükelçiliği / İstanbul Başkonsolosluğu",
+    "url": "https://www.visa2egypt.gov.eg/",
+    "merkezler": ["Havalimanları ve sınır kapıları", "Ankara (Büyükelçilik)", "İstanbul (Başkonsolosluk)"],
+    "not": "Mısır'ın resmi e-vize portalı visa2egypt.gov.eg, ancak bu portalın uygun ülkeler listesinde Türkiye görünmüyor; Türk vatandaşları için pratik yol kapıda vize. Havalimanında ve internette resmi fiyatın üstünde vize satan aracılar var; vizeyi yalnızca banka gişesinden ya da resmi portaldan al."
+  },
+  "ucretler": [
+    { "kalem": "Kapıda turist vizesi (tek giriş, 30 gün)", "tutar": "30 USD", "not": "1 Mart 2026'dan beri; 1 Ocak 2027'den itibaren 33 USD olması bekleniyor" },
+    { "kalem": "Dijital kapıda vize (yalnızca Kahire Havalimanı)", "tutar": "36 USD", "not": "30 USD vize + 6 USD QR hizmet bedeli; kartla ödenir" },
+    { "kalem": "Sina damgası (yalnızca Güney Sina, 15 gün)", "tutar": "Ücretsiz", "not": "Sina dışına çıkılamaz" },
+    { "kalem": "Konsolosluk vizesi (çok girişli vb.)", "tutar": "Temsilciliğe sor", "not": "Tutar vize türüne göre değişiyor" }
+  ],
+  "vize_turleri": [
+    { "ad": "Kapıda turist vizesi", "aciklama": "Havalimanı ve sınır kapılarında alınan tek girişli, 30 günlük vize. Türk vatandaşlarının en çok kullandığı yol." },
+    { "ad": "Sina damgası", "aciklama": "Güney Sina havalimanlarından (Şarm el-Şeyh, Taba, Aziz Katerina) girip yalnızca bölgede kalanlar için 15 günlük ücretsiz giriş izni." },
+    { "ad": "Konsolosluk vizesi", "aciklama": "Çok girişli turist vizesi, iş vizesi ve diğer türler için Ankara Büyükelçiliği ya da İstanbul Başkonsolosluğu üzerinden alınan vize." },
+    { "ad": "E-vize", "aciklama": "visa2egypt.gov.eg üzerinden verilen elektronik vize; Türkiye şu an portalın uygun ülkeler listesinde görünmüyor." }
+  ],
+  "uzun_sureli": {
+    "cevap": "Mümkün",
+    "metin": "Kapıda verilen vize tek girişli ve 30 günlük. Çok girişli turist vizesi ya da daha uzun kalış için seyahatten önce Mısır temsilciliğine başvurman gerekiyor; kaç aylık ve kaç girişli vize verileceğine temsilcilik karar veriyor. Ülkedeyken süre uzatma işlemleri Mısır göç makamlarınca yapılıyor."
+  },
+  "ipuclari": [
+    "Şarm el-Şeyh tatilinde Kahire ya da Luksor turu alacaksan Sina damgası yetmez; inişte normal vizeyi al.",
+    "Vizeyi havalimanında yalnızca banka gişesinden al; resmi fiyatın üstünde \"vize hizmeti\" teklif eden kişilere para verme.",
+    "Yanına küçük ve temiz dolar banknotları al; bozuk ya da eski seri banknotlar kabul edilmeyebiliyor.",
+    "Ücretler 2026'da iki kez değişti ve 2027 başında yeni zam bekleniyor; uçmadan önce güncel tutarı kontrol et.",
+    "Ören yerleri çoğunlukla kartla ödeme alıyor, ama taksi ve bahşiş için yanında Mısır lirası bulundur."
+  ],
+  "sss": [
+    { "soru": "Türk vatandaşları Mısır'a vizesiz gidebilir mi?", "cevap": "Hayır, umuma mahsus pasaportla vize gerekiyor. Ancak vizeyi önceden almak zorunda değilsin; havalimanında ve sınır kapılarında kapıda vize alabilirsin." },
+    { "soru": "Mısır kapıda vize ücreti ne kadar?", "cevap": "1 Mart 2026'dan beri tek girişli kapıda vize 30 USD. Kahire Havalimanı'ndaki dijital kapıda vize 36 USD. 1 Ocak 2027'den itibaren tek girişli vizenin 33 USD olması bekleniyor." },
+    { "soru": "Şarm el-Şeyh'e gidenler vize ücreti öder mi?", "cevap": "Yalnızca Güney Sina'da kalacaksan ücretsiz Sina damgasıyla 15 güne kadar kalabilirsin. Bölge dışına çıkacaksan ya da daha uzun kalacaksan normal vizeyi alman gerekir." },
+    { "soru": "Hurgada'ya gidenler Sina damgası alabilir mi?", "cevap": "Hayır. Hurgada Kızıldeniz kıyısında ama Sina Yarımadası'nda değil; Hurgada'ya inen Türk vatandaşları kapıda turist vizesi alır." },
+    { "soru": "Mısır e-vizesine Türk vatandaşları başvurabilir mi?", "cevap": "Resmi portal visa2egypt.gov.eg'nin uygun ülkeler listesinde şu an Türkiye görünmüyor. Bu yüzden pratikte kapıda vize ya da konsolosluk vizesi kullanılıyor." },
+    { "soru": "Mısır'da kaç gün kalabilirim?", "cevap": "Kapıda vizeyle 30 gün, Sina damgasıyla 15 gün. Daha uzun kalmak istiyorsan önceden konsolosluktan uygun vizeyi almalı ya da ülkede göç makamlarından uzatma istemelisin." },
+    { "soru": "Mısır kapıda vize nakit mi ödeniyor?", "cevap": "Klasik kapıda vize banka gişesinde nakit ödeniyor (ABD doları, euro, sterlin). Yalnızca Kahire Havalimanı'ndaki dijital kapıda vize kartla ödenebiliyor." }
+  ],
+  "kaynaklar": [
+    { "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları", "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" },
+    { "ad": "Mısır İçişleri Bakanlığı resmi e-vize portalı", "url": "https://www.visa2egypt.gov.eg/" },
+    { "ad": "Pegasus: Mısır vize rehberi (2026-2027 ücretleri)", "url": "https://www.flypgs.com/vize-rehberi/misir" },
+    { "ad": "VisasNews: Mısır kapıda vize ücreti ve dijital kapıda vize", "url": "https://visasnews.com/?p=39028" },
+    { "ad": "Wego: Mısır vize ücretleri ve Sina damgası", "url": "https://blog.wego.com/egypt-visa-cost/" }
+  ],
+  "son_kontrol": "2026-12-02"
+}

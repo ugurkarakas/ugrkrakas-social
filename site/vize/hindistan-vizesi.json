@@ -1,0 +1,195 @@
+{
+  "slug": "hindistan-vizesi",
+  "ulke": "Hindistan",
+  "ulke_en": "India",
+  "iso": "IN",
+  "bolge": "Asya",
+  "grup": "yok",
+  "populer": true,
+  "vize_sekli": "konsolosluk",
+  "seyahat_uyarisi": "",
+  "seo_baslik": "Hindistan Vizesi 2026: Evraklar, Başvuru, Ücret, Süre",
+  "seo_aciklama": "Hindistan vizesi nasıl alınır? Türk vatandaşları e-vize alamıyor; İstanbul ve Ankara'da konsolosluk başvurusu, evraklar, USD ücret ve işlem süresi.",
+  "ozet": "Türk vatandaşları Hindistan'ın e-vize (e-Tourist, e-Business) programından yararlanamıyor; Türkiye uygun ülkeler listesinde yok. Vizeyi indianvisaonline.gov.in üzerinden form doldurup İstanbul Başkonsolosluğu ya da Ankara Büyükelçiliği'ne bizzat başvurarak alıyorsun. Türk vatandaşlarının başvurusu genellikle 1 iş gününde sonuçlanıyor.",
+  "hizli": {
+    "vize_tipi": "Turistik, ticari, tıbbi, konferans, giriş (X) vizesi",
+    "kalis": "Vizede yazan süre; konsolosluk belirler",
+    "islem_suresi": "Türk vatandaşları için genellikle 1 iş günü",
+    "ucret": "Turistik için yaklaşık 100 USD, nakit ve tam tutar",
+    "basvuru": "İstanbul Başkonsolosluğu ya da Ankara Büyükelçiliği (ikamet iline göre)",
+    "en_erken_basvuru": "En geç seyahatten 20 gün önce çevrim içi başvuru"
+  },
+  "surec": [
+    {
+      "baslik": "Hangi temsilciliğe bağlı olduğunu öğren",
+      "metin": "Aydın, Balıkesir, Bursa, Çanakkale, Denizli, Edirne, İstanbul, Kırklareli, Kocaeli, Manisa, Muğla, Sakarya, Tekirdağ ve Yalova'da oturuyorsan İstanbul Başkonsolosluğu'na; diğer tüm illerde Ankara Büyükelçiliği'ne başvurursun."
+    },
+    {
+      "baslik": "Çevrim içi formu doldur",
+      "metin": "indianvisaonline.gov.in üzerinden normal (regular) vize formunu doldur. Formun son sayfasında fotoğrafını yükle; fotoğrafı yüklenmemiş başvurular reddediliyor. El yazısı form kabul edilmiyor."
+    },
+    {
+      "baslik": "Randevu tarihini al",
+      "metin": "Formu tamamlayınca sistemden görüşme (teslim) tarihi seçersin. Tarih bulamazsan İstanbul için cons.istanbul@mea.gov.in adresine e-posta atabilirsin."
+    },
+    {
+      "baslik": "Evraklarını hazırla",
+      "metin": "Formun fotoğraf yapıştırılmış imzalı çıktısı, 2 fotoğraf, pasaport ve fotokopisi, e-Devlet'ten yerleşim yeri belgesi ve vize türüne göre ek belgeler."
+    },
+    {
+      "baslik": "Temsilcilikte başvurunu teslim et",
+      "metin": "Randevu günü bizzat git; biyometrik veri (parmak izi) alınır. Ücret yalnızca nakit ABD doları ile, tam tutar olarak ödenir; para üstü verilmeyebilir."
+    },
+    {
+      "baslik": "Pasaportunu teslim al",
+      "metin": "Türk vatandaşları ve Türkiye'de yerleşik kişilerin başvurusu genellikle 1 iş gününde sonuçlanıyor. İstanbul'da pasaport teslimi 16.30 ile 17.00 arasında yapılıyor."
+    },
+    {
+      "baslik": "Gerekirse özel izin al",
+      "metin": "Hindistan'ın bazı kuzeydoğu eyaletleri, Ladakh'ın bazı bölgeleri ve Andaman Adaları'nın bir kısmı gibi bölgeler için vizeye ek olarak koruma altındaki bölge izni (PAP/RAP) gerekebilir; rotanı buna göre planla."
+    }
+  ],
+  "evraklar": [
+    {
+      "grup": "Herkes için",
+      "liste": [
+        "Pasaport: Hindistan'dan çıkış tarihinden sonra en az 6 ay geçerli, karşılıklı 2 boş sayfası olan",
+        "Pasaportun ilk iki sayfasının fotokopisi",
+        "Çevrim içi formun fotoğraf yapıştırılmış, imzalı çıktısı",
+        "2 adet vesikalık fotoğraf (beyaz ya da açık fon)",
+        "Yerleşim yeri belgesi (e-Devlet)"
+      ]
+    },
+    {
+      "grup": "Turistik vize",
+      "liste": [
+        "Gidiş-dönüş uçak rezervasyonu",
+        "Otel rezervasyonu ya da seyahat planı",
+        "Gerekirse banka hesap dökümü ve çalışma belgesi"
+      ]
+    },
+    {
+      "grup": "Ticari ve konferans vizesi",
+      "liste": [
+        "Hindistan'daki şirketten davet mektubu",
+        "Çalıştığın şirketin görevlendirme yazısı",
+        "Konferans vizesinde organizatörün davet yazısı ve gerekli izinler"
+      ]
+    },
+    {
+      "grup": "Tıbbi vize",
+      "liste": [
+        "Hindistan'daki hastaneden tedavi yazısı",
+        "Türkiye'deki doktorundan sevk ya da rapor"
+      ]
+    }
+  ],
+  "randevu": {
+    "kurum": "Hindistan İstanbul Başkonsolosluğu / Ankara Büyükelçiliği",
+    "url": "https://www.cgiistanbul.gov.in/page/visa-guidelines-and-processing-time/",
+    "merkezler": [
+      "İstanbul",
+      "Ankara"
+    ],
+    "not": "Aracı kurum yok; başvuru doğrudan temsilciliğe yapılıyor. İstanbul'da vize kabulü 09.30 ile 12.00 arasında. Randevu bulamazsan cons.istanbul@mea.gov.in adresine yazabilirsin."
+  },
+  "ucretler": [
+    {
+      "kalem": "Turistik vize",
+      "tutar": "Yaklaşık 103 USD",
+      "not": "Nakit ABD doları, tam tutar; iade edilmez"
+    },
+    {
+      "kalem": "Ticari vize",
+      "tutar": "Yaklaşık 123 USD",
+      "not": ""
+    },
+    {
+      "kalem": "Tıbbi / giriş (X) vizesi",
+      "tutar": "Yaklaşık 83 USD (6 aya kadar) ya da 123 USD (1 yıla kadar)",
+      "not": ""
+    }
+  ],
+  "vize_turleri": [
+    {
+      "ad": "Turistik",
+      "aciklama": "Gezi, yakın ziyareti ve kısa yoga ya da meditasyon programları için."
+    },
+    {
+      "ad": "Ticari",
+      "aciklama": "İş görüşmesi, fuar, ticari ziyaret. Hindistan'daki şirketten davet gerekir."
+    },
+    {
+      "ad": "Tıbbi ve refakatçi",
+      "aciklama": "Hindistan'da tedavi olacaklar ve yanlarındaki refakatçiler için."
+    },
+    {
+      "ad": "Konferans, öğrenci, çalışma, giriş (X)",
+      "aciklama": "Her birinin ayrı evrak listesi var; konsolosluğun sitesinde vize türü sayfalarında ayrıntı yer alıyor."
+    },
+    {
+      "ad": "Transit",
+      "aciklama": "Havalimanının uluslararası transit alanından çıkmadan aktarma yapacaksan vize gerekmez; şehre çıkacaksan transit vize alman gerekir."
+    }
+  ],
+  "uzun_sureli": {
+    "cevap": "Mümkün",
+    "metin": "Hindistan, kategoriye göre 6 aya ya da 1 yıla kadar geçerli vizeler veriyor; tarifede bu süreler ayrı fiyatlandırılıyor. Vizenin süresi ve giriş sayısı evrakını teslim ettikten sonra konsolosluk tarafından belirleniyor. Çok girişli ya da uzun vize istiyorsan formda belirt ve seyahat gerekçeni belgeyle destekle. Vizenin geçerliliği veriliş tarihinden başlar, ilk girişten değil."
+  },
+  "ipuclari": [
+    "İnternette çıkan 'Hindistan e-vize' sitelerine ödeme yapma: Türk vatandaşları e-vize programına dahil değil, başvuru yalnızca konsolosluk yoluyla.",
+    "Ücreti yanında tam tutar olarak nakit dolar götür; kart ve TL kabul edilmiyor.",
+    "Fotoğrafı yüklerken boyut sınırına (10 ile 300 KB arası, JPEG) dikkat et; hatalı fotoğraf en sık geri çevrilme sebebi.",
+    "Vize veriliş tarihinden itibaren geçerli olduğu için seyahatinden çok önce başvurma; 20 gün önce idealdir.",
+    "Kuzeydoğu eyaletleri ya da Ladakh gibi bölgelere gideceksen özel bölge izinlerini önceden araştır."
+  ],
+  "sss": [
+    {
+      "soru": "Türk vatandaşları Hindistan'a e-vize ile gidebilir mi?",
+      "cevap": "Hayır. Türkiye, Hindistan e-vize programının uygun ülkeler listesinde yok. Vizeni İstanbul Başkonsolosluğu ya da Ankara Büyükelçiliği'ne bizzat başvurarak alman gerekiyor."
+    },
+    {
+      "soru": "Hindistan vizesi kaç günde çıkar?",
+      "cevap": "Türk vatandaşları ve Türkiye'de yerleşik kişiler için genellikle 1 iş günü. Ek belge istenirse süre uzayabilir."
+    },
+    {
+      "soru": "Hindistan vize ücreti ne kadar?",
+      "cevap": "Turistik vize yaklaşık 103 USD, ticari vize yaklaşık 123 USD. Ödeme yalnızca nakit ABD doları ile yapılır ve iade edilmez. Tutarlar değişebileceği için başvurudan önce temsilcilikten teyit et."
+    },
+    {
+      "soru": "Hindistan vizesine nereden başvururum?",
+      "cevap": "Marmara ve Ege'deki 14 ilde (İstanbul, Bursa, Kocaeli, Muğla vb.) oturanlar İstanbul Başkonsolosluğu'na, diğer illerde oturanlar Ankara Büyükelçiliği'ne başvurur."
+    },
+    {
+      "soru": "Hindistan'da aktarma için vize gerekir mi?",
+      "cevap": "Havalimanının uluslararası transit alanından çıkmıyorsan gerekmez. Bagaj alıp yeniden check-in yapman ya da şehre çıkman gerekiyorsa vize gerekir."
+    },
+    {
+      "soru": "Hindistan vizesi ne kadar süre geçerli?",
+      "cevap": "Süreyi ve giriş sayısını konsolosluk belirler; vize türüne göre 6 aya ya da 1 yıla kadar verilebiliyor. Geçerlilik veriliş tarihinden başlar."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Hindistan İstanbul Başkonsolosluğu: vize kuralları ve işlem süresi (resmi)",
+      "url": "https://www.cgiistanbul.gov.in/page/visa-guidelines-and-processing-time/"
+    },
+    {
+      "ad": "Hindistan İstanbul Başkonsolosluğu: sıkça sorulan sorular (PDF)",
+      "url": "https://www.cgiistanbul.gov.in/content/faq.pdf"
+    },
+    {
+      "ad": "Hindistan e-vize ücret tablosu (Türkiye listede yok, PDF)",
+      "url": "https://indianvisaonline.gov.in/evisa/images/Etourist_fee_final.pdf"
+    },
+    {
+      "ad": "T.C. Dışişleri Bakanlığı: Türk vatandaşlarının tabi olduğu vize uygulamaları",
+      "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa"
+    },
+    {
+      "ad": "Kolay Seyahat: Türk vatandaşları için Hindistan vizesi 2026 (ücretler)",
+      "url": "https://www.kolayseyahat.net/en/turkey-to-india-visa"
+    }
+  ],
+  "son_kontrol": "2026-12-02"
+}
