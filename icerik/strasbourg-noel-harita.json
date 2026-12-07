@@ -1,0 +1,166 @@
+{
+  "slug": "strasbourg-noel-harita",
+  "tur": "reels",
+  "seri": "Harita rehberi",
+  "_not": "Pazar yerleri, saatler ve 2026 yenilikleri noel.strasbourg.eu ve mon-week-end-en-alsace.com'dan doğrulandı (7 Aralık 2026). Place Broglie, Place Kléber ve Palais Rohan fotoğrafları Wikimedia Commons'tan (CC BY / CC BY-SA, kredi zorunlu); Rohan fotoğrafı avlunun kendisi, buz pisti 2026'da yeni olduğu için görüntüsü yok. Diğerleri Unsplash.",
+  "baslik": "Strasbourg'da Noel:\n5 durak",
+  "alt_baslik": "Avrupa'nın Noel başkenti, tek haritada.",
+  "konum": "Strasbourg, Fransa",
+  "foto": "strasbourg-sapin.jpg",
+  "caption": "Strasbourg'a Noel'de gidiyorsan bunu kaydet: Avrupa'nın Noel başkentinde 5 durak 🎄\n\n1. Place Broglie: Christkindelsmärik 1570'ten beri burada. Fransa'nın en eski Noel pazarı, bu yıl yeni giriş kemeriyle.\n2. Place Kléber: Şehrin 30 metrelik dev Noel ağacı ve dibindeki pazar.\n3. Katedral meydanı: Kırmızı kumtaşı katedralin gölgesinde ahşap kulübeler.\n4. Palais Rohan: Bu yıl avlusunda ilk kez buz pateni pisti var.\n5. Petite France: Kanal kıyısında yarı ahşap evler. Bu yıl hava kararınca ateş gösterisi de var.\n\nPazarlar 27 Kasım – 24 Aralık arasında açık.\nBilgiler Aralık 2026 itibarıyla.\n\nYoruma NOEL yaz, haritalı rotanın linkini DM'den göndereyim 📍",
+  "soru": "Noel pazarında ilk neyi denerdin?",
+  "ilk_yorum": "#strasbourg #noelpazarı #christmasmarket #fransa #alsas #avrupaseyahati #seyahat #gezi",
+  "fotograf_kredisi": "Fotoğraflar: Unsplash (Filiz Elaerts, Davor Puljić, Leonhard Niederwimmer) · Wikimedia Commons: Tristan Schmurr (CC BY 2.0), Lidine Mia (CC BY-SA 4.0), Thomon (CC BY-SA 4.0) · Müzik: Tunetank (Pixabay) · Harita: © OpenStreetMap katkıcıları, OpenFreeMap",
+  "story_ust": "Yeni gönderi",
+  "story_baslik": "Strasbourg'da Noel:\n5 durak",
+  "dm": "Strasbourg Noel rotası 🎄📍\n\n5 durak, harita ve tüm bilgiler burada:\nhttps://ugrkrakas.com/blog/strasbourg-noel-harita/\n\nPazarlar 27 Kasım – 24 Aralık arası açık. İyi geziler!",
+  "harita": {
+    "sehir": "Strasbourg",
+    "ulke_bayrak": "FR",
+    "giris_ust": "Gitmeden önce kaydet",
+    "giris_baslik": "Strasbourg'da Noel:\n5 durak",
+    "giris_alt": "Avrupa'nın Noel başkenti. Tek haritada.",
+    "giris_foto": "strasbourg-pazar.jpg",
+    "baslangic": {
+      "merkez": [
+        7.75,
+        48.3
+      ],
+      "zoom": 5.2
+    },
+    "sehir_kamera": {
+      "merkez": [
+        7.7465,
+        48.5825
+      ],
+      "zoom": 14.6
+    },
+    "durak_zoom": 16.8,
+    "kategoriler": {
+      "noel": {
+        "ad": "Noel",
+        "renk": "#FF453A",
+        "foto": "strasbourg-broglie.jpg"
+      }
+    },
+    "duraklar": [
+      {
+        "kat": "noel",
+        "ad": "Place Broglie",
+        "konum": [
+          7.7488,
+          48.5848
+        ],
+        "foto": "strasbourg-broglie.jpg",
+        "metin": "Christkindelsmärik, 1570'ten beri. Fransa'nın en eski Noel pazarı.",
+        "etiket": "1570'ten beri",
+        "odak": "50% 85%"
+      },
+      {
+        "kat": "noel",
+        "ad": "Place Kléber",
+        "konum": [
+          7.7459,
+          48.5835
+        ],
+        "foto": "strasbourg-sapin.jpg",
+        "metin": "Şehrin 30 metrelik dev Noel ağacı, pazar tam dibinde.",
+        "etiket": "Grand Sapin",
+        "odak": "30% 50%"
+      },
+      {
+        "kat": "noel",
+        "ad": "Katedral meydanı",
+        "konum": [
+          7.7502,
+          48.5818
+        ],
+        "foto": "strasbourg-katedral.jpg",
+        "metin": "Kırmızı kumtaşı katedralin gölgesinde ahşap kulübeler.",
+        "etiket": "Cathédrale"
+      },
+      {
+        "kat": "noel",
+        "ad": "Palais Rohan",
+        "konum": [
+          7.7524,
+          48.5809
+        ],
+        "foto": "strasbourg-rohan.jpg",
+        "metin": "Bu yıl avlusunda ilk kez buz pateni pisti.",
+        "etiket": "2026'da yeni"
+      },
+      {
+        "kat": "noel",
+        "ad": "Petite France",
+        "konum": [
+          7.7411,
+          48.5806
+        ],
+        "foto": "strasbourg-petitefrance.jpg",
+        "metin": "Kanal kıyısında yarı ahşap evler, akşamüstü ateş gösterisi.",
+        "etiket": "Hava kararınca"
+      }
+    ],
+    "kapanis_cta": {
+      "ust": "5 yer · tek harita",
+      "baslik": "Rotanın tamamı için\nyoruma yaz",
+      "kelime": "NOEL",
+      "dm": "Linki DM'den göndereyim"
+    },
+    "kapanis": "Yoruma NOEL yaz, linki DM'den göndereyim."
+  },
+  "ogle": {
+    "ust": "Biliyor muydun?",
+    "metin": "Strasbourg'un Christkindelsmärik'i 1570'ten beri kuruluyor; Fransa'nın en eski Noel pazarı.",
+    "foto": "strasbourg-petitefrance.jpg"
+  },
+  "sabah": {
+    "ust": "Rota önerisi",
+    "yer": "Strasbourg",
+    "bolge": "Alsas, Fransa",
+    "metin": "Avrupa'nın Noel başkenti: 27 Kasım – 24 Aralık.",
+    "foto": "strasbourg-katedral.jpg"
+  },
+  "anket": {
+    "soru": "Noel pazarında ilk ne yapardın?",
+    "secenek_1": "Sıcak şarap",
+    "secenek_2": "Zencefilli kurabiye",
+    "foto": "strasbourg-pazar.jpg"
+  },
+  "site": {
+    "konu": [
+      "Gezi & Rota",
+      "Eğlence & Deneyim"
+    ],
+    "etiketler": [
+      "strasbourg",
+      "fransa",
+      "alsas",
+      "noel pazarı",
+      "christkindelsmärik",
+      "yılbaşı",
+      "avrupa gezisi"
+    ],
+    "seo_baslik": "Strasbourg Noel Pazarı 2026: 5 Duraklık Haritalı Rota",
+    "seo_aciklama": "Strasbourg Noel pazarları 27 Kasım-24 Aralık 2026: Place Broglie, Kléber'deki dev ağaç, katedral, Palais Rohan buz pisti ve Petite France. Haritalı rota.",
+    "yazi": [
+      "Strasbourg kendine \"Noel'in başkenti\" diyor ve aralıkta bunu hak ediyor. Şehrin tarihi merkezi Grande Île, 27 Kasım – 24 Aralık 2026 arasında sekiz ayrı Noel pazarına, ışıklarla süslenmiş sokaklara ve 30 metrelik bir Noel ağacına ev sahipliği yapıyor. Bu rehberde pazarları tek tek gezmek yerine, yürüyerek birbirine bağlanan beş durakla şehrin Noel halini görmeni sağlayacak bir rota çizdik. Duraklar aşağıdaki haritada; her birini \"Haritada aç\" ile telefonundan açabilirsin.",
+      "## 1. Place Broglie: Christkindelsmärik",
+      "Rotaya şehrin en eski pazarıyla başla. Alsasça \"Çocuk İsa'nın pazarı\" anlamına gelen Christkindelsmärik, 1570'ten beri kuruluyor ve Fransa'nın en eski Noel pazarı kabul ediliyor. Place Broglie boyunca uzanan ahşap kulübelerde süs eşyası, el işi ve Alsas lezzetleri satılıyor. 2026'da pazarın girişinde yeni bir ışıklı kemer var; fotoğraf için en kalabalık noktalardan biri olacağını şimdiden söyleyelim.",
+      "## 2. Place Kléber: Grand Sapin",
+      "Broglie'den birkaç dakikalık yürüyüşle şehrin ana meydanına varıyorsun. Place Kléber'de her yıl yaklaşık 30 metre boyunda bir Noel ağacı kuruluyor ve meydanın pazarı tam bu ağacın dibinde. Ağacın ışıkları akşamları saat başı müzik eşliğinde yanıp sönüyor; akşamüstü meydanda olmak için güzel bir sebep. Meydanda bu yıl 110 derneğin yer aldığı Village du Partage da var.",
+      "## 3. Katedral meydanı",
+      "Kırmızı kumtaşından Strasbourg Katedrali'nin çevresi, place de la Cathédrale ve place du Château boyunca kulübelerle doluyor. Gün içinde katedralin cephesini, karanlık çökünce ışıklı sokakları gör. Katedral meydanı pazarın en kalabalık bölümlerinden biri; hafta içi ve öğle saatleri daha rahat.",
+      "## 4. Palais Rohan: Yeni buz pisti",
+      "Katedralin hemen yanındaki Palais Rohan, 2026'nın en büyük yeniliğine ev sahipliği yapıyor: avluda ilk kez bir buz pateni pisti kuruldu. Pist 27 Kasım 2026 – 3 Ocak 2027 arasında açık, yani pazarlar kapandıktan sonra da kayabilirsin. Saatler genelde 11.30–21.00; bazı günlerde değişiyor, gitmeden önce resmi sitedeki programa bak. Sarayın arkasındaki Rohan terası ve place du Marché-aux-Poissons'da da Alsas ürünlerinin satıldığı bir pazar var.",
+      "## 5. Petite France",
+      "Rotayı şehrin kartpostal köşesinde bitir. Ill nehrinin kollarıyla çevrili Petite France'ta yarı ahşap evler, kanallar ve köprüler var; place Benjamin-Zix ve place Saint-Thomas'ta küçük bir pazar kuruluyor. 2026'da hava kararınca Compagnie Carabosse'un ateş gösterisi mahalleyi aydınlatıyor. Bu yüzden Petite France'a akşamüstü varacak şekilde planla.",
+      "## Pratik bilgiler",
+      "Pazarlar 27 Kasım – 24 Aralık 2026 arasında her gün 11.30–21.00 saatleri arasında açık. 11, 12, 18 ve 19 Aralık akşamları 22.00'ye kadar açık kalıyor; 24 Aralık'ta kulübeler 18.00'de kapanıyor ve pazar sona eriyor.",
+      "Şehir merkezinin girişlerinde güvenlik kontrolü var ve pazar döneminde Grande Île'deki bazı tramvay durakları kapalı. Arabayla geliyorsan tramvay biletinin dahil olduğu park-et-bin otoparklarını kullan. Strasbourg tren garı pazarlara 10–15 dakikalık yürüme mesafesinde.",
+      "Kalabalıktan kaçmak istiyorsan hafta içi git. Hafta sonları ve Aralık ortası en yoğun dönem; konaklamayı da mümkün olduğunca erken ayarla. Sıcak şarap (vin chaud), Alsas kurabiyeleri bredele, zencefilli kek pain d'épices ve flammekueche pazarda mutlaka dene.",
+      "Strasbourg Schengen bölgesinde; Türk vatandaşları için vize gerekiyor. Başvuru yolunu resmi kaynaktan kontrol et. Bilgiler Aralık 2026 itibarıyla güncel; pazar programı ve saatler için noel.strasbourg.eu adresine bak."
+    ]
+  }
+}
