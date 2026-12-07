@@ -2,7 +2,7 @@
   "slug": "strasbourg-noel-harita",
   "tur": "reels",
   "seri": "Harita rehberi",
-  "_not": "Pazar yerleri, saatler ve 2026 yenilikleri noel.strasbourg.eu ve mon-week-end-en-alsace.com'dan doğrulandı (7 Aralık 2026). Place Broglie, Place Kléber ve Palais Rohan fotoğrafları Wikimedia Commons'tan (CC BY / CC BY-SA, kredi zorunlu); Rohan fotoğrafı avlunun kendisi, buz pisti 2026'da yeni olduğu için görüntüsü yok. Diğerleri Unsplash.",
+  "_not": "Pazar yerleri, saatler ve 2026 yenilikleri noel.strasbourg.eu ve mon-week-end-en-alsace.com'dan doğrulandı (7 Aralık 2026). Place Broglie, Place Kléber ve Palais Rohan fotoğrafları Wikimedia Commons'tan (CC BY / CC BY-SA, kredi zorunlu); Rohan fotoğrafı avlunun kendisi, buz pisti 2026'da yeni olduğu için görüntüsü yok. Katedral, Rohan/Marché-aux-Poissons ve Petite France (Saint-Thomas) pazar fotoğrafları da Commons'tan. Giriş fotoğrafı Unsplash.",
   "baslik": "Strasbourg'da Noel:\n5 durak",
   "alt_baslik": "Avrupa'nın Noel başkenti, tek haritada.",
   "konum": "Strasbourg, Fransa",
@@ -10,7 +10,7 @@
   "caption": "Strasbourg'a Noel'de gidiyorsan bunu kaydet: Avrupa'nın Noel başkentinde 5 durak 🎄\n\n1. Place Broglie: Christkindelsmärik 1570'ten beri burada. Fransa'nın en eski Noel pazarı, bu yıl yeni giriş kemeriyle.\n2. Place Kléber: Şehrin 30 metrelik dev Noel ağacı ve dibindeki pazar.\n3. Katedral meydanı: Kırmızı kumtaşı katedralin gölgesinde ahşap kulübeler.\n4. Palais Rohan: Bu yıl avlusunda ilk kez buz pateni pisti var.\n5. Petite France: Kanal kıyısında yarı ahşap evler. Bu yıl hava kararınca ateş gösterisi de var.\n\nPazarlar 27 Kasım – 24 Aralık arasında açık.\nBilgiler Aralık 2026 itibarıyla.\n\nYoruma NOEL yaz, haritalı rotanın linkini DM'den göndereyim 📍",
   "soru": "Noel pazarında ilk neyi denerdin?",
   "ilk_yorum": "#strasbourg #noelpazarı #christmasmarket #fransa #alsas #avrupaseyahati #seyahat #gezi",
-  "fotograf_kredisi": "Fotoğraflar: Unsplash (Filiz Elaerts, Davor Puljić, Leonhard Niederwimmer) · Wikimedia Commons: Tristan Schmurr (CC BY 2.0), Lidine Mia (CC BY-SA 4.0), Thomon (CC BY-SA 4.0) · Müzik: Tunetank (Pixabay) · Harita: © OpenStreetMap katkıcıları, OpenFreeMap",
+  "fotograf_kredisi": "Fotoğraflar: Unsplash (Filiz Elaerts) · Wikimedia Commons: Tristan Schmurr (CC BY 2.0), Lidine Mia (CC BY-SA 4.0), Tangopaso (kamu malı), Thomon (CC BY-SA 4.0), Claude Truong-Ngoc (CC BY-SA 4.0), Zéphyrios (CC0) · Ses: Hasan Yasin (ElevenLabs) · Müzik: Tunetank (Pixabay) · Harita: © OpenStreetMap katkıcıları, OpenFreeMap",
   "story_ust": "Yeni gönderi",
   "story_baslik": "Strasbourg'da Noel:\n5 durak",
   "dm": "Strasbourg Noel rotası 🎄📍\n\n5 durak, harita ve tüm bilgiler burada:\nhttps://ugrkrakas.com/blog/strasbourg-noel-harita/\n\nPazarlar 27 Kasım – 24 Aralık arası açık. İyi geziler!",
@@ -75,9 +75,10 @@
           7.7502,
           48.5818
         ],
-        "foto": "strasbourg-katedral.jpg",
+        "foto": "strasbourg-katedral-pazar.jpg",
         "metin": "Kırmızı kumtaşı katedralin gölgesinde ahşap kulübeler.",
-        "etiket": "Cathédrale"
+        "etiket": "Cathédrale",
+        "odak": "62% 50%"
       },
       {
         "kat": "noel",
@@ -86,8 +87,11 @@
           7.7524,
           48.5809
         ],
-        "foto": "strasbourg-rohan.jpg",
-        "metin": "Bu yıl avlusunda ilk kez buz pateni pisti.",
+        "foto": [
+          "strasbourg-rohan.jpg",
+          "strasbourg-poissons.jpg"
+        ],
+        "metin": "Bu yıl avlusunda ilk kez buz pateni pisti. Hemen yanında Alsas ürünleri pazarı.",
         "etiket": "2026'da yeni"
       },
       {
@@ -97,8 +101,8 @@
           7.7411,
           48.5806
         ],
-        "foto": "strasbourg-petitefrance.jpg",
-        "metin": "Kanal kıyısında yarı ahşap evler, akşamüstü ateş gösterisi.",
+        "foto": "strasbourg-petitefrance-pazar.jpg",
+        "metin": "Saint-Thomas ve Benjamin-Zix'te pazar, akşamüstü ateş gösterisi.",
         "etiket": "Hava kararınca"
       }
     ],
@@ -108,7 +112,56 @@
       "kelime": "NOEL",
       "dm": "Linki DM'den göndereyim"
     },
-    "kapanis": "Yoruma NOEL yaz, linki DM'den göndereyim."
+    "kapanis": "Yoruma NOEL yaz, linki DM'den göndereyim.",
+    "ses": {
+      "dosya": "ses/strasbourg-noel-harita-ses.mp3",
+      "ses_adi": "Hasan Yasin (ElevenLabs)",
+      "satirlar": [
+        [
+          0.0,
+          6.09
+        ],
+        [
+          6.52,
+          13.33
+        ],
+        [
+          13.8,
+          19.66
+        ],
+        [
+          20.14,
+          25.87
+        ],
+        [
+          26.28,
+          30.28
+        ],
+        [
+          30.75,
+          36.72
+        ],
+        [
+          37.18,
+          41.14
+        ]
+      ]
+    },
+    "muzik": {
+      "dosya": "muzik/tunetank-christmas.mp3",
+      "bas": 0,
+      "seviye": 0.36,
+      "kredi": "Tunetank, Pixabay"
+    },
+    "sureler": [
+      6.39,
+      7.68,
+      6.73,
+      6.6,
+      4.87,
+      6.84,
+      6.31
+    ]
   },
   "ogle": {
     "ust": "Biliyor muydun?",
