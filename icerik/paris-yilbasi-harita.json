@@ -8,7 +8,7 @@
   "caption": "Yorumlara 2027 yaz, haritanın tamamını DM'den atayım 📍\n\nEyfel'den yılbaşında havai fişek atılmıyor. Paris'te geri sayımı izleyeceğin 4 nokta:\n\n1. Champs-Élysées: Resmi kutlama burada. Cadde 19.00'da açılıyor, 23.50'de Zafer Takı'na ışık gösterisi yansıtılıyor, gece yarısı yaklaşık 10 dakikalık havai fişek başlıyor. İyi bir yer için 21.00'den önce git.\n2. Trocadéro: Işıklı Eyfel tam karşında. Havai fişek yok ama en klasik manzara.\n3. Pont Alexandre III: Hem Eyfel'i hem havai fişeğin bir kısmını görme şansın var.\n4. Sacré-Cœur: Montmartre tepesinden bütün şehir ayaklarının altında.\n\nKutlama ücretsiz, girişte güvenlik kontrolü var. Program son günlerde değişebilir, gitmeden paris.fr'den kontrol et.\nBilgiler Aralık 2026 itibarıyla.\n\nSen geri sayımı hangisinde izlerdin?",
   "soru": "",
   "ilk_yorum": "#paris #yılbaşı #parisyılbaşı #champsélysées #eyfel #fransa #avrupaseyahati #seyahat #gezi",
-  "fotograf_kredisi": "Videolar: Pixabay (TatianaTz, TungArt7, Gylfi) · Fotoğraflar: Unsplash (Leon Macapagal, Lisa van Vliet) · Harita: © OpenStreetMap katkıcıları, OpenFreeMap",
+  "fotograf_kredisi": "Videolar: Pixabay (TatianaTz, TungArt7, Gylfi) · Fotoğraflar: Unsplash (Leon Macapagal, Lisa van Vliet) · Ses: Hasan Yasin (ElevenLabs) · Müzik: Nastelbom (Pixabay) · Harita: © OpenStreetMap katkıcıları, OpenFreeMap",
   "kaynaklar": [
     "https://parisjetaime.com/evenement/spectacle-son-et-lumiere-feu-dartifice-champs-elysees-nouvel-an-e325",
     "https://www.paris.fr/evenements/soiree-du-nouvel-an-tout-ce-qu-il-faut-savoir-sur-le-feu-d-artifice-des-champs-elysees-102364"
@@ -54,7 +54,7 @@
       "ust": "31 ARALIK · PARİS",
       "baslik": "Eyfel'den havai\nfişek atılmıyor.",
       "alt": "Geri sayımı izleyeceğin 4 nokta, tek harita.",
-      "sure": 3.6
+      "sure": 4.75
     },
     "duraklar": [
       {
@@ -78,7 +78,7 @@
             "21.00'den önce git"
           ]
         ],
-        "sure": 4.6
+        "sure": 6.85
       },
       {
         "ad": "Trocadéro",
@@ -100,7 +100,7 @@
             "Trocadéro"
           ]
         ],
-        "sure": 4.6
+        "sure": 5.25
       },
       {
         "ad": "Pont Alexandre III",
@@ -123,7 +123,7 @@
             "Invalides"
           ]
         ],
-        "sure": 4.6
+        "sure": 5.25
       },
       {
         "ad": "Sacré-Cœur",
@@ -146,7 +146,7 @@
             "Anvers"
           ]
         ],
-        "sure": 4.6
+        "sure": 5.45
       }
     ],
     "bitis": {
@@ -154,7 +154,7 @@
       "medya": "video/paris-yilbasi/yorum-havai-fisek.mp4",
       "kelime": "2027",
       "cumle": "yaz, haritanın tamamını DM'den atayım.",
-      "sure": 4.3
+      "sure": 5.75
     }
   }
 }
