@@ -22,7 +22,7 @@ Fotoğraf "burası nasıl bir yer" sorusunu, harita "şehrin neresinde" sorusunu
 | 03 | Bölge rotası | Tam ekran fotoğraf + alttaki 1/3 harita | Sıra ve durak sayısı (`03 / 05 · BÖLGE ROTASI · 4 DURAK`), başlık, 3 bilgi (Bölge, Başlangıç, Bitiş), haritada numaralı rota ve durak adları |
 | 04 | Etkinlik | Tam ekran fotoğraf + alttaki 1/3 harita | Tarih satırı (`31 ARALIK · PERŞEMBE · YILBAŞI`), başlık, tek cümle, 3 bilgi (Konum, Saat, Metro), pin |
 | 05 | Kapanış | Tam ekran fotoğraf | "Rotayı kaydet." başlığı, Kaydet ve Takip et butonları, "Sıradaki rota" kartı |
-| 06 | Yorum çağrısı | Tam ekran fotoğraf | Ne gönderileceği ("Haritayı DM'den göndereyim"), "Yorumlara şunu yaz:", anahtar kelimenin yazılı olduğu yorum kutusu, 2 bilgi (İçinde, Ayrıca) |
+| 06 | Yorum çağrısı | Tam ekran fotoğraf | "Yorumlara" + dev anahtar kelime (`NOEL`) + "yaz, haritanın tamamını DM'den atayım.", yorum butonuna inen ok |
 
 Mekan ve etkinlik sahneleri ihtiyaca göre tekrar eder. Sıra numarası (`02 / 05`) ve üstteki ilerleme çubuğu buna göre güncellenir.
 
@@ -62,12 +62,16 @@ Kontrol: Referans kareleri adresin sonuna `?guvenli` ekleyerek açınca kapalı 
 
 Etkileşimi artırmak için izleyiciden yoruma tek bir kelime yazması istenir; karşılığında rotanın tamamı DM'den gönderilir. Bu sahne kapanışın yerine ya da hemen önüne konur.
 
-- **Anahtar kelime:** Tek kelime, büyük harf, videonun konusuyla ilgili ve kolay yazılır (`NOEL`, `PARİS`, `ROTA`). Caption'daki ve DM otomasyonundaki kelimeyle birebir aynıdır.
-- **Vaat:** Başlık, yorum yazanın ne alacağını söyler: "Haritayı DM'den göndereyim". Altındaki iki bilgi içeriği somutlaştırır (İçinde: Harita linkleri, Ayrıca: Metro ve saatler).
-- **Yorum kutusu:** Beyaz, 128 px yükseklik, tam yuvarlak köşe, gölgeli. Solda boş profil simgesi, ortada vurgu renginde 64 px anahtar kelime ve yanıp sönen imleç, sağda vurgu renginde "Gönder" butonu. Instagram'ın kendi arayüzü taklit edilmez; genel bir yorum kutusudur.
-- **Yerleşim:** Yazı bloğu, diğer sahneler gibi `bottom: 720px` hizasında, güvenli kutunun içinde biter.
-- **Hareket:** Kelime harf harf yazılır (harf başına 0.12 sn), ardından "Gönder" butonu hafifçe basılır ve kutu bir kez sallanır. Sahne 3 sn sürer.
-- **Caption:** İlk satırda aynı çağrı tekrarlanır: "Yorumlara NOEL yaz, haritayı DM'den göndereyim."
+Sahne bir arayüz parçası (yorum kutusu, avatar, buton, ikon, bilgi satırı) gibi görünmez. Tamamen tipografiyle, senin ağzından konuşan tek bir cümle olarak kurulur:
+
+- **"Yorumlara"**: 52 px, ağırlık 500.
+- **Anahtar kelime**: 300 px, ağırlık 700, harf aralığı −0.06em, beyaz. Sağında vurgu renginde 14 px genişliğinde imleç çizgisi. Ekrandaki en büyük öğe budur.
+- **Cümlenin devamı**: 44 px, ağırlık 500, küçük harfle başlar: "yaz, haritanın tamamını DM'den atayım."
+- **Ok**: Cümlenin altından sağ alta, Instagram'ın yorum butonuna doğru inen beyaz, el çizimi hissi veren tek bir kavisli ok (6 px çizgi).
+- **Yerleşim**: Yazı bloğu `bottom: 720px` hizasında, güvenli kutunun içinde biter. Ok güvenli kutunun altına taşabilir, çünkü yorum butonunu göstermesi gerekir.
+- **Anahtar kelime seçimi**: Tek kelime, büyük harf, videonun konusuyla ilgili ve kolay yazılır (`NOEL`, `PARİS`, `ROTA`). Caption'daki ve DM otomasyonundaki kelimeyle birebir aynıdır. Uzun kelimelerde (6 harften fazla) boyut 300 px'ten aşağı inilerek tek satıra sığdırılır.
+- **Hareket**: Kelime harf harf yazılır (harf başına 0.12 sn), imleç yanıp söner, ardından ok çizilerek belirir. Sahne 3 sn sürer.
+- **Caption**: İlk satırda aynı çağrı tekrarlanır: "Yorumlara NOEL yaz, haritanın tamamını DM'den atayım."
 
 ## Renkler
 
