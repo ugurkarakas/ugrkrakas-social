@@ -133,9 +133,9 @@ function sahneCiz(t){
     // fotoğraf / video: çok yavaş yakınlaşma
     S.med.style.transform=`scale(${1+.05*cl(u/S.d)})`;
     // başlık: satır satır, 20px aşağıdan maskeyle
-    const T0=.15;
-    S.mask.forEach((sp,j)=>{const v=eOut(cl((u-T0-j*.08)/.45)); sp.style.transform=`translateY(${(1-v)*110}%)`; });
-    S.fade.forEach(f=>{const v=eOut(cl((u-T0-.15)/.4)); f.style.opacity=v; f.style.transform=`translateY(${(1-v)*12}px)`;});
+    const T0=.2;
+    S.mask.forEach((sp,j)=>{const v=eOut(cl((u-T0-j*.1)/.6)); sp.style.transform=`translateY(${(1-v)*110}%)`; });
+    S.fade.forEach(f=>{const v=eOut(cl((u-T0-.25)/.55)); f.style.opacity=v; f.style.transform=`translateY(${(1-v)*12}px)`;});
     if(S.bars.length){ S.bars.forEach((b,j)=>{ b.style.transform=`scaleX(${j<S.i?1:j===S.i?cl(u/S.d):0})`; }); }
     if(S.tip==='bitis'){
       const kel=String(B.kelime), n=Math.floor(cl((u-.35)/(kel.length*.12))*kel.length+1e-6);
