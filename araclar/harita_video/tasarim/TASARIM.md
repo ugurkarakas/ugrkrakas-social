@@ -48,7 +48,7 @@ Kontrol: Referans kareleri adresin sonuna `?guvenli` ekleyerek açınca kapalı 
 - Yazı kenarları: solda 72 px, sağda 120 px.
 - Üst satır (`@ugrkrakas` ve `PARİS — 0N`): `top: 276px`. Mekan sahnelerinde ilerleme çubuğu bu satırın hemen üstündedir (5 eşit parça, 5 px yükseklik, 8 px aralık; dolu parçalar beyaz, boş parçalar %35 beyaz).
 - Fotoğraf tam ekrandır (`object-fit: cover`, 1080×1920).
-- **Harita kartı:** `left: 24px; right: 24px; bottom: 24px; top: 1280px` (1032×616 px), `border-radius: 12px`, `box-shadow: 0 10px 40px rgba(0,0,0,.35)`. Kartın etrafındaki 24 px'lik boşluklarda fotoğraf görünür.
+- **Harita kartı:** `left: 24px; right: 24px; bottom: 24px; top: 1280px` (1032×616 px), `border-radius: 24px`, `box-shadow: 0 10px 40px rgba(0,0,0,.35)`. Kartın etrafındaki 24 px'lik boşluklarda fotoğraf görünür.
 - **Ortalama (zorunlu):** Haritada gösterilen pin, haritanın hem yatay hem dikey ortasındadır: x 540, y 1588 (kartın kendi içinde 516, 308). Haritanın `viewBox`'ı buna göre hesaplanır: en-boy oranı 1032:616, `x0 = pin.x − genişlik/2`, `y0 = pin.y − yükseklik/2`. Rotada durakların ve adlarının kapladığı alanın ortası bu noktaya getirilir.
 - Mini şehir haritası kartın sağ üst köşesinde, 20 px içeride: `right: 44px; top: 1300px`, 140×106 px.
 - Fotoğraf üzerindeki yazı bloğu `bottom: 690px` hizasında, yani 1230 px'te biter.
@@ -93,11 +93,11 @@ MapLibre ile gerçek harita kullanırken `positron` stilinin katmanları bu renk
 
 ## Bileşenler
 
-- **Mini şehir haritası:** Harita kartının sağ üstünde, 140×106 px, 3 px beyaz çerçeve, 10 px köşe. Şehrin tamamını gösterir. Yakınlaştırılan alan vurgu renginde kutuyla işaretlenir (%15 dolgu).
+- **Mini şehir haritası:** Harita kartının sağ üstünde, 140×106 px, 3 px beyaz çerçeve, 14 px köşe. Şehrin tamamını gösterir. Yakınlaştırılan alan vurgu renginde kutuyla işaretlenir (%15 dolgu).
 - **Pin:** Vurgu renginde dolu daire, beyaz çerçeve, etrafında %16 opak hale. Adı pinin üstünde, ortalı yazılır.
 - **Durak numarası:** Daire içinde beyaz rakam. İlk durak vurgu renginde, diğerleri `#121212`. Rota çizgisi vurgu renginde, düz, uçları yuvarlak (noktalı çizgi kullanılmaz).
 - **Butonlar (kapanış):** 100 px yükseklik, 24 px köşe. Birincil beyaz dolgu ve koyu yazı, ikincil beyaz çerçeve.
-- **Kartlar:** Kağıt rengi, 24–36 px köşe, gölgesiz ya da çok hafif gölgeli. Buzlu cam efekti kullanılmaz. Harita kartı bunun istisnasıdır: 12 px köşe ve fotoğraftan ayrılması için belirgin gölge.
+- **Kartlar:** Kağıt rengi, 24–36 px köşe, gölgesiz ya da çok hafif gölgeli. Buzlu cam efekti kullanılmaz. Harita kartı bunun istisnasıdır: 24 px köşe ve fotoğraftan ayrılması için belirgin gölge.
 
 ## Hareket (video)
 
