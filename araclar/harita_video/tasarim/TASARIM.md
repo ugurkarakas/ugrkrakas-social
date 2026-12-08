@@ -11,7 +11,7 @@ Mekan, bölge ve etkinlik öneren harita videoları bu tasarıma göre üretilir
 
 ## Temel fikir
 
-Fotoğraf "burası nasıl bir yer" sorusunu, harita "şehrin neresinde" sorusunu cevaplar. Konum gösteren sahnelerde fotoğraf ekranı doldurur, harita ekranın alttaki üçte birinde, kenarlardan ve alttan 48 px boşluklu, köşeleri yuvarlak bir kart olarak durur; boşluklardan arkadaki fotoğraf görünür. Pin bu kartın tam ortasındadır. İkisinin birleştiği yer sert bir çizgi değil, şeffaf bir geçiştir: harita yukarı doğru silinerek fotoğrafa karışır. Öncelik her zaman fotoğraftadır; harita yalnızca konumu göstermeye yetecek kadar yer kaplar. Gösterilen yer (pin ya da rota) haritada ortalanır.
+Fotoğraf "burası nasıl bir yer" sorusunu, harita "şehrin neresinde" sorusunu cevaplar. Konum gösteren sahnelerde fotoğraf ekranı doldurur, harita ekranın alttaki üçte birinde, kenarlardan 48 px, alttan 78 px boşluklu, köşeleri yuvarlak bir kart olarak durur; boşluklardan arkadaki fotoğraf görünür. Pin bu kartın tam ortasındadır. İkisinin birleştiği yer sert bir çizgi değil, şeffaf bir geçiştir: harita yukarı doğru silinerek fotoğrafa karışır. Öncelik her zaman fotoğraftadır; harita yalnızca konumu göstermeye yetecek kadar yer kaplar. Gösterilen yer (pin ya da rota) haritada ortalanır.
 
 ## Sahneler
 
@@ -48,12 +48,12 @@ Kontrol: Referans kareleri adresin sonuna `?guvenli` ekleyerek açınca kapalı 
 - Yazı kenarları: solda 72 px, sağda 120 px.
 - Üst satır (`@ugrkrakas` ve `PARİS — 0N`): `top: 276px`. Mekan sahnelerinde ilerleme çubuğu bu satırın hemen üstündedir (5 eşit parça, 5 px yükseklik, 8 px aralık; dolu parçalar beyaz, boş parçalar %35 beyaz).
 - Fotoğraf tam ekrandır (`object-fit: cover`, 1080×1920).
-- **Harita kartı:** `left: 48px; right: 48px; bottom: 48px; top: 1280px` (984×592 px), `border-radius: 24px`, `box-shadow: 0 10px 40px rgba(0,0,0,.35)`. Kartın etrafındaki 48 px'lik boşluklarda fotoğraf görünür.
-- **Ortalama (zorunlu):** Haritada gösterilen pin, haritanın hem yatay hem dikey ortasındadır: x 540, y 1576 (kartın kendi içinde 492, 296). Haritanın `viewBox`'ı buna göre hesaplanır: en-boy oranı 984:592, `x0 = pin.x − genişlik/2`, `y0 = pin.y − yükseklik/2`. Rotada durakların ve adlarının kapladığı alanın ortası bu noktaya getirilir.
-- Mini şehir haritası kartın sağ üst köşesinde, 20 px içeride: `right: 68px; top: 1300px`, 140×106 px.
-- Fotoğraf üzerindeki yazı bloğu `bottom: 690px` hizasında, yani 1230 px'te biter.
+- **Harita kartı:** `left: 48px; right: 48px; top: 1250px` (984×592 px; alttan 78 px boşluk), `border-radius: 24px`, `box-shadow: 0 10px 40px rgba(0,0,0,.35)`. Kartın etrafındaki 48 px'lik boşluklarda fotoğraf görünür.
+- **Ortalama (zorunlu):** Haritada gösterilen pin, haritanın hem yatay hem dikey ortasındadır: x 540, y 1546 (kartın kendi içinde 492, 296). Haritanın `viewBox`'ı buna göre hesaplanır: en-boy oranı 984:592, `x0 = pin.x − genişlik/2`, `y0 = pin.y − yükseklik/2`. Rotada durakların ve adlarının kapladığı alanın ortası bu noktaya getirilir.
+- Mini şehir haritası kartın sağ üst köşesinde, 20 px içeride: `right: 68px; top: 1270px`, 140×106 px.
+- Fotoğraf üzerindeki yazı bloğu `bottom: 720px` hizasında, yani 1200 px'te biter.
 - Ayrı bir konum etiketi yoktur. Semt ya da bölge bilgi satırında "Konum" olarak yazılır.
-- Not: Haritanın alt kısmı Instagram'ın kullanıcı adı ve açıklama satırlarıyla bilerek üst üste gelir. Bu bir istisnadır; yazılar yine güvenli kutunun içinde kalır, harita kartının başladığı 1280 px güvenli kutunun hemen altındadır.
+- Not: Haritanın alt kısmı Instagram'ın kullanıcı adı ve açıklama satırlarıyla bilerek üst üste gelir. Bu bir istisnadır; yazılar yine güvenli kutunun içinde kalır, harita kartı 1250 px'te, güvenli kutunun hemen altında başlar.
 - Tam ekran sahnelerde (kapak, kapanış) yazı bloğu `bottom: 672px` hizasında biter.
 - Her sahnede tek ana cümle olur. Güvenli kutu dar olduğu için uzun açıklama videoya değil caption'a yazılır.
 
