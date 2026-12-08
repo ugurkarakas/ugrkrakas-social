@@ -11,16 +11,16 @@ Mekan, bölge ve etkinlik öneren harita videoları bu tasarıma göre üretilir
 
 ## Temel fikir
 
-Fotoğraf "burası nasıl bir yer" sorusunu, harita "şehrin neresinde" sorusunu cevaplar. Konum gösteren sahnelerde ekran ikiye bölünür: üstte fotoğraf, altta harita.
+Fotoğraf "burası nasıl bir yer" sorusunu, harita "şehrin neresinde" sorusunu cevaplar. Konum gösteren sahnelerde fotoğraf ekranın üst kısmını doldurur, harita alttan ekranın yarısına kadar çıkar. İkisinin birleştiği yer sert bir çizgi değil, şeffaf bir geçiştir: harita yukarı doğru silinerek fotoğrafa karışır. Öncelik fotoğraftadır, harita konumu göstermeye yetecek kadar yer kaplar.
 
 ## Sahneler
 
 | # | Sahne | Düzen | İçerik |
 |---|---|---|---|
 | 01 | Kapak | Tam ekran fotoğraf | Üst satır, mono etiket ("ŞEHİR REHBERİ"), büyük başlık, tek cümle |
-| 02 | Mekan | Üstte fotoğraf, altta harita | Sıra ve kategori (`02 / 05 · MANZARA`), mekan adı, tek cümle, 2 bilgi (Ne zaman, Metro), konum etiketi, pin |
-| 03 | Bölge rotası | Üstte fotoğraf, altta harita | Bölge başlığı, 3 bilgi (Durak, Başlangıç, Bitiş), haritada numaralı rota ve durak adları |
-| 04 | Etkinlik | Üstte fotoğraf, altta harita | Tarih satırı (`31 ARALIK · PERŞEMBE · YILBAŞI`), başlık, tek cümle, Saat ve Metro, pin |
+| 02 | Mekan | Fotoğraf + alttan çıkan harita | Sıra ve kategori (`02 / 05 · MANZARA`), mekan adı, tek cümle, 2 bilgi (Ne zaman, Metro), konum etiketi, pin |
+| 03 | Bölge rotası | Fotoğraf + alttan çıkan harita | Bölge başlığı, 3 bilgi (Durak, Başlangıç, Bitiş), haritada numaralı rota ve durak adları |
+| 04 | Etkinlik | Fotoğraf + alttan çıkan harita | Tarih satırı (`31 ARALIK · PERŞEMBE · YILBAŞI`), başlık, tek cümle, Saat ve Metro, pin |
 | 05 | Kapanış | Tam ekran fotoğraf | "Rotayı kaydet." başlığı, Kaydet ve Takip et butonları, "Sıradaki rota" kartı |
 
 Mekan ve etkinlik sahneleri ihtiyaca göre tekrar eder. Sıra numarası (`02 / 05`) ve üstteki ilerleme çubuğu buna göre güncellenir.
@@ -47,11 +47,12 @@ Kontrol: Referans kareleri adresin sonuna `?guvenli` ekleyerek açınca kapalı 
 - Kare: 1080×1920, 30 fps.
 - Yazı kenarları: solda 72 px, sağda 120 px.
 - Üst satır (`@ugrkrakas` ve `PARİS — 0N`): `top: 276px`. Mekan sahnelerinde ilerleme çubuğu bu satırın hemen üstündedir (5 eşit parça, 5 px yükseklik, 8 px aralık; dolu parçalar beyaz, boş parçalar %35 beyaz).
-- Bölünmüş sahnelerde fotoğraf `0–860 px`, harita `860–1920 px`.
-- Fotoğraf üzerindeki yazı bloğu `bottom: 1100px` hizasında, yani 820 px'te biter.
-- Konum etiketi iki yarının birleştiği yerde: `left: 72px; top: 830px`.
-- Haritada pin, rota ve yer adları `880–1248 px` bandında durur. Haritanın alt kısmı Instagram arayüzünün altında kalır, bu yüzden sade bırakılır.
-- Mini şehir haritası: `right: 120px`, harita bölgesinin 44 px altında.
+- Fotoğraf `0–1000 px` alanını `object-fit: cover` ile doldurur. Fotoğrafın asıl konusu (köprü, kule, meydan) bu alanda kalacak şekilde `object-position` ayarlanır.
+- Harita katmanı `820 px`'ten başlar ve ekranın altına kadar iner. İlk 140 px'te maske ile şeffaftan tama geçer (`mask-image: linear-gradient(180deg, transparent 0, #000 140px)`); 960 px'ten sonrası tam görünür.
+- Fotoğraf üzerindeki yazı bloğu `bottom: 1120px` hizasında, yani 800 px'te biter.
+- Konum etiketi geçişin üstünde: `left: 72px; top: 900px`.
+- Haritada pin, rota ve yer adları `980–1248 px` bandında durur. Haritanın alt kısmı Instagram arayüzünün altında kalır, bu yüzden sade bırakılır.
+- Mini şehir haritası: `right: 120px; top: 990px`, 150×116 px.
 - Tam ekran sahnelerde (kapak, kapanış) yazı bloğu `bottom: 672px` hizasında biter.
 - Her sahnede tek ana cümle olur. Güvenli kutu dar olduğu için uzun açıklama videoya değil caption'a yazılır.
 
@@ -65,7 +66,7 @@ Kontrol: Referans kareleri adresin sonuna `?guvenli` ekleyerek açınca kapalı 
 | İkincil metin | `#6B6760` | Kart üzerindeki etiketler |
 | Beyaz | `#FFFFFF` | Fotoğraf üzerindeki metin, konum etiketi |
 
-Fotoğraf üzerindeki metnin okunması için yalnızca fotoğrafın üst ve alt kenarında karartma kullanılır. Bölünmüş sahnede üstte `rgba(0,0,0,.45) → .1` (ilk %22), altta `.1 → rgba(0,0,0,.78)` (%34'ten sona). Tüm fotoğrafı kaplayan renkli degrade kullanılmaz.
+Fotoğraf üzerindeki metnin okunması için yalnızca fotoğrafın üst ve alt kenarında karartma kullanılır. Fotoğraf alanında (0–1000 px) üstte `rgba(0,0,0,.45) → .05` (ilk %18), yazının arkasında `.62` (%60–80), haritaya geçerken tekrar `.15`'e iner. Böylece geçişte fotoğraf kararmadan haritaya karışır. Tüm fotoğrafı kaplayan renkli degrade kullanılmaz.
 
 ### Harita renkleri (açık, sade)
 
@@ -91,8 +92,8 @@ MapLibre ile gerçek harita kullanırken `positron` stilinin katmanları bu renk
 
 ## Bileşenler
 
-- **Konum etiketi:** Fotoğraf ile haritanın birleştiği yerde, `left: 72px; top: 830px`. Beyaz, 60 px yükseklik, tam yuvarlak köşe, vurgu renginde konum ikonu. Örnek: "8. bölge · Seine kıyısı".
-- **Mini şehir haritası:** Harita bölgesinin sağ üstünde, 176×134 px, 4 px beyaz çerçeve, 18 px köşe. Şehrin tamamını gösterir. Yakınlaştırılan alan vurgu renginde kutuyla işaretlenir (%15 dolgu).
+- **Konum etiketi:** Fotoğraf ile haritanın birleştiği yerde, `left: 72px; top: 900px`. Beyaz, 56 px yükseklik, tam yuvarlak köşe, vurgu renginde konum ikonu. Örnek: "8. bölge · Seine kıyısı".
+- **Mini şehir haritası:** Harita bölgesinin sağ üstünde, 150×116 px, 4 px beyaz çerçeve, 16 px köşe. Şehrin tamamını gösterir. Yakınlaştırılan alan vurgu renginde kutuyla işaretlenir (%15 dolgu).
 - **Pin:** Vurgu renginde dolu daire, beyaz çerçeve, etrafında %16 opak hale. Adı pinin üstünde, ortalı yazılır.
 - **Durak numarası:** Daire içinde beyaz rakam. İlk durak vurgu renginde, diğerleri `#121212`. Rota çizgisi vurgu renginde, düz, uçları yuvarlak (noktalı çizgi kullanılmaz).
 - **Butonlar (kapanış):** 100 px yükseklik, 24 px köşe. Birincil beyaz dolgu ve koyu yazı, ikincil beyaz çerçeve.
@@ -102,7 +103,7 @@ MapLibre ile gerçek harita kullanırken `positron` stilinin katmanları bu renk
 
 - Toplam süre 15–20 sn. Kapak 2 sn, her mekan veya etkinlik 2.5–3.5 sn, kapanış 2 sn.
 - Fotoğraf: Ken Burns, sahne boyunca %100'den %106'ya yavaş yakınlaşma.
-- Harita: Sahne başında şehrin tamamını gösterir, 0.8 sn içinde bölgeye yakınlaşır (ease-in-out), ardından pin yukarıdan düşer ve hafifçe sekip oturur.
+- Harita: Alttan yukarı kayarak girer (0.4 sn), şehrin tamamından bölgeye yakınlaşır (0.8 sn, ease-in-out), ardından pin yukarıdan düşer ve hafifçe sekip oturur. Fotoğraf bu sırada görünür kalır.
 - Rota: Durak numaraları sırayla belirir, çizgi durakları birleştirerek çizilir.
 - Yazılar: Başlık maskeli şekilde aşağıdan yukarı açılır, bilgi satırı 150 ms sonra solarak gelir.
 - Geçiş: Sahneler arasında kesme ya da kısa itme (push). Uzun soldurma geçişleri kullanılmaz.
