@@ -7,6 +7,7 @@ Mekan, bölge ve etkinlik öneren harita videoları bu tasarıma göre üretilir
 - Referans kareler: `01-kapak.html` … `06-yorum.html`. Tarayıcıda açılırlar, 1080×1920 boyutundadırlar.
 - Önizlemeler: `onizleme/`
 - Örnek fotoğraflar: `gorseller/` (Unsplash, krediler aşağıda)
+- Video isteme komutu (normal ya da yorum bitişi): [`KOMUT.md`](KOMUT.md)
 - Düzenlenebilir tasarım kanvası: https://claude.ai/artifact/P3tBswJKFwdnSa5efLa1F9
 
 ## Temel fikir
