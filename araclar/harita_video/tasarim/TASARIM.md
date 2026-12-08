@@ -18,22 +18,42 @@ Fotoğraf "burası nasıl bir yer" sorusunu, harita "şehrin neresinde" sorusunu
 | # | Sahne | Düzen | İçerik |
 |---|---|---|---|
 | 01 | Kapak | Tam ekran fotoğraf | Üst satır, mono etiket ("ŞEHİR REHBERİ"), büyük başlık, tek cümle |
-| 02 | Mekan | Üstte fotoğraf, altta harita | Sıra ve kategori (`02 / 05 · MANZARA`), mekan adı, 1–2 cümle, 2 bilgi (Ne zaman, Metro), konum etiketi, pin |
+| 02 | Mekan | Üstte fotoğraf, altta harita | Sıra ve kategori (`02 / 05 · MANZARA`), mekan adı, tek cümle, 2 bilgi (Ne zaman, Metro), konum etiketi, pin |
 | 03 | Bölge rotası | Üstte fotoğraf, altta harita | Bölge başlığı, 3 bilgi (Durak, Başlangıç, Bitiş), haritada numaralı rota ve durak adları |
-| 04 | Etkinlik | Üstte fotoğraf, altta harita | Tarih satırı (`31 ARALIK · PERŞEMBE · YILBAŞI`), başlık, 1–2 cümle, Saat ve Metro, pin |
+| 04 | Etkinlik | Üstte fotoğraf, altta harita | Tarih satırı (`31 ARALIK · PERŞEMBE · YILBAŞI`), başlık, tek cümle, Saat ve Metro, pin |
 | 05 | Kapanış | Tam ekran fotoğraf | "Rotayı kaydet." başlığı, Kaydet ve Takip et butonları, "Sıradaki rota" kartı |
 
 Mekan ve etkinlik sahneleri ihtiyaca göre tekrar eder. Sıra numarası (`02 / 05`) ve üstteki ilerleme çubuğu buna göre güncellenir.
 
-## Izgara ve güvenli alan
+## Instagram güvenli alanı (zorunlu)
+
+Videodaki her yazı, pin, yer adı ve buton Instagram'ın güvenli alanında durur. Ölçüler Meta'nın 9:16 Reels kuralıdır (üst %14, alt %35, kenarlar %6):
+
+| Kenar | Boş bırakılan | Orada ne var |
+|---|---|---|
+| Üst | 270 px | Durum çubuğu, "Reels" başlığı, kamera |
+| Alt | 672 px | Kullanıcı adı, açıklama, müzik adı |
+| Sol | 65 px | Ekran kenarı |
+| Sağ | 120 px | Beğen, yorum, paylaş, kaydet butonları |
+
+**Güvenli kutu: x 65–960, y 270–1248 (895×978 px).** Bu kutunun dışına yalnızca fotoğraf ve haritanın kendisi taşar. Yazı, pin ve etiket çıkmaz.
+
+Kontrol: Referans kareleri adresin sonuna `?guvenli` ekleyerek açınca kapalı bölgeler pembe, güvenli kutu sarı çizgiyle görünür (`onizleme/guvenli-alan.jpg`). Yeni şablon ya da video karesi yayından önce bu şekilde kontrol edilir.
+
+![Güvenli alan](onizleme/guvenli-alan.jpg)
+
+## Izgara
 
 - Kare: 1080×1920, 30 fps.
-- Kenar boşluğu: yazılar için 72 px, kartlar için 56 px.
-- Üst satır (`@ugrkrakas` ve `PARİS — 0N`): `top: 150px`.
-- İlerleme çubuğu (mekan sahneleri): üst satırın 22 px üstünde, 5 eşit parça, 5 px yükseklik, 8 px aralık. Dolu parçalar beyaz, boş parçalar %35 beyaz.
-- Bölünmüş sahnelerde fotoğraf `0–1080 px`, harita `1080–1920 px`.
-- Alttaki 420 px'i Reels arayüzü kapatır. Pin, rota ve yer adları her zaman `1080–1500 px` bandında kalır. Haritanın alt kısmı bilerek sade bırakılır.
-- Tam ekran sahnelerde yazı bloğu `bottom: 440px` hizasında biter.
+- Yazı kenarları: solda 72 px, sağda 120 px.
+- Üst satır (`@ugrkrakas` ve `PARİS — 0N`): `top: 276px`. Mekan sahnelerinde ilerleme çubuğu bu satırın hemen üstündedir (5 eşit parça, 5 px yükseklik, 8 px aralık; dolu parçalar beyaz, boş parçalar %35 beyaz).
+- Bölünmüş sahnelerde fotoğraf `0–860 px`, harita `860–1920 px`.
+- Fotoğraf üzerindeki yazı bloğu `bottom: 1100px` hizasında, yani 820 px'te biter.
+- Konum etiketi iki yarının birleştiği yerde: `left: 72px; top: 830px`.
+- Haritada pin, rota ve yer adları `880–1248 px` bandında durur. Haritanın alt kısmı Instagram arayüzünün altında kalır, bu yüzden sade bırakılır.
+- Mini şehir haritası: `right: 120px`, harita bölgesinin 44 px altında.
+- Tam ekran sahnelerde (kapak, kapanış) yazı bloğu `bottom: 672px` hizasında biter.
+- Her sahnede tek ana cümle olur. Güvenli kutu dar olduğu için uzun açıklama videoya değil caption'a yazılır.
 
 ## Renkler
 
@@ -45,7 +65,7 @@ Mekan ve etkinlik sahneleri ihtiyaca göre tekrar eder. Sıra numarası (`02 / 0
 | İkincil metin | `#6B6760` | Kart üzerindeki etiketler |
 | Beyaz | `#FFFFFF` | Fotoğraf üzerindeki metin, konum etiketi |
 
-Fotoğraf üzerindeki metnin okunması için yalnızca fotoğrafın üst ve alt kenarında hafif karartma kullanılır: üstte `rgba(0,0,0,.4) → 0` (%20), altta `0 → rgba(0,0,0,.74)` (son %54). Tüm fotoğrafı kaplayan renkli degrade kullanılmaz.
+Fotoğraf üzerindeki metnin okunması için yalnızca fotoğrafın üst ve alt kenarında karartma kullanılır. Bölünmüş sahnede üstte `rgba(0,0,0,.45) → .1` (ilk %22), altta `.1 → rgba(0,0,0,.78)` (%34'ten sona). Tüm fotoğrafı kaplayan renkli degrade kullanılmaz.
 
 ### Harita renkleri (açık, sade)
 
@@ -64,14 +84,14 @@ MapLibre ile gerçek harita kullanırken `positron` stilinin katmanları bu renk
 
 - Yazı tipi: **Geist** (`fonts/Geist-*.ttf`), etiketler için **Geist Mono** (`fonts/GeistMono-Medium.ttf`). Lisans: SIL OFL, `fonts/LICENSE-Geist.txt`.
 - Kapak başlığı: 150–168 px, ağırlık 600, satır yüksekliği 0.9, harf aralığı −0.05em.
-- Sahne başlığı: 100–112 px, aynı ayarlar. Uzun mekan adlarında 100 px kullanılır.
+- Sahne başlığı: 92–104 px, aynı ayarlar. Başlık güvenli kutunun 895 px genişliğine sığmalıdır; uzun adlarda 92 px kullanılır.
 - Gövde: 32–36 px, satır yüksekliği 1.35–1.4, %90 opaklık.
 - Bilgi satırı: etiket 22 px %70 opaklık, değer 30 px ağırlık 600. Değerler arasında 56 px boşluk.
 - Mono etiket: 20–22 px, harf aralığı 0.08em, büyük harf.
 
 ## Bileşenler
 
-- **Konum etiketi:** Fotoğraf ile haritanın birleştiği yerde, `left: 72px; top: 1050px`. Beyaz, 60 px yükseklik, tam yuvarlak köşe, vurgu renginde konum ikonu. Örnek: "8. bölge · Seine kıyısı".
+- **Konum etiketi:** Fotoğraf ile haritanın birleştiği yerde, `left: 72px; top: 830px`. Beyaz, 60 px yükseklik, tam yuvarlak köşe, vurgu renginde konum ikonu. Örnek: "8. bölge · Seine kıyısı".
 - **Mini şehir haritası:** Harita bölgesinin sağ üstünde, 176×134 px, 4 px beyaz çerçeve, 18 px köşe. Şehrin tamamını gösterir. Yakınlaştırılan alan vurgu renginde kutuyla işaretlenir (%15 dolgu).
 - **Pin:** Vurgu renginde dolu daire, beyaz çerçeve, etrafında %16 opak hale. Adı pinin üstünde, ortalı yazılır.
 - **Durak numarası:** Daire içinde beyaz rakam. İlk durak vurgu renginde, diğerleri `#121212`. Rota çizgisi vurgu renginde, düz, uçları yuvarlak (noktalı çizgi kullanılmaz).
