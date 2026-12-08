@@ -3,7 +3,8 @@
   "tur": "reels",
   "seri": "Harita",
   "_not": "TASARIM.md şablonuyla (sablon_tasarim.html) üretilir: node araclar/harita_video/uret.js icerik/paris-yilbasi-harita.json --tasarim",
-  "baslik": "Paris'te yılbaşı: geri sayımı izleyeceğin 4 nokta",
+  "baslik": "Paris'te yılbaşı:\ngeri sayım için 4 nokta",
+  "alt_baslik": "Eyfel'den havai fişek atılmıyor. Asıl gösteri burada.",
   "konum": "Paris, Fransa",
   "caption": "Yorumlara 2027 yaz, haritanın tamamını DM'den atayım 📍\n\nEyfel'den yılbaşında havai fişek atılmıyor. Paris'te geri sayımı izleyeceğin 4 nokta:\n\n1. Champs-Élysées: Resmi kutlama burada. Cadde 19.00'da açılıyor, 23.50'de Zafer Takı'na ışık gösterisi yansıtılıyor, gece yarısı yaklaşık 10 dakikalık havai fişek başlıyor. İyi bir yer için 21.00'den önce git.\n2. Trocadéro: Işıklı Eyfel tam karşında. Havai fişek yok ama en klasik manzara.\n3. Pont Alexandre III: Hem Eyfel'i hem havai fişeğin bir kısmını görme şansın var.\n4. Sacré-Cœur: Montmartre tepesinden bütün şehir ayaklarının altında.\n\nKutlama ücretsiz, girişte güvenlik kontrolü var. Program son günlerde değişebilir, gitmeden paris.fr'den kontrol et.\nBilgiler Aralık 2026 itibarıyla.\n\nSen geri sayımı hangisinde izlerdin?",
   "soru": "",
@@ -156,5 +157,28 @@
       "cumle": "yaz, haritanın tamamını DM'den atayım.",
       "sure": 5.75
     }
+  },
+  "foto": "paris-yilbasi-eyfel-gece.jpg",
+  "odak": [
+    0.5,
+    0.5
+  ],
+  "sabah": {
+    "ust": "Rota önerisi",
+    "yer": "Champs-Élysées",
+    "bolge": "Paris, Fransa",
+    "metin": "31 Aralık: 23.50'de Zafer Takı'nda ışık gösterisi, gece yarısı havai fişek.",
+    "foto": "paris-yilbasi-arc-aksam.jpg"
+  },
+  "ogle": {
+    "ust": "Biliyor muydun?",
+    "metin": "Paris'te yılbaşında Eyfel'den havai fişek atılmıyor. Eyfel'deki meşhur gösteri 14 Temmuz'da.",
+    "foto": "paris-yilbasi-pont-alexandre.jpg"
+  },
+  "anket": {
+    "soru": "Geri sayımı nerede izlerdin?",
+    "secenek_1": "Champs-Élysées",
+    "secenek_2": "Sacré-Cœur",
+    "foto": "paris-yilbasi-sacre-coeur.jpg"
   }
 }
