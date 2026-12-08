@@ -56,7 +56,7 @@ Caption = `caption` + boş satır + `soru`.
 
 Sade ve premium: bol boşluk, Inter yazı tipi, siyah / beyaz / açık gri (#F5F5F7), fotoğraf ön planda.
 Reels: yavaş yakınlaşan fotoğraflar ya da video klipler, konuşur gibi başlıklar ve altyazı tarzı detay cümleleri, siyah kapanış kartı.
-Harita videoları (mekan, bölge, etkinlik önerileri): [`araclar/harita_video/tasarim/TASARIM.md`](araclar/harita_video/tasarim/TASARIM.md). Fotoğraf önde, harita altta ince bir şerit (şeffaf geçiş, gösterilen yer ortada); tüm yazılar Instagram güvenli alanında (üst 270, alt 672, sol 65, sağ 120 px). Geist yazı tipi, kobalt vurgu.
+Harita videoları (mekan, bölge, etkinlik önerileri): [`araclar/harita_video/tasarim/TASARIM.md`](araclar/harita_video/tasarim/TASARIM.md). Fotoğraf tam ekran, harita üzerinde ince bir şerit (şeffaf kenarlar, pin şeridin tam ortasında); tüm yazılar Instagram güvenli alanında (üst 270, alt 672, sol 65, sağ 120 px). Geist yazı tipi, kobalt vurgu.
 Müzik `araclar/muzik.py` ile kodla sentezlenir (hazır parça kullanılmaz, telif sorunu yoktur); tarzlar: `yaz`, `aksam`, `enerji`.
 
 İçerik tonu: dikkat çeken rotalar, unutulmaz deneyimler, iyi restoranlar ve özel anlar. Fiyat, ücret ve bütçe konuşulmaz. Mekan ve kural bilgileri yayından önce güncel kaynaktan doğrulanır.
