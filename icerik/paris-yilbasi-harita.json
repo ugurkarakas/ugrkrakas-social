@@ -1,0 +1,88 @@
+{
+  "slug": "paris-yilbasi-harita",
+  "tur": "reels",
+  "seri": "Harita",
+  "_not": "TASARIM.md şablonuyla (sablon_tasarim.html) üretilir: node araclar/harita_video/uret.js icerik/paris-yilbasi-harita.json --tasarim",
+  "baslik": "Paris'te yılbaşı: geri sayımı izleyeceğin 4 nokta",
+  "konum": "Paris, Fransa",
+  "caption": "Yorumlara 2027 yaz, haritanın tamamını DM'den atayım 📍\n\nEyfel'den yılbaşında havai fişek atılmıyor. Paris'te geri sayımı izleyeceğin 4 nokta:\n\n1. Champs-Élysées: Resmi kutlama burada. Cadde 19.00'da açılıyor, 23.50'de Zafer Takı'na ışık gösterisi yansıtılıyor, gece yarısı yaklaşık 10 dakikalık havai fişek başlıyor. İyi bir yer için 21.00'den önce git.\n2. Trocadéro: Işıklı Eyfel tam karşında. Havai fişek yok ama en klasik manzara.\n3. Pont Alexandre III: Hem Eyfel'i hem havai fişeğin bir kısmını görme şansın var.\n4. Sacré-Cœur: Montmartre tepesinden bütün şehir ayaklarının altında.\n\nKutlama ücretsiz, girişte güvenlik kontrolü var. Program son günlerde değişebilir, gitmeden paris.fr'den kontrol et.\nBilgiler Aralık 2026 itibarıyla.\n\nSen geri sayımı hangisinde izlerdin?",
+  "soru": "",
+  "ilk_yorum": "#paris #yılbaşı #parisyılbaşı #champsélysées #eyfel #fransa #avrupaseyahati #seyahat #gezi",
+  "fotograf_kredisi": "Videolar: Pixabay (TatianaTz, TungArt7, Yago_Trillo, Gylfi) · Fotoğraflar: Unsplash (Leon Macapagal, Lisa van Vliet) · Harita: © OpenStreetMap katkıcıları, OpenFreeMap",
+  "kaynaklar": [
+    "https://parisjetaime.com/evenement/spectacle-son-et-lumiere-feu-dartifice-champs-elysees-nouvel-an-e325",
+    "https://www.paris.fr/evenements/soiree-du-nouvel-an-tout-ce-qu-il-faut-savoir-sur-le-feu-d-artifice-des-champs-elysees-102364"
+  ],
+  "medya_kaynak": [
+    {"dosya": "video/paris-yilbasi/kapak-notre-dame.mp4", "kaynak": "https://pixabay.com/videos/cathedral-our-lady-paris-france-245520/", "yapan": "TatianaTz"},
+    {"dosya": "video/paris-yilbasi/champs-elysees-arc.mp4", "kaynak": "https://pixabay.com/videos/arc-de-triomphe-paris-france-203403/", "yapan": "TungArt7"},
+    {"dosya": "video/paris-yilbasi/trocadero-eyfel.mp4", "kaynak": "https://pixabay.com/videos/eiffel-tower-river-boats-paris-215421/", "yapan": "Yago_Trillo"},
+    {"dosya": "paris-yilbasi-pont-alexandre.jpg", "kaynak": "https://unsplash.com/photos/vd3INVsLUsg", "yapan": "Leon Macapagal"},
+    {"dosya": "paris-yilbasi-sacre-coeur.jpg", "kaynak": "https://unsplash.com/photos/41lamQB70TA", "yapan": "Lisa van Vliet"},
+    {"dosya": "video/paris-yilbasi/yorum-havai-fisek.mp4", "kaynak": "https://pixabay.com/videos/fireworks-party-celebrate-new-year-326677/", "yapan": "Gylfi"}
+  ],
+  "harita": {
+    "tasarim": true,
+    "sehir": "PARİS",
+    "vurgu": "#2B4BFF",
+    "kapak": {
+      "medya": "video/paris-yilbasi/kapak-notre-dame.mp4",
+      "ust": "31 ARALIK · PARİS",
+      "baslik": "Eyfel'den havai\nfişek atılmıyor.",
+      "alt": "Geri sayımı izleyeceğin 4 nokta, tek harita.",
+      "sure": 2.8
+    },
+    "duraklar": [
+      {
+        "ad": "Champs-Élysées",
+        "pin_adi": "Arc de Triomphe",
+        "konum": [2.2950, 48.8738],
+        "zoom": 15.3,
+        "medya": "video/paris-yilbasi/champs-elysees-arc.mp4",
+        "ust": "01 / 04 · RESMİ GÖSTERİ",
+        "metin": "23.50'de Zafer Takı'na ışık gösterisi, gece yarısı havai fişek.",
+        "bilgiler": [["Cadde açılıyor", "19.00"], ["İpucu", "21.00'den önce git"]],
+        "sure": 3.8
+      },
+      {
+        "ad": "Trocadéro",
+        "konum": [2.2885, 48.8620],
+        "zoom": 15.5,
+        "medya": "video/paris-yilbasi/trocadero-eyfel.mp4",
+        "ust": "02 / 04 · EYFEL MANZARASI",
+        "metin": "Işıklı Eyfel tam karşında. Havai fişek yok, manzara en klasik hali.",
+        "bilgiler": [["Görürsün", "Işıklı Eyfel"], ["Metro", "Trocadéro"]],
+        "sure": 3.3
+      },
+      {
+        "ad": "Pont Alexandre III",
+        "konum": [2.3136, 48.8638],
+        "zoom": 15.5,
+        "medya": "paris-yilbasi-pont-alexandre.jpg",
+        "odak": "50% 45%",
+        "ust": "03 / 04 · KÖPRÜ",
+        "metin": "Hem Eyfel'i hem havai fişeğin bir kısmını görme şansı.",
+        "bilgiler": [["Görürsün", "Eyfel + havai fişek"], ["Metro", "Invalides"]],
+        "sure": 3.3
+      },
+      {
+        "ad": "Sacré-Cœur",
+        "konum": [2.3431, 48.8867],
+        "zoom": 15.5,
+        "medya": "paris-yilbasi-sacre-coeur.jpg",
+        "odak": "50% 40%",
+        "ust": "04 / 04 · PANORAMA",
+        "metin": "Montmartre tepesinden bütün şehir ayaklarının altında.",
+        "bilgiler": [["Görürsün", "Şehir panoraması"], ["Metro", "Anvers"]],
+        "sure": 3.3
+      }
+    ],
+    "bitis": {
+      "tur": "yorum",
+      "medya": "video/paris-yilbasi/yorum-havai-fisek.mp4",
+      "kelime": "2027",
+      "cumle": "yaz, haritanın tamamını DM'den atayım.",
+      "sure": 3.4
+    }
+  }
+}
