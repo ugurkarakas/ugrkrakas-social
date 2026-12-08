@@ -116,15 +116,37 @@ MapLibre ile gerçek harita kullanırken `positron` stilinin katmanları bu renk
 - **Butonlar (kapanış):** 100 px yükseklik, 24 px köşe. Birincil beyaz dolgu ve koyu yazı, ikincil beyaz çerçeve.
 - **Kartlar:** Kağıt rengi, 24–36 px köşe, gölgesiz ya da çok hafif gölgeli. Buzlu cam efekti kullanılmaz. Harita kartı bunun istisnasıdır: 24 px köşe ve fotoğraftan ayrılması için belirgin gölge.
 
+## Harita detayı (video)
+
+Tasarımdaki çizim harita yalnızca yerleşimi gösterir. Videoda harita kartının içi **gerçek haritadır**: `uret.js` ile aynı kaynak (OpenFreeMap `positron` stili, MapLibre), bu dosyadaki harita renklerine boyanır.
+
+- **Görünenler:** Su ve nehirler, parklar, bina tabanları (düz, 2D, `#E9E4DA`, kenar çizgisi yok), ana ve ara sokaklar, metro durağı simgeleri (yalnızca sahnede adı geçen durak, vurgu renginde küçük daire).
+- **Yazılar:** Sadece gösterilen yerin adı (pin üstünde) ve en fazla 2–3 önemli sokak ya da semt adı, `#8A857C`. Haritanın kendi etiketlerinin geri kalanı kapatılır. POI ikonları, otobüs durakları, tek yönlü ok işaretleri gösterilmez.
+- **Yakınlık:** Mekan ve etkinlikte zoom 15.5–16 (sokaklar ve bina tabanları okunur), bölge rotasında 14–14.5. Mini şehir haritası her zaman şehrin tamamı.
+- **Kamera düz kalır:** `pitch: 0`, `bearing: 0`. 3D binalar, eğik kamera ve yörünge (dönme) bu şablonda kullanılmaz; küçük bir kartın içinde baş döndürür ve yapay durur.
+- **Ortalama:** Kamera merkezi her karede pinin koordinatıdır; pin kartın tam ortasında kalır.
+
 ## Hareket (video)
 
-- Toplam süre 15–20 sn. Kapak 2 sn, her mekan veya etkinlik 2.5–3.5 sn, kapanış 2 sn.
-- Fotoğraf: Ken Burns, sahne boyunca %100'den %106'ya yavaş yakınlaşma.
-- Harita: Alttan yukarı kayarak girer (0.4 sn), şehrin tamamından bölgeye yakınlaşır (0.8 sn, ease-in-out) ve gösterilen yeri ortada bırakır, ardından pin yukarıdan düşer ve hafifçe sekip oturur. Fotoğraf bu sırada görünür kalır.
-- Rota: Durak numaraları sırayla belirir, çizgi durakları birleştirerek çizilir.
-- Yazılar: Başlık maskeli şekilde aşağıdan yukarı açılır, bilgi satırı 150 ms sonra solarak gelir.
-- Geçiş: Sahneler arasında kesme ya da kısa itme (push). Uzun soldurma geçişleri kullanılmaz.
-- İlk karede hareket olmalı. Videoya durağan bir kareyle başlanmaz.
+Hareketler kısa, yavaş ve az sayıdadır. Her sahnede aynı anda en fazla iki şey hareket eder.
+
+- Toplam süre 15–20 sn. Kapak 2 sn, her mekan veya etkinlik 2.5–3.5 sn, kapanış ya da yorum sahnesi 2–3 sn.
+- **Fotoğraf:** Sahne boyunca %100'den %105'e çok yavaş yakınlaşma (lineer). Kaydırma, dönme yok.
+- **Harita kartı:** Sahne başında 24 px aşağıdan, opaklık 0'dan 1'e gelir (0.5 sn, `cubic-bezier(.2,.8,.2,1)`). Kart sabit kalır; içindeki harita hareket eder.
+- **Harita kamerası:** Bir önceki zoomun 1 seviye gerisinden hedef zooma yakınlaşır (1.2 sn, ease-out). Sonra sahne bitene kadar 0.1 zoom daha süzülür. Pin hep merkezde kalır.
+- **Pin:** Kamera durunca belirir: 12 px yukarıdan iner, 0.3 sn, tek ve küçük bir sekmeyle oturur. Etrafındaki hale bir kez yavaşça genişleyip solar (1.2 sn). Sürekli nabız atan hale yok.
+- **Rota:** Çizgi durakları sırayla birleştirerek çizilir (durak başına 0.35 sn). Numara, çizgi o durağa vardığında belirir.
+- **Yazılar:** Başlık satır satır, 20 px aşağıdan maskeyle açılır (0.45 sn, satırlar arası 0.08 sn). Açıklama ve bilgi satırı 0.15 sn sonra solarak gelir. Harf harf animasyon yalnızca yorum sahnesindeki anahtar kelimede kullanılır.
+- **Geçiş:** Sahneler arasında düz kesme. İsteğe bağlı olarak yeni fotoğraf 0.25 sn'lik kısa bir itmeyle (push) gelir. Soldurma, bulanıklaştırma, ışık sızması, zoom-blur geçişleri kullanılmaz.
+- İlk karede hareket olur (fotoğraf yakınlaşması zaten başlamış). Videoya durağan bir kareyle başlanmaz.
+
+### Kaçınılacaklar (yapay görünmemesi için)
+
+- Film greni, vinyet, ışık sızması, parlama (glow), neon, renkli degrade arka planlar.
+- 3D binalar, eğik ya da dönen kamera, harita üzerinde parlayan çizgiler, sürekli nabız atan pinler.
+- Zıplayan, sekip duran, aşırı yaylanan (elastik) yazılar; her öğenin ayrı ayrı uçarak gelmesi.
+- Emoji, çıkartma, hazır ikon setleri, sahte arayüz parçaları (bildirim, sohbet balonu, buton taklidi).
+- Aynı anda ikiden fazla hareket eden öğe.
 
 ## İçerik kuralları
 
