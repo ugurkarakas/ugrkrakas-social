@@ -11,16 +11,16 @@ Mekan, bölge ve etkinlik öneren harita videoları bu tasarıma göre üretilir
 
 ## Temel fikir
 
-Fotoğraf "burası nasıl bir yer" sorusunu, harita "şehrin neresinde" sorusunu cevaplar. Konum gösteren sahnelerde fotoğraf ekranı doldurur, harita en altta 250 px yüksekliğinde durur ve pin bu haritanın tam ortasındadır. İkisinin birleştiği yer sert bir çizgi değil, şeffaf bir geçiştir: harita yukarı doğru silinerek fotoğrafa karışır. Öncelik her zaman fotoğraftadır; harita yalnızca konumu göstermeye yetecek kadar yer kaplar. Gösterilen yer (pin ya da rota) haritada ortalanır.
+Fotoğraf "burası nasıl bir yer" sorusunu, harita "şehrin neresinde" sorusunu cevaplar. Konum gösteren sahnelerde fotoğraf ekranı doldurur, harita ekranın alttaki üçte birini (640 px) kaplar ve pin bu haritanın tam ortasındadır. İkisinin birleştiği yer sert bir çizgi değil, şeffaf bir geçiştir: harita yukarı doğru silinerek fotoğrafa karışır. Öncelik her zaman fotoğraftadır; harita yalnızca konumu göstermeye yetecek kadar yer kaplar. Gösterilen yer (pin ya da rota) haritada ortalanır.
 
 ## Sahneler
 
 | # | Sahne | Düzen | İçerik |
 |---|---|---|---|
 | 01 | Kapak | Tam ekran fotoğraf | Üst satır, mono etiket ("ŞEHİR REHBERİ"), büyük başlık, tek cümle |
-| 02 | Mekan | Tam ekran fotoğraf + altta 250 px harita | Sıra ve kategori (`02 / 05 · MANZARA`), mekan adı, tek cümle, 3 bilgi (Konum, Ne zaman, Metro), pin |
-| 03 | Bölge rotası | Tam ekran fotoğraf + altta 250 px harita | Sıra ve durak sayısı (`03 / 05 · BÖLGE ROTASI · 4 DURAK`), başlık, 3 bilgi (Bölge, Başlangıç, Bitiş), haritada numaralı rota ve durak adları |
-| 04 | Etkinlik | Tam ekran fotoğraf + altta 250 px harita | Tarih satırı (`31 ARALIK · PERŞEMBE · YILBAŞI`), başlık, tek cümle, 3 bilgi (Konum, Saat, Metro), pin |
+| 02 | Mekan | Tam ekran fotoğraf + alttaki 1/3 harita | Sıra ve kategori (`02 / 05 · MANZARA`), mekan adı, tek cümle, 3 bilgi (Konum, Ne zaman, Metro), pin |
+| 03 | Bölge rotası | Tam ekran fotoğraf + alttaki 1/3 harita | Sıra ve durak sayısı (`03 / 05 · BÖLGE ROTASI · 4 DURAK`), başlık, 3 bilgi (Bölge, Başlangıç, Bitiş), haritada numaralı rota ve durak adları |
+| 04 | Etkinlik | Tam ekran fotoğraf + alttaki 1/3 harita | Tarih satırı (`31 ARALIK · PERŞEMBE · YILBAŞI`), başlık, tek cümle, 3 bilgi (Konum, Saat, Metro), pin |
 | 05 | Kapanış | Tam ekran fotoğraf | "Rotayı kaydet." başlığı, Kaydet ve Takip et butonları, "Sıradaki rota" kartı |
 
 Mekan ve etkinlik sahneleri ihtiyaca göre tekrar eder. Sıra numarası (`02 / 05`) ve üstteki ilerleme çubuğu buna göre güncellenir.
@@ -48,12 +48,12 @@ Kontrol: Referans kareleri adresin sonuna `?guvenli` ekleyerek açınca kapalı 
 - Yazı kenarları: solda 72 px, sağda 120 px.
 - Üst satır (`@ugrkrakas` ve `PARİS — 0N`): `top: 276px`. Mekan sahnelerinde ilerleme çubuğu bu satırın hemen üstündedir (5 eşit parça, 5 px yükseklik, 8 px aralık; dolu parçalar beyaz, boş parçalar %35 beyaz).
 - Fotoğraf tam ekrandır (`object-fit: cover`, 1080×1920).
-- **Harita en alttadır: `top: 1670px`, yükseklik `250px`.** Üst kenarı ilk 60 px'te şeffaftan tama geçer (`mask-image: linear-gradient(180deg, transparent 0, #000 60px)`), böylece fotoğrafa yumuşakça karışır.
-- **Ortalama (zorunlu):** Haritada gösterilen pin, haritanın hem yatay hem dikey ortasındadır: x 540, y 1795 (haritanın kendi içinde 540, 125). Haritanın `viewBox`'ı buna göre hesaplanır: en-boy oranı 1080:250, `x0 = pin.x − genişlik/2`, `y0 = pin.y − yükseklik/2`. Rotada durakların ve adlarının kapladığı alanın ortası bu noktaya getirilir.
-- Mini şehir haritası haritanın sağında, dikeyde ortalı: `right: 40px`, 100×76 px.
+- **Harita ekranın alttaki üçte biridir: `top: 1280px`, yükseklik `640px`.** Üst kenarı ilk 60 px'te şeffaftan tama geçer (`mask-image: linear-gradient(180deg, transparent 0, #000 60px)`), böylece fotoğrafa yumuşakça karışır.
+- **Ortalama (zorunlu):** Haritada gösterilen pin, haritanın hem yatay hem dikey ortasındadır: x 540, y 1600 (haritanın kendi içinde 540, 320). Haritanın `viewBox`'ı buna göre hesaplanır: en-boy oranı 1080:640, `x0 = pin.x − genişlik/2`, `y0 = pin.y − yükseklik/2`. Rotada durakların ve adlarının kapladığı alanın ortası bu noktaya getirilir.
+- Mini şehir haritası haritanın sağ üstünde: `right: 40px; top: 1370px`, 140×106 px.
 - Fotoğraf üzerindeki yazı bloğu `bottom: 690px` hizasında, yani 1230 px'te biter.
 - Ayrı bir konum etiketi yoktur. Semt ya da bölge bilgi satırında "Konum" olarak yazılır.
-- Not: En alttaki harita, Instagram'ın kullanıcı adı ve açıklama satırlarıyla bilerek üst üste gelir. Bu bir istisnadır; yazılar yine güvenli kutunun içinde kalır.
+- Not: Haritanın alt kısmı Instagram'ın kullanıcı adı ve açıklama satırlarıyla bilerek üst üste gelir. Bu bir istisnadır; yazılar yine güvenli kutunun içinde kalır, haritanın başladığı 1280 px güvenli kutunun hemen altındadır.
 - Tam ekran sahnelerde (kapak, kapanış) yazı bloğu `bottom: 672px` hizasında biter.
 - Her sahnede tek ana cümle olur. Güvenli kutu dar olduğu için uzun açıklama videoya değil caption'a yazılır.
 
@@ -93,7 +93,7 @@ MapLibre ile gerçek harita kullanırken `positron` stilinin katmanları bu renk
 
 ## Bileşenler
 
-- **Mini şehir haritası:** Harita şeridinin sağında, 100×76 px, 3 px beyaz çerçeve, 12 px köşe. Şehrin tamamını gösterir. Yakınlaştırılan alan vurgu renginde kutuyla işaretlenir (%15 dolgu).
+- **Mini şehir haritası:** Haritanın sağ üstünde, 140×106 px, 3 px beyaz çerçeve, 14 px köşe. Şehrin tamamını gösterir. Yakınlaştırılan alan vurgu renginde kutuyla işaretlenir (%15 dolgu).
 - **Pin:** Vurgu renginde dolu daire, beyaz çerçeve, etrafında %16 opak hale. Adı pinin üstünde, ortalı yazılır.
 - **Durak numarası:** Daire içinde beyaz rakam. İlk durak vurgu renginde, diğerleri `#121212`. Rota çizgisi vurgu renginde, düz, uçları yuvarlak (noktalı çizgi kullanılmaz).
 - **Butonlar (kapanış):** 100 px yükseklik, 24 px köşe. Birincil beyaz dolgu ve koyu yazı, ikincil beyaz çerçeve.
