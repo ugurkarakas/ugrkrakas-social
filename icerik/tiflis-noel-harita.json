@@ -2,130 +2,175 @@
   "slug": "tiflis-noel-harita",
   "tur": "reels",
   "seri": "Harita rehberi",
-  "_not": "TASLAK. Strasbourg Noel videosunun şablonuyla (sablon.html, varsayılan) üretilecek. Bilgiler 12 Aralık 2026'da doğrulandı: Georgia Today 9 Ara 2026 (ana ağaç 13 Ara 20.00, Noel köyü 13 Ara-14 Oca), wander-lush.org (köy Birinci Cumhuriyet Meydanı, Fabrika 19-20 Ara 13.00-21.00, Rustaveli ışıkları, Kuru Köprü, Dezerter, çiçilaki), pullmantbilisi.com (10 Ara 2026). Köyün açılış saatleri yayımlanmadı. Fotoğraflar ve seslendirme bekleniyor; koordinatlar Birinci Cumhuriyet ve Özgürlük Meydanı için Wikipedia'dan, diğer üçü yaklaşık: üretimden önce haritada kontrol et.",
-  "baslik": "Tiflis'te Noel:\n5 durak",
-  "alt_baslik": "Pasaportsuz Noel, tek haritada.",
+  "_not": "TASLAK. Paris yılbaşı (2027) videosunun TASARIM.md şablonuyla üretilir: node araclar/harita_video/uret.js icerik/tiflis-noel-harita.json --tasarim. TASLAK. Strasbourg Noel videosunun şablonuyla (sablon.html, varsayılan) üretilecek. Bilgiler 12 Aralık 2026'da doğrulandı: Georgia Today 9 Ara 2026 (ana ağaç 13 Ara 20.00, Noel köyü 13 Ara-14 Oca), wander-lush.org (köy Birinci Cumhuriyet Meydanı, Fabrika 19-20 Ara 13.00-21.00, Rustaveli ışıkları, Kuru Köprü, Dezerter, çiçilaki), pullmantbilisi.com (10 Ara 2026). Köyün açılış saatleri yayımlanmadı. Fotoğraf/video ve seslendirme bekleniyor; Fabrika, Kuru Köprü, Dezerter koordinatları ve mini harita sınırı/nehri yaklaşık, üretimden önce kontrol et.",
+  "baslik": "Tiflis'te Noel:\npasaportsuz 5 durak",
+  "alt_baslik": "Kimlikle gidilen Noel pazarı, tek haritada.",
   "konum": "Tiflis, Gürcistan",
   "foto": "tiflis-noel-kapak.jpg",
-  "caption": "Tiflis'e Noel'de gidiyorsan bunu kaydet: pasaportsuz gidebileceğin Noel şehrinde 5 durak 🎄\n\n1. Birinci Cumhuriyet Meydanı: Ana Noel köyü. Dev ağaç 13 Aralık akşamı yanıyor; buz pisti, ahşap kulübeler ve sıcak şarap 14 Ocak'a kadar burada.\n2. Rustaveli Caddesi: Özgürlük Meydanı'ndan başlayan ışık tavanı. Hava kararınca yürü.\n3. Fabrika: Eski bir Sovyet dikiş fabrikasının avlusunda 19-20 Aralık'ta tasarımcıların Noel pazarı.\n4. Kuru Köprü: Bit pazarında Sovyet döneminden kalma cam Noel süsleri.\n5. Dezerter Pazarı: Gürcülerin Noel ağacı çiçilaki burada satılıyor.\n\nTürk vatandaşları çipli kimlik kartıyla gidebiliyor. Gürcistan'da Noel 7 Ocak'ta kutlanıyor.\nBilgiler Aralık 2026 itibarıyla.\n\nYoruma NOEL yaz, haritalı rotanın linkini DM'den göndereyim 📍",
-  "soru": "Tiflis'te ilk hangi durağa giderdin?",
+  "caption": "Yorumlara NOEL yaz, haritanın tamamını DM'den atayım 📍\n\nPasaport gerekmeyen bir Noel pazarı var: Tiflis. 5 durak 🎄\n\n1. Birinci Cumhuriyet Meydanı: Ana Noel köyü. Dev ağaç 13 Aralık akşamı yanıyor; buz pisti, ahşap kulübeler ve sıcak şarap 14 Ocak'a kadar burada.\n2. Rustaveli Caddesi: Özgürlük Meydanı'ndan başlayan ışık tavanı. Hava kararınca yürü.\n3. Fabrika: Eski bir Sovyet dikiş fabrikasının avlusunda 19-20 Aralık'ta tasarımcıların Noel pazarı.\n4. Kuru Köprü: Bit pazarında Sovyet döneminden kalma cam Noel süsleri.\n5. Dezerter Pazarı: Gürcülerin Noel ağacı çiçilaki burada satılıyor.\n\nTürk vatandaşları çipli kimlik kartıyla gidebiliyor. Gürcistan'da Noel 7 Ocak'ta kutlanıyor.\nBilgiler Aralık 2026 itibarıyla.\n\nSen ilk hangi durağa giderdin?",
+  "soru": "",
   "ilk_yorum": "#tiflis #tbilisi #gürcistan #noelpazarı #christmasmarket #yılbaşı #kimlikle #vizesiz #seyahat #gezi",
-  "fotograf_kredisi": "Fotoğraflar: (eklenecek) · Ses: Hasan Yasin (ElevenLabs) · Müzik: Tunetank (Pixabay) · Harita: © OpenStreetMap katkıcıları, OpenFreeMap",
+  "fotograf_kredisi": "Fotoğraflar: (eklenecek) · Ses: Hasan Yasin (ElevenLabs) · Müzik: Nastelbom (Pixabay) · Harita: © OpenStreetMap katkıcıları, OpenFreeMap",
   "story_ust": "Yeni gönderi",
   "story_baslik": "Tiflis'te Noel:\n5 durak",
-  "dm": "Tiflis Noel rotası 🎄📍\n\n5 durak, harita ve tüm bilgiler burada:\nhttps://ugrkrakas.com/blog/tiflis-noel-harita/\n\nNoel köyü 14 Ocak'a kadar açık. İyi geziler!",
+  "dm": "Tiflis Noel haritası 🎄📍\n\n5 durak, harita ve tüm bilgiler burada:\nhttps://ugrkrakas.com/blog/tiflis-noel-harita/\n\nNoel köyü 14 Ocak'a kadar açık. Akşamlar soğuk, sıkı giyin. İyi geziler!",
   "harita": {
-    "sehir": "Tiflis",
-    "ulke_bayrak": "GE",
-    "giris_ust": "Gitmeden önce kaydet",
-    "giris_baslik": "Tiflis'te Noel:\n5 durak",
-    "giris_alt": "Pasaportsuz Noel. Tek haritada.",
-    "giris_foto": "tiflis-noel-kapak.jpg",
-    "baslangic": {
-      "merkez": [
-        44.0,
-        41.9
-      ],
-      "zoom": 5.4
-    },
-    "sehir_kamera": {
-      "merkez": [
-        44.799,
-        41.706
-      ],
-      "zoom": 13.6
-    },
-    "durak_zoom": 16.4,
-    "kategoriler": {
-      "noel": {
-        "ad": "Noel",
-        "renk": "#FF453A",
-        "foto": "tiflis-noel-koy.jpg"
-      }
+    "tasarim": true,
+    "sehir": "TİFLİS",
+    "vurgu": "#2B4BFF",
+    "mini_sinir": [
+      44.7,
+      41.65,
+      44.92,
+      41.8
+    ],
+    "mini_cevre": "M56 56 L129 24 L238 35 L329 76 L384 160 L393 243 L347 305 L238 316 L129 284 L65 222 L38 139 Z",
+    "mini_nehir": "M84 14 L138 87 L175 149 L202 191 L213 222 L216 243 L229 264 L275 295 L347 326",
+    "kapak": {
+      "medya": "tiflis-noel-kapak.jpg",
+      "ust": "13 ARALIK – 14 OCAK · TİFLİS",
+      "baslik": "Pasaport gerekmeyen\nNoel pazarı.",
+      "alt": "Tiflis'te Noel için 5 durak, tek harita.",
+      "sure": 4.75
     },
     "duraklar": [
       {
-        "kat": "noel",
         "ad": "Cumhuriyet Meydanı",
+        "pin_adi": "Noel köyü",
         "konum": [
           44.79222,
           41.70389
         ],
-        "foto": "tiflis-noel-koy.jpg",
-        "metin": "Ana Noel köyü: dev ağaç, buz pisti ve ahşap kulübeler.",
-        "etiket": "14 Ocak'a kadar"
+        "zoom": 15.5,
+        "medya": "tiflis-noel-koy.jpg",
+        "ust": "01 / 05 · NOEL KÖYÜ",
+        "metin": "Dev ağaç, buz pisti ve ahşap kulübeler. Ağaç 13 Aralık akşamı yanıyor.",
+        "bilgiler": [
+          [
+            "Açık",
+            "14 Ocak'a kadar"
+          ],
+          [
+            "Metro",
+            "Rustaveli"
+          ]
+        ],
+        "sure": 6.2
       },
       {
-        "kat": "noel",
         "ad": "Rustaveli Caddesi",
+        "pin_adi": "Özgürlük Meydanı",
         "konum": [
           44.80167,
           41.69333
         ],
-        "foto": "tiflis-noel-rustaveli.jpg",
-        "metin": "Özgürlük Meydanı'ndan başlayan ışık tavanı. Hava kararınca yürü.",
-        "etiket": "Hava kararınca"
+        "zoom": 15.3,
+        "medya": "tiflis-noel-rustaveli.jpg",
+        "ust": "02 / 05 · IŞIKLAR",
+        "metin": "Özgürlük Meydanı'ndan başlayan ışık tavanının altında yürü.",
+        "bilgiler": [
+          [
+            "Ne zaman",
+            "Hava kararınca"
+          ],
+          [
+            "Metro",
+            "Özgürlük Meydanı"
+          ]
+        ],
+        "sure": 5.25
       },
       {
-        "kat": "noel",
         "ad": "Fabrika",
         "konum": [
           44.8026,
           41.7092
         ],
-        "foto": "tiflis-noel-fabrika.jpg",
-        "metin": "Eski Sovyet dikiş fabrikasında tasarımcıların Noel pazarı.",
-        "etiket": "19-20 Aralık"
+        "zoom": 15.5,
+        "medya": "tiflis-noel-fabrika.jpg",
+        "ust": "03 / 05 · TASARIM PAZARI",
+        "metin": "Eski bir Sovyet dikiş fabrikasının avlusunda Noel pazarı.",
+        "bilgiler": [
+          [
+            "Tarih",
+            "19-20 Aralık"
+          ],
+          [
+            "Saat",
+            "13.00–21.00"
+          ]
+        ],
+        "sure": 5.6
       },
       {
-        "kat": "noel",
         "ad": "Kuru Köprü",
         "konum": [
           44.8063,
           41.6977
         ],
-        "foto": "tiflis-noel-kurukopru.jpg",
-        "metin": "Bit pazarında Sovyet döneminden kalma cam Noel süsleri.",
-        "etiket": "Vintage süsler"
+        "zoom": 15.5,
+        "medya": "tiflis-noel-kurukopru.jpg",
+        "ust": "04 / 05 · BİT PAZARI",
+        "metin": "Sovyet döneminden kalma cam Noel süsleri burada.",
+        "bilgiler": [
+          [
+            "Bul",
+            "Vintage süsler"
+          ],
+          [
+            "Yanında",
+            "Dedaena Parkı"
+          ]
+        ],
+        "sure": 5.25
       },
       {
-        "kat": "noel",
         "ad": "Dezerter Pazarı",
         "konum": [
           44.7975,
           41.7213
         ],
-        "foto": "tiflis-noel-cicilaki.jpg",
-        "metin": "Gürcülerin Noel ağacı çiçilaki: kurutulmuş fındık dalından, el yapımı.",
-        "etiket": "Çiçilaki"
+        "zoom": 15.5,
+        "medya": "tiflis-noel-cicilaki.jpg",
+        "ust": "05 / 05 · ÇİÇİLAKİ",
+        "metin": "Gürcülerin Noel ağacı: kurutulmuş fındık dalından, el yapımı.",
+        "bilgiler": [
+          [
+            "Bul",
+            "Çiçilaki"
+          ],
+          [
+            "Metro",
+            "İstasyon Meydanı"
+          ]
+        ],
+        "sure": 5.6
       }
     ],
-    "kapanis_cta": {
-      "ust": "5 yer · tek harita",
-      "baslik": "Rotanın tamamı için\nyoruma yaz",
+    "bitis": {
+      "tur": "yorum",
+      "medya": "tiflis-noel-bitis.jpg",
       "kelime": "NOEL",
-      "dm": "Linki DM'den göndereyim"
+      "cumle": "yaz, haritanın tamamını DM'den atayım.",
+      "sure": 5.75
     },
-    "kapanis": "Yoruma NOEL yaz, linki DM'den göndereyim.",
     "ses": {
       "dosya": "ses/tiflis-noel-harita-ses.mp3",
       "ses_adi": "Hasan Yasin (ElevenLabs)",
       "_bekleniyor": true,
       "metin": [
-        "Pasaport yok, vize yok. Tiflis'te Noel için beş durak, tek haritada.",
-        "Birinci Cumhuriyet Meydanı. Ana Noel köyü: dev ağaç, buz pisti ve sıcak şarap, on dört Ocak'a kadar.",
-        "Rustaveli Caddesi. Özgürlük Meydanı'ndan başlayan ışıkların altında, hava kararınca yürü.",
-        "Fabrika. Eski bir Sovyet dikiş fabrikası. On dokuz ve yirmi Aralık'ta tasarımcıların Noel pazarı kuruluyor.",
+        "Pasaport gerekmeyen bir Noel pazarı var. Tiflis'te Noel için beş durak, tek haritada.",
+        "Birinci Cumhuriyet Meydanı. Ana Noel köyü: dev ağaç, buz pisti ve ahşap kulübeler, on dört Ocak'a kadar.",
+        "Rustaveli Caddesi. Hava kararınca Özgürlük Meydanı'ndan başlayan ışıkların altında yürü.",
+        "Fabrika. Eski bir Sovyet dikiş fabrikasında, on dokuz ve yirmi Aralık'ta tasarımcıların Noel pazarı.",
         "Kuru Köprü. Bit pazarında Sovyet döneminden kalma cam Noel süsleri bulabilirsin.",
-        "Dezerter Pazarı. Gürcülerin Noel ağacı çiçilaki burada satılıyor; kurutulmuş fındık dalından, el yapımı.",
-        "Rotanın tamamı için yoruma Noel yaz, linki DM'den göndereyim."
+        "Dezerter Pazarı. Gürcülerin Noel ağacı çiçilaki burada: kurutulmuş fındık dalından, el yapımı.",
+        "Yorumlara Noel yaz, haritanın tamamını DM'den atayım."
       ]
     },
     "muzik": {
-      "dosya": "muzik/tunetank-christmas.mp3",
-      "bas": 0,
-      "seviye": 0.36,
-      "kredi": "Tunetank, Pixabay"
+      "dosya": "muzik/nastelbom-christmas-theme.mp3",
+      "kredi": "Nastelbom, Pixabay"
     }
   },
   "ogle": {
@@ -176,5 +221,15 @@
       "## Bilmen gerekenler",
       "Gürcistan'da Noel, Ortodoks takvimine göre 7 Ocak'ta kutlanıyor; o gün öğleden sonra Birinci Cumhuriyet Meydanı'ndan Sameba Katedrali'ne Alilo yürüyüşü yapılıyor. Akşamlar sıfıra yakın, sıkı giyin. Küçük satıcılar için yanında nakit bulundur. Program son günlerde değişebilir, gitmeden belediyenin duyurularını kontrol et. Bilgiler Aralık 2026 itibarıyla."
     ]
-  }
+  },
+  "kaynaklar": [
+    "https://georgiatoday.ge/tbilisi-to-light-main-christmas-tree-and-citywide-illuminations-on-december-13-under-slogan-tbilisi-full-of-traditions/",
+    "https://wander-lush.org/christmas-in-tbilisi-georgia-new-years-eve/",
+    "https://pullmantbilisi.com/christmas-markets-tbilisi/"
+  ],
+  "medya_kaynak": [],
+  "odak": [
+    0.5,
+    0.5
+  ]
 }
