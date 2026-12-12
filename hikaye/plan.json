@@ -1,0 +1,61 @@
+{
+  "aciklama": "Günde 3 bağımsız konum hikayesi (Yunanistan v2 stili). Her gün bir tema, sabah/öğle/akşam üç ayrı yer. Görseller: python3 araclar/konum_hikaye.py -> story/konum/<tarih>-<slot>.jpg. Bilgiler Aralık 2026'da doğrulandı.",
+  "gunler": [
+    {
+      "tarih": "2026-12-14", "tema": "Avrupa'nın masal köşeleri",
+      "hikayeler": {
+        "sabah": {"foto": "matera-1.jpg", "odak": [0.42, 0.5], "ust": "ROTA ÖNERİSİ · MATERA, İTALYA", "metin": "Kayaya oyulmuş evler, gün batımında altın rengine dönen bir kanyon. Bir geceyi mağara otelde geçir.", "kredi": "Foto: Daniel J. Schwarz / Unsplash"},
+        "ogle": {"foto": "sintra-kuyu-1.jpg", "odak": [0.45, 0.5], "ust": "BİLİYOR MUYDUN? · SİNTRA", "metin": "27 metre derinliğindeki bu kuyu hiç su için kullanılmadı. Dokuz kat sarmal merdiveni törenler için yapıldı.", "kredi": "Foto: Regös Környei / Unsplash"},
+        "aksam": {"foto": "msm-1.jpg", "odak": [0.5, 0.5], "ust": "BİLİYOR MUYDUN? · MONT-SAINT-MICHEL", "metin": "Körfezde gelgit farkı 16 metreye kadar çıkıyor. En büyük gelgitlerde Mont yeniden ada oluyor.", "kredi": "Foto: Yiming Ma / Unsplash"}
+      }
+    },
+    {
+      "tarih": "2026-12-15", "tema": "Afrika'nın vahşi doğası",
+      "hikayeler": {
+        "sabah": {"foto": "namibya-1.jpg", "odak": [0.85, 0.5], "ust": "ROTA ÖNERİSİ · DEADVLEI, NAMİBYA", "metin": "Kızıl kum tepelerinin ortasında 600-700 yıl önce kurumuş ağaçlar. Hava o kadar kuru ki hâlâ çürümediler.", "kredi": "Foto: Bernd Dittrich / Unsplash"},
+        "ogle": {"foto": "victoria-1.jpg", "odak": [0.5, 0.5], "ust": "BİLİYOR MUYDUN? · VICTORIA ŞELALESİ", "metin": "Yerel adı \"Gürleyen Duman\". Şelalenin su sisi 400 metreyi aşıyor ve 50 km uzaktan görülebiliyor.", "kredi": "Foto: Andreas Vonlanthen / Unsplash"},
+        "aksam": {"foto": "serengeti-aslan.jpg", "odak": [0.22, 0.5], "ust": "BİLİYOR MUYDUN? · SERENGETİ", "metin": "Her yıl 1,7 milyon antilop ve 260 bin zebra, Serengeti ile Kenya'daki Masai Mara arasında 800 km yol yapıyor.", "kredi": "Foto: Crystal McClernon / Unsplash"}
+      }
+    },
+    {
+      "tarih": "2026-12-16", "tema": "Asya'nın renkleri",
+      "hikayeler": {
+        "sabah": {"foto": "seul-saray.jpg", "odak": [0.62, 0.5], "ust": "ROTA ÖNERİSİ · SEUL, GÜNEY KORE", "metin": "Joseon krallarının sarayı Gyeongbokgung. Günde iki kez yapılan nöbet değişimi törenine denk getir.", "kredi": "Foto: Trac Vu / Unsplash"},
+        "ogle": {"foto": "bangkok-wat-arun.jpg", "odak": [0.5, 0.5], "ust": "BİLİYOR MUYDUN? · WAT ARUN", "metin": "Kulelerini süsleyen renkli porselen parçaları, Çin'den gelen gemilerde safra olarak taşınıyordu.", "kredi": "Foto: Anantachai Saothong / Unsplash"},
+        "aksam": {"foto": "tokyo-teamlab-2.jpg", "odak": [0.5, 0.5], "ust": "BİLİYOR MUYDUN? · TOKYO", "metin": "teamLab Planets, tek bir sanat grubuna ait dünyanın en çok ziyaret edilen müzesi olarak Guinness'e girdi.", "kredi": "Foto: Cosmin Serban / Unsplash"}
+      }
+    },
+    {
+      "tarih": "2026-12-17", "tema": "Luksor (kendi çekimlerim)",
+      "hikayeler": {
+        "sabah": {"foto": "luksor-giris-ugur.jpg", "odak": [0.4, 0.5], "ust": "ROTA ÖNERİSİ · LUKSOR, MISIR", "metin": "Tapınağın önünden başlayan 2,7 km'lik Sfenksler Yolu seni Karnak'a kadar götürüyor.", "kredi": "Foto: @ugrkrakas"},
+        "ogle": {"foto": "luksor-pilon.jpg", "odak": [0.4, 0.5], "ust": "BİLİYOR MUYDUN? · LUKSOR", "metin": "Girişteki dikilitaşın ikizi bugün Paris'te, Concorde Meydanı'nda duruyor. 1836'dan beri orada.", "kredi": "Foto: @ugrkrakas"},
+        "aksam": {"foto": "luksor-cami.jpg", "odak": [0.62, 0.5], "ust": "BİLİYOR MUYDUN? · LUKSOR", "metin": "Tapınağın içinde, antik sütunların üzerine kurulmuş Ebu'l-Haccac Camii hâlâ ibadete açık.", "kredi": "Foto: @ugrkrakas"}
+      }
+    },
+    {
+      "tarih": "2026-12-18", "tema": "Fas",
+      "hikayeler": {
+        "sabah": {"foto": "fas-chefchaouen-2.jpg", "odak": [0.5, 0.5], "ust": "ROTA ÖNERİSİ · CHEFCHAOUEN, FAS", "metin": "Rif Dağları'nda baştan aşağı maviye boyanmış bir kasaba. Sokaklar boşken, sabah erken çık.", "kredi": "Foto: Mauro Lima / Unsplash"},
+        "ogle": {"foto": "fas-fes-tabakhane.jpg", "odak": [0.5, 0.5], "ust": "BİLİYOR MUYDUN? · FES", "metin": "Chouara Tabakhanesi'nde deriler hâlâ makinesiz, elle işleniyor. Renkler gelincik, çivit ve kınadan geliyor.", "kredi": "Foto: Aleks / Unsplash"},
+        "aksam": {"foto": "fas-sahra-2.jpg", "odak": [0.5, 0.5], "ust": "BİLİYOR MUYDUN? · SAHRA", "metin": "Merzouga'daki Erg Chebbi kum tepeleri yer yer 150 metreye ulaşıyor. Geceyi çöl kampında geçirebilirsin.", "kredi": "Foto: Mark Kuiper / Unsplash"}
+      }
+    },
+    {
+      "tarih": "2026-12-19", "tema": "Laponya",
+      "hikayeler": {
+        "sabah": {"foto": "laponya-husky-1.jpg", "odak": [0.5, 0.5], "ust": "ROTA ÖNERİSİ · LAPONYA, FİNLANDİYA", "metin": "Gündüz husky kızağıyla karlı ormanlara, gece kuzey ışıklarının peşine.", "kredi": "Foto: Robert Tjalondo / Unsplash"},
+        "ogle": {"foto": "laponya-aurora-3.jpg", "odak": [0.5, 0.5], "ust": "BİLİYOR MUYDUN? · LAPONYA", "metin": "Rovaniemi'de kuzey ışıkları neredeyse her iki geceden birinde çıkıyor. En kuzeyde, hava açıksa 4 geceden 3'ünde.", "kredi": "Foto: Lucas Marcomini / Unsplash"},
+        "aksam": {"foto": "laponya-aurora-1.jpg", "odak": [0.5, 0.5], "ust": "BİLİYOR MUYDUN? · LAPONYA", "metin": "En kuzeyde kışın yaklaşık 50 gün güneş hiç doğmuyor. Finliler bu döneme \"kaamos\" diyor.", "kredi": "Foto: Vincent Guth / Unsplash"}
+      }
+    },
+    {
+      "tarih": "2026-12-20", "tema": "Hafta sonu ilhamı",
+      "hikayeler": {
+        "sabah": {"foto": "belgrad-kale.jpg", "odak": [0.5, 0.5], "ust": "ROTA ÖNERİSİ · BELGRAD, SIRBİSTAN", "metin": "Kalemegdan'da Sava ile Tuna'nın birleştiği yere karşı gün batımı. Adı Türkçe \"kale\" ve \"meydan\"dan geliyor.", "kredi": "Foto: Andjela / Unsplash"},
+        "ogle": {"foto": "zanzibar-1.jpg", "odak": [0.55, 0.5], "ust": "BİLİYOR MUYDUN? · ZANZİBAR", "metin": "Tarihi Stone Town 2000'den beri UNESCO listesinde. Queen'in solisti Freddie Mercury de burada doğdu.", "kredi": "Foto: Javi Lorbada / Unsplash"},
+        "aksam": {"foto": "hindistan-tac-2.jpg", "odak": [0.5, 0.5], "ust": "BİLİYOR MUYDUN? · TAC MAHAL", "metin": "Beyaz mermeri sabah pembe, gündüz süt beyazı, ay ışığında altın rengi görünüyor.", "kredi": "Foto: Shan Elahi / Unsplash"}
+      }
+    }
+  ]
+}
