@@ -105,4 +105,4 @@ Gönderiden bağımsız, "Yunanistan v2" stilinde konum hikayeleri: her gün bir
 
 - Tanımlar: `hikaye/plan.json` (foto, odak, üst satır, kısa metin, kredi)
 - Üretim: `python3 araclar/konum_hikaye.py [tarih]` -> `story/konum/<tarih>-<slot>.jpg`
-- Takvim: `hikaye/takvim.csv` (`tarih,slot,dosya,durum`); yalnızca `hazir` olanlar paylaşılmalı, yeni eklenenler `taslak` başlar.
+- Takvim: `hikaye/takvim.csv` (`tarih,slot,dosya,durum`); yalnızca `hazir` olanlar paylaşılmalı, yeni eklenenler `taslak` başlar. 14-20 Aralık onaylandı.
