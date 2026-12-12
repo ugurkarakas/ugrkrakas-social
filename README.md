@@ -98,3 +98,11 @@ Sitenin buradan okuduğu dosyalar:
 - `post/`, `carousel/`, `reels/`: kapak, slaytlar, video.
 - `site/ekstra.json`: takvimde olmayan eski içerikleri listeye ekler (slug dizisi).
 - `site/kucuk/`: liste sayfası için küçük kapaklar; `python3 araclar/site.py` üretir, yeni kapak eklenince çalıştırılır.
+
+## Konum hikayeleri (günde 3, bağımsız)
+
+Gönderiden bağımsız, "Yunanistan v2" stilinde konum hikayeleri: her gün bir tema, sabah (rota önerisi), öğle ve akşam ("Biliyor muydun?") üç ayrı yer.
+
+- Tanımlar: `hikaye/plan.json` (foto, odak, üst satır, kısa metin, kredi)
+- Üretim: `python3 araclar/konum_hikaye.py [tarih]` -> `story/konum/<tarih>-<slot>.jpg`
+- Takvim: `hikaye/takvim.csv` (`tarih,slot,dosya,durum`); yalnızca `hazir` olanlar paylaşılmalı, yeni eklenenler `taslak` başlar.
