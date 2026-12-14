@@ -1,173 +1,180 @@
 {
-  "slug": "prag-noel-harita",
-  "tur": "reels",
-  "seri": "Harita rehberi",
-  "_not": "Pro şablonla üretilir: node araclar/harita_video/uret.js icerik/prag-noel-harita.json --pro. Tarihler 14 Aralık 2026'da prague.eu ve pragueexperience.com'dan doğrulandı. Fotoğraflar Unsplash.",
-  "baslik": "Prag'da\nNoel pazarları",
-  "alt_baslik": "6 Ocak'a kadar açık. Tek haritada.",
-  "konum": "Prag, Çekya",
-  "foto": "prag-eski-meydan-agac.jpg",
-  "caption": "Yorumlara PRAG yaz, haritanın tamamını DM'den atayım 📍\n\nYılbaşında Prag'a gidiyorsan bunu kaydet 🎄\n\n1. Eski Şehir Meydanı: Avrupa'nın en meşhur Noel pazarlarından biri. Dev Noel ağacı, Týn Kilisesi ve astronomik saat aynı karede. 28 Kasım – 6 Ocak, her gün 10.00–22.00.\n2. Náměstí Republiky: Barut Kulesi'nin dibinde, yerlilerin sevdiği küçük pazar. 24 Aralık'a kadar.\n3. Karl Köprüsü: Pazardan sonra ışıklı köprüde gece yürüyüşü.\n\nEski Şehir Meydanı ve Wenceslas Meydanı'ndaki büyük pazarlar yılbaşından sonra da açık.\nÇekya Schengen bölgesinde, Türk vatandaşları için vize gerekiyor.\nBilgiler Aralık 2026 itibarıyla.",
-  "soru": "Prag'da ilk nereye giderdin?",
-  "ilk_yorum": "#prag #prague #noelpazarı #christmasmarket #çekya #avrupaseyahati #yılbaşı #seyahat #gezi",
-  "fotograf_kredisi": "Fotoğraflar: Unsplash (Carnet de Voyage d'Alex, Patrick von der Wehd, yaennckew, Seric Burns) · Ses: Hasan Yasin (ElevenLabs) · Müzik: Tunetank (Pixabay) · Harita: © OpenStreetMap katkıcıları, OpenFreeMap",
-  "kaynaklar": [
-    "https://www.prague.eu/en/whats-on/christmas-markets",
-    "https://pragueexperience.com/events/christmas-markets.asp"
-  ],
-  "medya_kaynak": [
-    {
-      "dosya": "prag-eski-meydan-agac.jpg",
-      "kaynak": "https://unsplash.com/photos/wslHiDslHKQ",
-      "yapan": "Carnet de Voyage d'Alex"
-    },
-    {
-      "dosya": "prag-tyn-ay.jpg",
-      "kaynak": "https://unsplash.com/photos/9DlDWIaSotE",
-      "yapan": "Patrick von der Wehd"
-    },
-    {
-      "dosya": "prag-tyn-pazar-dikey.jpg",
-      "kaynak": "https://unsplash.com/photos/uV6UDiHk-s8",
-      "yapan": "yaennckew"
-    },
-    {
-      "dosya": "prag-barut-kulesi.jpg",
-      "kaynak": "https://unsplash.com/photos/MjE8U3atyug",
-      "yapan": "Carnet de Voyage d'Alex"
-    },
-    {
-      "dosya": "prag-karluv-most-gece.jpg",
-      "kaynak": "https://unsplash.com/photos/7y3T4ZL5JPY",
-      "yapan": "Seric Burns"
-    },
-    {
-      "dosya": "prag-eski-meydan-gece.jpg",
-      "kaynak": "https://unsplash.com/photos/Eg8K38aXDCk",
-      "yapan": "Carnet de Voyage d'Alex"
-    }
-  ],
-  "harita": {
-    "sehir": "Prag",
-    "ulke_bayrak": "CZ",
-    "giris_ust": "Gitmeden önce kaydet",
-    "giris_baslik": "Prag'da\nNoel pazarları",
-    "giris_alt": "6 Ocak'a kadar açık. Tek haritada.",
-    "giris_foto": "prag-tyn-pazar-dikey.jpg",
-    "giris_yazi": "ust",
-    "baslangic": {
-      "merkez": [
-        14.42,
-        49.9
-      ],
-      "zoom": 6.4
-    },
-    "sehir_kamera": {
-      "merkez": [
-        14.42,
-        50.087
-      ],
-      "zoom": 13.4
-    },
-    "durak_zoom": 15.6,
-    "foto_an": 1.0,
-    "kategori_ekrani": false,
-    "kategoriler": {
-      "pazar": {
-        "ad": "Noel pazarı",
-        "renk": "#FF453A",
-        "foto": "prag-eski-meydan-agac.jpg"
-      },
-      "yuruyus": {
-        "ad": "Gece yürüyüşü",
-        "renk": "#0A84FF",
-        "foto": "prag-karluv-most-gece.jpg"
-      }
-    },
-    "duraklar": [
-      {
-        "kat": "pazar",
-        "ad": "Eski Şehir Meydanı",
-        "konum": [
-          14.4213,
-          50.0875
-        ],
-        "foto": [
-          "prag-eski-meydan-agac.jpg",
-          "prag-tyn-ay.jpg"
-        ],
-        "metin": "Dev Noel ağacı ve Týn Kilisesi'nin önünde pazar.",
-        "etiket": "6 Ocak'a kadar"
-      },
-      {
-        "kat": "pazar",
-        "ad": "Náměstí Republiky",
-        "konum": [
-          14.4274,
-          50.0872
-        ],
-        "foto": "prag-barut-kulesi.jpg",
-        "metin": "Barut Kulesi'nin dibinde, yerlilerin pazarı.",
-        "etiket": "24 Aralık'a kadar",
-        "odak": "40% 50%"
-      },
-      {
-        "kat": "yuruyus",
-        "ad": "Karl Köprüsü",
-        "konum": [
-          14.4114,
-          50.0865
-        ],
-        "foto": "prag-karluv-most-gece.jpg",
-        "metin": "Pazardan sonra ışıklı köprüde gece yürüyüşü.",
-        "etiket": "Gece en güzel"
-      }
-    ],
-    "kapanis": "Yorumlara PRAG yaz, haritayı DM'den atayım.",
-    "muzik": {
-      "dosya": "muzik/tunetank-christmas.mp3",
-      "bas": 0,
-      "seviye": 0.36,
-      "kredi": "Tunetank, Pixabay"
-    },
-    "son_video": {
-      "dosya": "prag-eski-meydan-gece.jpg"
-    },
-    "kapanis_satirlar": "Yorumlara\nPRAG yaz,\nharitayı atayım.",
-    "ses": {
-      "dosya": "ses/prag-noel-harita-ses.mp3",
-      "ses_adi": "Hasan Yasin (ElevenLabs)",
-      "satirlar": [
-        [
-          0.09,
-          3.18
-        ],
-        [
-          3.58,
-          10.5
-        ],
-        [
-          10.95,
-          15.93
-        ],
-        [
-          16.34,
-          19.28
-        ],
-        [
-          19.66,
-          23.32
-        ]
-      ]
-    },
-    "sureler": [
-      4.4,
-      7.79,
-      5.85,
-      3.81,
-      6.01
-    ]
+ "slug": "prag-noel-harita",
+ "tur": "reels",
+ "seri": "Harita rehberi",
+ "_not": "Pro şablonla üretilir: node araclar/harita_video/uret.js icerik/prag-noel-harita.json --pro. Tarihler 14 Aralık 2026'da prague.eu ve pragueexperience.com'dan doğrulandı. Fotoğraflar Unsplash.",
+ "baslik": "Prag'da\nNoel pazarları",
+ "alt_baslik": "6 Ocak'a kadar açık. Tek haritada.",
+ "konum": "Prag, Çekya",
+ "foto": "prag-eski-meydan-agac.jpg",
+ "caption": "Yorumlara PRAG yaz, haritanın tamamını DM'den atayım 📍\n\nYılbaşında Prag'a gidiyorsan bunu kaydet 🎄\n\n1. Eski Şehir Meydanı: Avrupa'nın en meşhur Noel pazarlarından biri. Dev Noel ağacı, Týn Kilisesi ve astronomik saat aynı karede. 28 Kasım – 6 Ocak, her gün 10.00–22.00.\n2. Náměstí Republiky: Barut Kulesi'nin dibinde, yerlilerin sevdiği küçük pazar. 24 Aralık'a kadar.\n3. Karl Köprüsü: Pazardan sonra ışıklı köprüde gece yürüyüşü.\n\nEski Şehir Meydanı ve Wenceslas Meydanı'ndaki büyük pazarlar yılbaşından sonra da açık.\nÇekya Schengen bölgesinde, Türk vatandaşları için vize gerekiyor.\nBilgiler Aralık 2026 itibarıyla.",
+ "soru": "Prag'da ilk nereye giderdin?",
+ "ilk_yorum": "#prag #prague #noelpazarı #christmasmarket #çekya #avrupaseyahati #yılbaşı #seyahat #gezi",
+ "fotograf_kredisi": "Fotoğraflar: Unsplash (Carnet de Voyage d'Alex, Patrick von der Wehd, yaennckew, Seric Burns) · Ses: Hasan Yasin (ElevenLabs) · Müzik: Tunetank (Pixabay) · Harita: © OpenStreetMap katkıcıları, OpenFreeMap",
+ "kaynaklar": [
+  "https://www.prague.eu/en/whats-on/christmas-markets",
+  "https://pragueexperience.com/events/christmas-markets.asp"
+ ],
+ "medya_kaynak": [
+  {
+   "dosya": "prag-eski-meydan-agac.jpg",
+   "kaynak": "https://unsplash.com/photos/wslHiDslHKQ",
+   "yapan": "Carnet de Voyage d'Alex"
   },
-  "dm": "Prag Noel pazarları haritası 🎄📍\n\n3 durak, tarihleri ve konumlarıyla burada:\nhttps://ugrkrakas.com/blog/prag-noel-harita/\n\nEski Şehir Meydanı'ndaki pazar 6 Ocak'a kadar açık. İyi geziler!",
-  "yorum_kelimesi": "PRAG"
+  {
+   "dosya": "prag-tyn-ay.jpg",
+   "kaynak": "https://unsplash.com/photos/9DlDWIaSotE",
+   "yapan": "Patrick von der Wehd"
+  },
+  {
+   "dosya": "prag-tyn-pazar-dikey.jpg",
+   "kaynak": "https://unsplash.com/photos/uV6UDiHk-s8",
+   "yapan": "yaennckew"
+  },
+  {
+   "dosya": "prag-barut-kulesi.jpg",
+   "kaynak": "https://unsplash.com/photos/MjE8U3atyug",
+   "yapan": "Carnet de Voyage d'Alex"
+  },
+  {
+   "dosya": "prag-karluv-most-gece.jpg",
+   "kaynak": "https://unsplash.com/photos/7y3T4ZL5JPY",
+   "yapan": "Seric Burns"
+  },
+  {
+   "dosya": "prag-eski-meydan-gece.jpg",
+   "kaynak": "https://unsplash.com/photos/Eg8K38aXDCk",
+   "yapan": "Carnet de Voyage d'Alex"
+  }
+ ],
+ "harita": {
+  "sehir": "Prag",
+  "ulke_bayrak": "CZ",
+  "giris_ust": "Gitmeden önce kaydet",
+  "giris_baslik": "Prag'da\nNoel pazarları",
+  "giris_alt": "6 Ocak'a kadar açık. Tek haritada.",
+  "giris_foto": "prag-tyn-pazar-dikey.jpg",
+  "giris_yazi": "ust",
+  "baslangic": {
+   "merkez": [
+    14.42,
+    49.9
+   ],
+   "zoom": 6.4
+  },
+  "sehir_kamera": {
+   "merkez": [
+    14.42,
+    50.087
+   ],
+   "zoom": 13.4
+  },
+  "durak_zoom": 15.6,
+  "foto_an": 1.0,
+  "kategori_ekrani": false,
+  "kategoriler": {
+   "pazar": {
+    "ad": "Noel pazarı",
+    "renk": "#FF453A",
+    "foto": "prag-eski-meydan-agac.jpg"
+   },
+   "yuruyus": {
+    "ad": "Gece yürüyüşü",
+    "renk": "#0A84FF",
+    "foto": "prag-karluv-most-gece.jpg"
+   }
+  },
+  "duraklar": [
+   {
+    "kat": "pazar",
+    "ad": "Eski Şehir Meydanı",
+    "konum": [
+     14.4213,
+     50.0875
+    ],
+    "foto": [
+     "prag-eski-meydan-agac.jpg",
+     "prag-tyn-ay.jpg"
+    ],
+    "metin": "Dev Noel ağacı ve Týn Kilisesi'nin önünde pazar.",
+    "etiket": "6 Ocak'a kadar"
+   },
+   {
+    "kat": "pazar",
+    "ad": "Náměstí Republiky",
+    "konum": [
+     14.4274,
+     50.0872
+    ],
+    "foto": "prag-barut-kulesi.jpg",
+    "metin": "Barut Kulesi'nin dibinde, yerlilerin pazarı.",
+    "etiket": "24 Aralık'a kadar",
+    "odak": "40% 50%"
+   },
+   {
+    "kat": "yuruyus",
+    "ad": "Karl Köprüsü",
+    "konum": [
+     14.4114,
+     50.0865
+    ],
+    "foto": "prag-karluv-most-gece.jpg",
+    "metin": "Pazardan sonra ışıklı köprüde gece yürüyüşü.",
+    "etiket": "Gece en güzel"
+   }
+  ],
+  "kapanis": "Yorumlara PRAG yaz, haritayı DM'den atayım.",
+  "muzik": {
+   "dosya": "muzik/tunetank-christmas.mp3",
+   "bas": 0,
+   "seviye": 0.36,
+   "kredi": "Tunetank, Pixabay"
+  },
+  "son_video": {
+   "dosya": "prag-eski-meydan-gece.jpg"
+  },
+  "kapanis_satirlar": "Yorumlara\nPRAG yaz,\nharitayı atayım.",
+  "ses": {
+   "dosya": "ses/prag-noel-harita-ses.mp3",
+   "ses_adi": "Hasan Yasin (ElevenLabs)",
+   "satirlar": [
+    [
+     0.09,
+     3.18
+    ],
+    [
+     3.58,
+     10.5
+    ],
+    [
+     10.95,
+     15.93
+    ],
+    [
+     16.34,
+     19.28
+    ],
+    [
+     19.66,
+     23.32
+    ]
+   ]
+  },
+  "sureler": [
+   4.4,
+   7.79,
+   5.85,
+   3.81,
+   6.01
+  ]
+ },
+ "dm": "Prag Noel pazarları haritası 🎄📍\n\n3 durak, tarihleri ve konumlarıyla burada:\nhttps://ugrkrakas.com/blog/prag-noel-harita/\n\nEski Şehir Meydanı'ndaki pazar 6 Ocak'a kadar açık. İyi geziler!",
+ "yorum_kelimesi": "PRAG",
+ "story_ust": "Yeni gönderi",
+ "story_baslik": "Prag'da\nNoel pazarları",
+ "odak": [
+  0.5,
+  0.5
+ ],
+ "story_foto": "prag-tyn-pazar-dikey.jpg"
 }

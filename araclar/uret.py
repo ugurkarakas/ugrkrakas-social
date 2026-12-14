@@ -262,7 +262,7 @@ def story(veri):
     w, h = STORY
     kenar = 90
     genislik = w - 2 * kenar
-    img = karartma(doldur(KOK / "kaynak" / veri["foto"], STORY), ust=0.55, alt=0.8)
+    img = karartma(doldur(KOK / "kaynak" / veri.get("story_foto", veri["foto"]), STORY), ust=0.55, alt=0.8)
     k = Image.new("RGBA", STORY, (0, 0, 0, 0))
     harfli(k, (kenar, 250), veri.get("story_ust", "Yeni gönderi"), font(ARA, 28), BEYAZ,
            seffaflik=225, hiza="orta", genislik=genislik)
