@@ -2,7 +2,7 @@
   "slug": "tiflis-noel-harita",
   "tur": "reels",
   "seri": "Harita rehberi",
-  "_not": "TASLAK. Paris yılbaşı (2027) videosunun TASARIM.md şablonuyla üretilir: node araclar/harita_video/uret.js icerik/tiflis-noel-harita.json --tasarim. TASLAK. Strasbourg Noel videosunun şablonuyla (sablon.html, varsayılan) üretilecek. Bilgiler 12 Aralık 2026'da doğrulandı: Georgia Today 9 Ara 2026 (ana ağaç 13 Ara 20.00, Noel köyü 13 Ara-14 Oca), wander-lush.org (köy Birinci Cumhuriyet Meydanı, Fabrika 19-20 Ara 13.00-21.00, Rustaveli ışıkları, Kuru Köprü, Dezerter, çiçilaki), pullmantbilisi.com (10 Ara 2026). Köyün açılış saatleri yayımlanmadı. Fotoğraf/video ve seslendirme bekleniyor; Fabrika, Kuru Köprü, Dezerter koordinatları ve mini harita sınırı/nehri yaklaşık, üretimden önce kontrol et.",
+  "_not": "TASARIM şablonu (Paris 2027) düzeninde, sessiz taslak. Video araclar dışında /home/claude/is/render_tiflis.py ile PIL+ffmpeg olarak üretildi; harita kartı şematik. Ses ve müzik sonra eklenecek.",
   "baslik": "Tiflis'te Noel:\npasaportsuz 5 durak",
   "alt_baslik": "Kimlikle gidilen Noel pazarı, tek haritada.",
   "konum": "Tiflis, Gürcistan",
@@ -10,7 +10,7 @@
   "caption": "Yorumlara NOEL yaz, haritanın tamamını DM'den atayım 📍\n\nPasaport gerekmeyen bir Noel pazarı var: Tiflis. 5 durak 🎄\n\n1. Birinci Cumhuriyet Meydanı: Ana Noel köyü. Dev ağaç 13 Aralık akşamı yanıyor; buz pisti, ahşap kulübeler ve sıcak şarap 14 Ocak'a kadar burada.\n2. Rustaveli Caddesi: Özgürlük Meydanı'ndan başlayan ışık tavanı. Hava kararınca yürü.\n3. Fabrika: Eski bir Sovyet dikiş fabrikasının avlusunda 19-20 Aralık'ta tasarımcıların Noel pazarı.\n4. Kuru Köprü: Bit pazarında Sovyet döneminden kalma cam Noel süsleri.\n5. Dezerter Pazarı: Gürcülerin Noel ağacı çiçilaki burada satılıyor.\n\nTürk vatandaşları çipli kimlik kartıyla gidebiliyor. Gürcistan'da Noel 7 Ocak'ta kutlanıyor.\nBilgiler Aralık 2026 itibarıyla.\n\nSen ilk hangi durağa giderdin?",
   "soru": "",
   "ilk_yorum": "#tiflis #tbilisi #gürcistan #noelpazarı #christmasmarket #yılbaşı #kimlikle #vizesiz #seyahat #gezi",
-  "fotograf_kredisi": "Fotoğraflar: (eklenecek) · Ses: Hasan Yasin (ElevenLabs) · Müzik: Nastelbom (Pixabay) · Harita: © OpenStreetMap katkıcıları, OpenFreeMap",
+  "fotograf_kredisi": "Fotoğraflar: Eka Samkharadze (CC BY-SA 4.0), MIKHEIL (CC BY-SA 4.0), Aleksandr Popov, Rogier Schutte, Nick Night (Unsplash), levan simonshvili (Pexels) · Harita: şematik çizim",
   "story_ust": "Yeni gönderi",
   "story_baslik": "Tiflis'te Noel:\n5 durak",
   "dm": "Tiflis Noel haritası 🎄📍\n\n5 durak, harita ve tüm bilgiler burada:\nhttps://ugrkrakas.com/blog/tiflis-noel-harita/\n\nNoel köyü 14 Ocak'a kadar açık. Akşamlar soğuk, sıkı giyin. İyi geziler!",
@@ -227,7 +227,53 @@
     "https://wander-lush.org/christmas-in-tbilisi-georgia-new-years-eve/",
     "https://pullmantbilisi.com/christmas-markets-tbilisi/"
   ],
-  "medya_kaynak": [],
+  "medya_kaynak": [
+    {
+      "dosya": "tiflis-noel-kapak.jpg",
+      "kaynak": "Wikimedia Commons: File:New_Year_market_in_Tbilisi._2026.jpg",
+      "yazar": "Eka Samkharadze",
+      "lisans": "CC BY-SA 4.0",
+      "lisans_link": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "dosya": "tiflis-noel-koy.jpg",
+      "kaynak": "Wikimedia Commons: File:House_of_Santa._Tbilisi,_Georgia,_2026.jpg",
+      "yazar": "Eka Samkharadze",
+      "lisans": "CC BY-SA 4.0",
+      "lisans_link": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "dosya": "tiflis-noel-rustaveli.jpg",
+      "kaynak": "Unsplash 3kGYf3efpq4",
+      "yazar": "Aleksandr Popov",
+      "lisans": "Unsplash lisansı"
+    },
+    {
+      "dosya": "tiflis-noel-fabrika.jpg",
+      "kaynak": "Unsplash r61lLPS0okg",
+      "yazar": "Rogier Schutte",
+      "lisans": "Unsplash lisansı"
+    },
+    {
+      "dosya": "tiflis-noel-kurukopru.jpg",
+      "kaynak": "Unsplash swf79uz08T4",
+      "yazar": "Nick Night",
+      "lisans": "Unsplash lisansı"
+    },
+    {
+      "dosya": "tiflis-noel-cicilaki.jpg",
+      "kaynak": "Wikimedia Commons: File:Chichilaki_7.jpg",
+      "yazar": "MIKHEIL",
+      "lisans": "CC BY-SA 4.0",
+      "lisans_link": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "dosya": "tiflis-noel-bitis.jpg",
+      "kaynak": "Pexels 38377569",
+      "yazar": "levan simonshvili",
+      "lisans": "Pexels lisansı"
+    }
+  ],
   "odak": [
     0.5,
     0.5
