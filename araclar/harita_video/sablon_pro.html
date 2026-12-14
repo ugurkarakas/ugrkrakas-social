@@ -19,13 +19,14 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--zemin);fon
 .tam{position:absolute;inset:0;opacity:0;overflow:hidden;background:#000}
 .tam img,.tam video{position:absolute;inset:-2%;width:104%;height:104%;object-fit:cover;filter:contrast(1.07) saturate(1.06) brightness(.98)}
 .tam .kar{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.1) 30%,rgba(0,0,0,.18) 55%,rgba(0,0,0,.7) 100%)}
-.ust{position:absolute;top:132px;left:78px;right:78px;display:flex;justify-content:space-between;align-items:center;font:600 26px Inter;letter-spacing:.24em;text-transform:uppercase}
+.ust{position:absolute;top:276px;left:78px;right:120px;display:flex;justify-content:space-between;align-items:center;font:600 26px Inter;letter-spacing:.24em;text-transform:uppercase}
 .ust .h{letter-spacing:0;text-transform:none;font-weight:500;font-size:28px}
 .ust.koyu{color:var(--ink)}
 .ust.acik{color:#fff}.ust.acik span{text-shadow:0 1px 14px rgba(0,0,0,.4)}
-.bar{position:absolute;top:186px;left:78px;right:78px;display:flex;gap:8px}
+.bar{position:absolute;top:330px;left:78px;right:120px;display:flex;gap:8px}
 .bar i{flex:1;height:5px;border-radius:3px;background:rgba(127,127,127,.26);overflow:hidden;position:relative}
 .bar i b{position:absolute;inset:0;transform-origin:left;transform:scaleX(0)}
+/* Instagram güvenli alanı: üst satır ve ilerleme çubuğu üstten 270 px, sağdan 120 px içeride; tam ekran yazılar alttan 672 px'in üstünde biter */
 /* durak fotoğrafı */
 .ust-foto{position:absolute;left:0;top:0;width:1080px;height:1200px;opacity:0;overflow:hidden;
   -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 74%,transparent 100%)}
@@ -36,7 +37,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--zemin);fon
 body.tam-duzen .ust-foto{height:1920px;
   -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 57%,rgba(0,0,0,.82) 64%,rgba(0,0,0,.45) 71%,rgba(0,0,0,.14) 77%,transparent 82%)}
 body.tam-duzen .ust-foto .kar{background:linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,0) 22%)}
-.kart{position:absolute;left:60px;width:960px;top:950px;border-radius:40px;background:var(--glass);
+.kart{position:absolute;left:60px;width:900px;top:950px;border-radius:40px;background:var(--glass);
   backdrop-filter:blur(30px) saturate(1.5);box-shadow:0 40px 90px rgba(0,0,0,.18),0 2px 6px rgba(0,0,0,.05);opacity:0;padding:38px 48px 46px}
 .kart>*{will-change:transform}
 .satir{display:flex;align-items:center;gap:16px;margin-bottom:16px}
@@ -49,12 +50,12 @@ body.tam-duzen .ust-foto .kar{background:linear-gradient(180deg,rgba(0,0,0,.45) 
 .mask{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}
 .mask>span{display:inline-block;will-change:transform}
 /* tam ekran başlıklar */
-.baslik{position:absolute;left:80px;right:80px;color:#fff;text-shadow:0 2px 30px rgba(0,0,0,.3)}
+.baslik{position:absolute;left:80px;right:120px;color:#fff;text-shadow:0 2px 30px rgba(0,0,0,.3)}
 .baslik .k{font:600 26px Inter;letter-spacing:.3em;text-transform:uppercase;margin-bottom:26px}
 .baslik .b{font:600 158px InterDisplay;letter-spacing:-.035em;line-height:.96}
 .baslik .a{font:500 40px Inter;margin-top:32px;line-height:1.3}
 .baslik .d{width:20px;height:20px;border-radius:10px;margin-bottom:26px}
-.son{position:absolute;left:60px;width:960px;top:262px;border-radius:40px;background:var(--glass);backdrop-filter:blur(30px) saturate(1.5);
+.son{position:absolute;left:60px;width:960px;top:390px;border-radius:40px;background:var(--glass);backdrop-filter:blur(30px) saturate(1.5);
   box-shadow:0 40px 90px rgba(0,0,0,.16);opacity:0;padding:52px 56px 54px;text-align:center}
 .son .k{font:600 24px Inter;letter-spacing:.26em;text-transform:uppercase;color:var(--ink2);margin-bottom:20px}
 .son .ad{font:600 92px InterDisplay;letter-spacing:-.02em;line-height:1.04;margin-bottom:0}
@@ -180,7 +181,7 @@ const kartlar=D.map(s=>ekle(`<div class="kart">
  <div class="satir"><div class="cizgi" style="background:${K[s.kat].renk}"></div><div class="katad" style="color:${K[s.kat].renk}">${K[s.kat].ad}</div><div class="no">${String(s.i+1).padStart(2,'0')} / ${String(D.length).padStart(2,'0')}</div>${s.etiket?`<div class="etiket">${s.etiket}</div>`:''}</div>
  <div class="ad">${maskele(s.ad)}</div><div class="metin">${s.metin}</div></div>`));
 const girisFoto=ekle(`<div class="tam">${medya(H.giris_foto)}<div class="kar"></div></div>`);
-const girisYazi=ekle(`<div class="baslik" style="${H.giris_yazi==='ust'?'top:260px':'bottom:470px'}"><div class="k">${maskele(H.giris_ust)}</div><div class="b">${maskele(H.giris_baslik)}</div><div class="a">${maskele(H.giris_alt)}</div></div>`);
+const girisYazi=ekle(`<div class="baslik" style="${H.giris_yazi==='ust'?'top:390px':'bottom:690px'}"><div class="k">${maskele(H.giris_ust)}</div><div class="b">${maskele(H.giris_baslik)}</div><div class="a">${maskele(H.giris_alt)}</div></div>`);
 const bolumler={}; for(const k of katSira){const n=D.filter(s=>s.kat===k).length;
   bolumler[k]={f:ekle(`<div class="tam"><img src="../../kaynak/${K[k].foto}"><div class="kar"></div></div>`),
    y:ekle(`<div class="baslik" style="bottom:520px"><div class="d" style="background:${K[k].renk}"></div><div class="b">${maskele(K[k].ad)}</div><div class="a">${maskele(n+' yer')}</div></div>`)};}
@@ -190,7 +191,7 @@ const son=ekle(`<div class="son"><div class="k">${maskele(D.length+' yer · tek 
 // harita.son_video = {"dosya":"video/x.mp4","bas":0}: kapanışta harita yerine tam ekran video + büyük beyaz çağrı yazısı
 const SON_V=H.son_video||null;
 const sonFoto=SON_V?ekle(`<div class="tam">${medya(SON_V)}<div class="kar" style="background:linear-gradient(180deg,rgba(0,0,0,.5) 0%,rgba(0,0,0,.05) 32%,rgba(0,0,0,.2) 52%,rgba(0,0,0,.78) 100%)"></div></div>`):null;
-const sonYazi=SON_V?ekle(`<div class="baslik" style="bottom:470px"><div class="k">${maskele(D.length+' yer · tek harita')}</div><div class="b" style="font-size:104px;line-height:1.02;white-space:nowrap">${maskele(H.kapanis_satirlar||H.kapanis)}</div></div>`):null;
+const sonYazi=SON_V?ekle(`<div class="baslik" style="bottom:690px"><div class="k">${maskele(D.length+' yer · tek harita')}</div><div class="b" style="font-size:104px;line-height:1.02;white-space:nowrap">${maskele(H.kapanis_satirlar||H.kapanis)}</div></div>`):null;
 const ustK=ekle(`<div class="ust koyu"><span>${H.sehir}</span><span class="h">@ugrkrakas</span></div>`);
 const ustA=ekle(`<div class="ust acik"><span>${H.sehir}</span><span class="h">@ugrkrakas</span></div>`);
 const bar=ekle(`<div class="bar">${D.map(s=>`<i><b style="background:${K[s.kat].renk}"></b></i>`).join('')}</div>`);
